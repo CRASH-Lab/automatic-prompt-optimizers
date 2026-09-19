@@ -1,0 +1,50 @@
+{
+  "model": {
+    "model": "deepseek/deepseek-v4-pro",
+    "base_url": "https://openrouter.ai/api/v1",
+    "provider": "DeepSeek",
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "reasoning_effort": "high",
+    "report_reasoning_effort": "none",
+    "proposer_max_tokens": 32768,
+    "report_max_tokens": 512,
+    "context_window": 1048576,
+    "request_timeout_seconds": 600.0,
+    "input_usd_per_million": 0.435,
+    "output_usd_per_million": 0.87
+  },
+  "budget": {
+    "per_selection_tokens": 4000000,
+    "per_selection_usd": 3.5,
+    "per_engine_stage_tokens": 1000000,
+    "per_engine_stage_usd": 0.875,
+    "minimum_stage_tokens": 850000,
+    "max_evals": 1000000,
+    "phase1_engine_count": 3,
+    "continuation_stage_count": 1
+  },
+  "selections": [
+    "CTH_R1",
+    "CTH_R2",
+    "CTH_R3",
+    "CTH_R4",
+    "CXR_R1",
+    "CXR_R2",
+    "CXR_R3",
+    "CXR_R4"
+  ],
+  "engines": [
+    "gepa",
+    "autoresearch",
+    "meta_harness"
+  ],
+  "optimization_metric_name": "mean_rouge_l_f1",
+  "selection_metric_name": "mean_green_rouge_l_f1",
+  "selection_green_weight": 0.5,
+  "selection_rouge_weight": 0.5,
+  "rouge_use_stemmer": true,
+  "random_seed": 20260801
+}

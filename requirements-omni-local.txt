@@ -1,0 +1,8 @@
+# Lightweight Phase-1 environment. GREEN is intentionally deferred to the
+# later matched composite re-score and is not installed here.
+rouge-score==0.1.2
+tiktoken==0.14.0
+cloudpickle==3.1.1
+tqdm==4.67.1
+pytest==8.4.2
+gepa @ git+https://github.com/gepa-ai/gepa.git@e121bfd4762b9c8f32ba4ad12ec3183b79f4f8e1

@@ -1,0 +1,19 @@
+# Python / notebook / local run state
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.dspy_cache/
+.venv*/
+.ipynb_checkpoints/
+
+# Local credentials and transient state
+*.env
+.env
+*.key
+*.lock
+*.tmp
+
+# OS and build junk
+.DS_Store
+*.egg-info/
+*.bak

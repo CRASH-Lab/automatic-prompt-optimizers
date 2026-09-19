@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "radiology-omni"
+version = "0.1.0"
+description = "Matched-budget Omni prompt optimization for CTH/CXR reporting"
+requires-python = ">=3.10,<3.15"
+dependencies = [
+  "rouge-score==0.1.2",
+  "tiktoken==0.14.0",
+]
+
+[project.scripts]
+radiology-omni = "radiology_omni.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["radiology_omni*"]

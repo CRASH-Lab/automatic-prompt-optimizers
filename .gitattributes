@@ -1,4 +1,0 @@
-# Generated campaign artifacts are retained byte-for-byte. Their published
-# SHA-256 values include the original Windows newline bytes.
-results/omni_4m_20260805/campaign/** -text
-results/omni_4m_20260805/OMNI_PUBLICATION_SNAPSHOT.json -text

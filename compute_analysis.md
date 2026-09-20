@@ -5,6 +5,13 @@
 **Reflection model:** `openrouter/openai/gpt-5.4-mini` (OpenRouter API, billed per token)  
 **Note:** All four optimizers completed all 8 selections. TextGrad run completed 2026-05-19.
 
+> **Provenance note:** the per-run summary JSON files cited in the "Data
+> Sources" section (§12) below were the original inputs to this analysis
+> at the time it was written, but are run logs from the original working
+> repository and are not included here. The token/cost/timing figures
+> reported throughout this document are the analysis's conclusions, not
+> reproducible from this repository alone.
+
 ---
 
 ## Part I — Framework Analysis and Experimental Design
@@ -607,6 +614,9 @@ TextGrad inverts the ratio — 80.7% of its total tokens come from the reflectio
 ---
 
 ### 12. Data Sources
+
+**Not included in this repository** — these are run logs from the original
+working repo, listed here only for provenance of the figures above.
 
 | Optimizer | Primary summary file | Secondary |
 |---|---|---|

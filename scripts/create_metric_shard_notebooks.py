@@ -6,7 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "metric_notebooks"
-DESKTOP = Path.home() / "Desktop"
 
 
 METRICS = [
@@ -655,11 +654,9 @@ def main() -> None:
         name = f"Metric_{prefix}_{metric}.ipynb"
         nb = metric_notebook(metric, title)
         write_notebook(OUT_DIR / name, nb)
-        write_notebook(DESKTOP / name, nb)
     name = "Metric_99_merge_rank.ipynb"
     nb = merge_notebook()
     write_notebook(OUT_DIR / name, nb)
-    write_notebook(DESKTOP / name, nb)
 
 
 if __name__ == "__main__":

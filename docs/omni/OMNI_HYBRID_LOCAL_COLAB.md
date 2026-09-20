@@ -32,7 +32,7 @@ The 125k-token and $0.11875 values are hard ceilings in the StreamLake execution
 
 After an engine returns, the runner audits its persisted ledger before writing `result.json` or a completion marker. Usage below 106,250 or above 125,000 fails closed. An underfilled stage retains its engine state and ledger, is not marked complete, and the same command resumes that state. Phase-1 and full-run audits independently recheck every stage, not only the aggregate.
 
-The PowerShell controller automatically resumes only a freshly audited underfilled stage and only when its ledger increased during the preceding attempt. It stops on any other error or on a zero-progress retry, so a broken endpoint cannot create an infinite retry loop. `STAGE_START`, `STAGE_COMPLETE`, and `UNDERFILL_RESUME` lines expose the check after every optimizer.
+The controller (`scripts/run_omni_hybrid_local.sh`) automatically resumes only a freshly audited underfilled stage and only when its ledger increased during the preceding attempt. It stops on any other error or on a zero-progress retry, so a broken endpoint cannot create an infinite retry loop. `STAGE_START`, `STAGE_COMPLETE`, and `UNDERFILL_RESUME` lines expose the check after every optimizer.
 
 The 125k figure counts **all OpenRouter tokens in that stage**: optimizer/proposer calls plus the report generations used to evaluate candidates. It is not a proposer-only allowance followed by unmetered evaluation.
 
@@ -66,40 +66,43 @@ The notebook defaults to `START_SECURE_GREEN_BRIDGE=False`. Review the cells, ch
 
 ## 2. Prepare the lightweight laptop environment
 
-From PowerShell in the project root:
+From the project root:
 
-```powershell
-python -m venv .venv-omni-local
-.\.venv-omni-local\Scripts\python.exe -m pip install -r requirements-omni-local.txt
-.\.venv-omni-local\Scripts\python.exe -m pip install -e .
+```bash
+python3 -m venv .venv-omni-local
+.venv-omni-local/bin/python3 -m pip install -r requirements-omni-local.txt
+.venv-omni-local/bin/python3 -m pip install -e .
 ```
 
 This environment intentionally excludes GREEN, PyTorch, FastAPI, and CUDA packages.
 
-Load secrets into only the current PowerShell process without placing their values in command history:
+Load secrets into only the current shell session without placing their values in command history:
 
-```powershell
-$env:OPENROUTER_API_KEY = Read-Host "Replacement OpenRouter key" -MaskInput
-$env:GREEN_API_TOKEN = Read-Host "GREEN bridge token" -MaskInput
-$env:GREEN_URL = "https://<the-ngrok-host>"
+```bash
+read -r -s -p "Replacement OpenRouter key: " OPENROUTER_API_KEY; export OPENROUTER_API_KEY; echo
+read -r -s -p "GREEN bridge token: " GREEN_API_TOKEN; export GREEN_API_TOKEN; echo
+export GREEN_URL="https://<the-ngrok-host>"
 ```
 
 Verify GREEN before any paid request:
 
-```powershell
-.\.venv-omni-local\Scripts\python.exe -m radiology_omni green-health --url $env:GREEN_URL
+```bash
+.venv-omni-local/bin/python3 -m radiology_omni green-health --url "$GREEN_URL"
 ```
 
 ## 3. Run only CTH_R1 Phase 1 first
 
-The safe default controller processes only the first requested selection and runs the three engines serially:
+The safe default controller processes only the first requested selection and
+runs the three engines serially. Phase 1 doesn't call GREEN at all (it's
+deferred to the separate matched rerank step — see
+[OMNI_PHASE1_GREEN_ROUGE_RERANK.md](OMNI_PHASE1_GREEN_ROUGE_RERANK.md)), so
+`GREEN_URL` isn't needed here:
 
-```powershell
-.\scripts\run_omni_hybrid_local.ps1 `
-  -Phase phase1 `
-  -Selections CTH_R1 `
-  -GreenUrl $env:GREEN_URL `
-  -ConfirmPaidRun
+```bash
+./scripts/run_omni_hybrid_local.sh \
+  --phase phase1 \
+  --selections CTH_R1 \
+  --confirm-paid-run
 ```
 
 Maximum pilot exposure:
@@ -129,21 +132,20 @@ Every one of the three `ledger.json` files must declare `token_limit=125000` and
 
 ## 4. Continue Phase 1 after inspection
 
-Running the default list with `-RunAll` resumes the completed CTH_R1 stages and then processes the remaining selections, one independent output root at a time:
+Running the default list with `--run-all` resumes the completed CTH_R1 stages and then processes the remaining selections, one independent output root at a time:
 
-```powershell
-.\scripts\run_omni_hybrid_local.ps1 `
-  -Phase phase1 `
-  -GreenUrl $env:GREEN_URL `
-  -RunAll `
-  -ConfirmPaidRun
+```bash
+./scripts/run_omni_hybrid_local.sh \
+  --phase phase1 \
+  --run-all \
+  --confirm-paid-run
 ```
 
 The all-eight Phase-1 ceiling is 3M tokens / $2.85. Colab must remain reachable. If it disconnects, restart the secure bridge, update `GREEN_URL`, and rerun the same command; the checkpointed stages resume.
 
 ## 5. Stop after Phase 1
 
-The operational PowerShell controller is deliberately locked to `phase1`; its `-Phase` parameter accepts no other value. It cannot launch the continuation layer during this run. Phase 2 remains available in the Python library for a later, separately authorized step, after the three Phase-1 outputs for every selection have been inspected.
+This walkthrough deliberately stops after `--phase phase1`. It does not launch the continuation layer during this run. Phase 2 remains available (`--phase phase2` on the same controller) for a later, separately authorized step, after the three Phase-1 outputs for every selection have been inspected.
 
 ## Cost envelope
 

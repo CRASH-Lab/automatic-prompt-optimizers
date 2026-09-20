@@ -25,9 +25,9 @@ just use `final_outputs/`.
 | `migrate_omni_run_identity.py` | Records a validated implementation-only migration for resumable runs |
 | `run_omni_phase2_selection.py` | Runs one verified Phase-2 selection with a live-price preflight |
 | `run_omni_phase2_rouge_ablation.py` | Runs a ROUGE-only Phase-2 ablation |
-| `run_omni_hybrid_local.ps1` | Windows/PowerShell orchestration: local + cloud hybrid Omni run |
+| `run_omni_hybrid_local.sh` | Bash orchestration: local + cloud hybrid Omni run (phase1/phase2 controller with budget cross-checks, provider-health polling, and underfill/transient-failure resume logic) |
 | `run_omni_remaining_selections.sh` | Bash orchestration: finishes an in-progress campaign selection-by-selection |
-| `build_phase1_rerank_bundle.ps1` | Windows/PowerShell: bundles Phase-1 candidates for reranking |
+| `build_phase1_rerank_bundle.sh` | Bash: bundles Phase-1 candidates + the rerank script/notebook/config/dataset into a zip for reranking on a separate machine |
 | `create_metric_shard_notebooks.py` | Generates the Colab notebooks under `notebooks/omni/` that run each metric (RadGraph, CRIMSON, VERT, FineRadScore, GREEN, HeadCT-ONE) as its own GPU shard |
 
 `audit_phase1_candidates.py` and `rerank_phase1_composite.py` have direct

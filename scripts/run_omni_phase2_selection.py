@@ -10,7 +10,6 @@ price increases and every other route mismatch remain hard failures.
 from __future__ import annotations
 
 import argparse
-import base64
 from contextlib import contextmanager
 import ctypes
 from datetime import datetime, timedelta, timezone
@@ -208,29 +207,30 @@ def _maybe_launch_requested_sidecar(
             flush=True,
         )
         return
-    controller = workspace_root / "scripts" / "run_omni_hybrid_local.ps1"
-    selection_literal = ",".join(f"'{name}'" for name in sidecar_selections)
-    command = (
-        f"& '{controller}' -Phase phase2 -Selections @({selection_literal}) "
-        f"-ConfigPath '{config_path}' -OutputBase '{output_base}' "
-        "-RunAll -ConfirmPaidRun -MaxProviderWaits 0"
-    )
-    encoded = base64.b64encode(command.encode("utf-16-le")).decode("ascii")
+    controller = workspace_root / "scripts" / "run_omni_hybrid_local.sh"
+    command = [
+        str(controller),
+        "--phase", "phase2",
+        "--selections", ",".join(sidecar_selections),
+        "--config", str(config_path),
+        "--output-base", str(output_base),
+        "--run-all",
+        "--confirm-paid-run",
+        "--max-provider-waits", "0",
+    ]
     stdout_path = log_root / f"lane_{lane}.recovery.out.log"
     stderr_path = log_root / f"lane_{lane}.recovery.err.log"
     try:
         stdout_handle = stdout_path.open("a", encoding="utf-8")
         stderr_handle = stderr_path.open("a", encoding="utf-8")
         try:
-            creationflags = getattr(subprocess, "CREATE_NO_WINDOW", 0)
             process = subprocess.Popen(
-                ["pwsh.exe", "-NoProfile", "-EncodedCommand", encoded],
+                command,
                 cwd=workspace_root,
                 env=os.environ.copy(),
                 stdout=stdout_handle,
                 stderr=stderr_handle,
                 stdin=subprocess.DEVNULL,
-                creationflags=creationflags,
             )
         finally:
             stdout_handle.close()

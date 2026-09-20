@@ -122,10 +122,10 @@ engine. It refuses a second continuation engine for the same task.
 
 ## Rebuild the bundle
 
-From PowerShell in the project directory:
+From the project directory:
 
-```powershell
-.\scripts\build_phase1_rerank_bundle.ps1
+```bash
+./scripts/build_phase1_rerank_bundle.sh
 ```
 
 The builder copies only the immutable package source, eight training JSONLs, pinned configuration, audited candidate registries/prompts, notebook, driver, and documentation. It excludes keys, virtual environments, provider logs, and bulky optimizer state.

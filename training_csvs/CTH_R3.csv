@@ -1,0 +1,124 @@
+record_id,modality,radiologist,keywords,report
+cth_train_r3_000001,CTH,R3,"crescentic extra axial hyperdensity with average ct attenuation of blood noted in left parietal region suggestive of sdh, with maximum thickness measuring 6 mm, acute left parietal sdh parietal bone fracture","- Crescentic extra axial hyperdensity with average ct attenuation of blood noted in left parietal region suggestive of SDH, with maximum thickness measuring 6 mm.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Linear undisplaced fracture of left parietal bone noted.
+
+Impression: Acute left parietal SDH with left parietal bone fracture."
+cth_train_r3_000002,CTH,R3,"lenticular extra axial hyperdensity with average ct attenuation of blood noted in left temporal region suggestive of edh, with maximum thickness measuring 8 mm and an adjacent air foci noted, mass effect in the form of midline shift of 4mm towards the right side noted, acute left temporal edh left temporal bone fracture","- Lenticular extra axial hyperdensity with average ct attenuation of blood noted in left temporal region suggestive of EDH, with maximum thickness measuring 8 mm and an adjacent air foci noted.
+- Mass effect in the form of midline shift of 4mm towards the right side noted.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Infarct.
+- Posterior cranial fossa structures appear normal.
+- Linear undisplaced fracture of left parietal bone noted.
+
+Impression: Acute left temporal EDH with left temporal bone fracture."
+cth_train_r3_000003,CTH,R3,"linear extra axial hyperdensities with average, acute left cerebral SAH, CTA brain advised","- Linear extra axial hyperdensities with average ct attenuation of blood noted in the left cerebral hemisphere suggestive of SAH.
+- Bilateral ventricular system normal.
+- No evidence of Intracranial space occupying lesion / Infarct / Significant midline shift noted.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Acute left cerebral SAH. CTA brain advised."
+cth_train_r3_000004,CTH,R3,"soft tissue mass density lesion measuring approximately 3*2 cm noted in pituitary fossa, suggestive of macroadenoma, suggestive of macroadenoma, CEMR brain advised","- Soft tissue mass density lesion measuring approximately 3*2 cm noted in pituitary fossa, suggestive of macroadenoma.
+- Bilateral ventricular and sulcal system normal.
+- No evidence of Intracranial bleed / Infarct / Significant midline shift noted.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Soft tissue mass density lesion in pituitary fossa, suggestive of macroadenoma. CEMR brain advised."
+cth_train_r3_000005,CTH,R3,"soft tissue mass density lesion measuring approximately 3*4 cm noted in relation to anterior falx with few calcific foci noted inside, suggestive of meningioma, CEMR brain advised","- Soft tissue mass density lesion measuring approximately 3*4 cm noted in relation to anterior falx with few calcific foci noted inside, suggestive of meningioma.
+- Bilateral ventricular and sulcal system normal.
+- No evidence of Intracranial bleed / Infarct / Significant midline shift noted.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Soft tissue mass density lesion as described above, suggestive of meningioma. CEMR brain advised."
+cth_train_r3_000006,CTH,R3,Soft tissue mass density lesion arising from right maxillary antrum causing its widening and reaching upto ipsilateral choana without any underlying bony change suggestive of antrochoanal polyp,"- Soft tissue mass density lesion noted arising from right maxillary antrum causing its widening and reaching upto ipsilateral choana without any underlying bony change.
+- Bilateral ventricular and sulcal system normal.
+- No evidence of Intracranial bleed / Infarct / Significant midline shift noted.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Soft tissue mass density lesion arising from right maxillary antrum causing its widening and reaching upto ipsilateral choana without any underlying bony change, suggestive of antrochoanal polyp."
+cth_train_r3_000007,CTH,R3,"crescentic extra axial hyperdensity with average ct attenuation of blood noted in left occipital region suggestive of SDH, with maximum thickness measuring 6 mm, this hyperdensity is seen extending into proximal spinal cord suggestive of spinal cord SDH, acute left occipital and spinal cord, SDH with left occipital bone fracture","- Crescentic extra axial hyperdensity with average ct attenuation of blood noted in left occipital region suggestive of SDH, with maximum thickness measuring 6 mm. This hyperdensity is seen extending into proximal spinal cord suggestive of spinal cord SDH.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Infarct / Significant midline shift seen.
+- Linear undisplaced fracture occipital bone on left side noted.
+
+Impression: Acute left occipital and spinal cord SDH with left occipital bone fracture."
+cth_train_r3_000008,CTH,R3,"intra axial calcified hyperdensity noted in left parietal region measuring approximately 2*3 cm, suggestive of old infective sequelae","- Intra axial calcified hyperdensity noted in left parietal region measuring approx. 2*3 cm, suggestive of old infective sequelae.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Calcified left parietal hyperdensity, likely old infective sequelae."
+cth_train_r3_000009,CTH,R3,linear undisplaced fracture of squamous part of left temporal bone extending to mastoid part causing hemomastoidium noted,"- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Linear undisplaced fracture of squamous part of left temporal bone extending to mastoid part causing hemomastoidium noted.
+
+Impression: Linear undisplaced fracture of squamous part of left temporal bone extending to mastoid part causing hemomastoidium noted."
+cth_train_r3_000010,CTH,R3,"calcific foci causing luminal narrowing noted in the petrous part of the right internal carotid artery likely atherocalcific change, CTA brain advised","- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Calcific foci causing luminal narrowing noted in the petrous part of the right internal carotid artery.
+
+Impression: Calcific foci causing luminal narrowing noted in the petrous part of the right internal carotid artery, likely atherocalcific change. CTA brain advised."
+cth_train_r3_000011,CTH,R3,"periventricular hypodensities noted bilaterally likely chronic ischemic change, MRI brain advised","- Periventricular hypodensities noted bilaterally, likely chronic ischemic change.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Calcific foci causing luminal narrowing noted in the petrous part of the right internal carotid artery.
+
+Impression: Periventricular hypodensities noted bilaterally, likely chronic ischemic change. MRI brain advised."
+cth_train_r3_000012,CTH,R3,"mega cisterna magna, measuring 25mm","- Bilateral lateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Note made of mega cisterna magna measuring 25mm.
+
+Impression: mega cisterna magna measuring 25mm noted."
+cth_train_r3_000013,CTH,R3,Vermian hypoplasia,"- Cerebellar vermis appears hypoplastic.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+
+Impression: Vermian hypoplasia noted."
+cth_train_r3_000014,CTH,R3,bilateral ventricular system appears grossly dilated with global atrophy of brain parenchyma,"- Bilateral ventricular system appears grossly dilated with global atrophy of brain parenchyma.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct / Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Grossly dilated bilateral ventricular system with global brain atrophy."
+cth_train_r3_000015,CTH,R3,"intra axial hypodensity with loss of grey white differentiation noted in left cerebellar hemisphere suggestive of infarct, MRI brain advised","- Intra axial hypodensity with loss of grey-white matter differentiation noted in left cerebellar hemisphere suggestive of infarct.
+- Bilateral lateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Significant midline shift seen.
+
+Impression: Intra axial hypodensity with loss of grey-white matter differentiation noted in left cerebellar hemisphere suggestive of infarct. MRI brain advised."
+cth_train_r3_000016,CTH,R3,tiny hyperdense calcified foci noted in bilateral basal ganglia,"- Tiny hyperdense calcified foci noted in bilateral basal ganglia.
+- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+
+Impression: Tiny hyperdense calcified foci noted in bilateral basal ganglia."
+cth_train_r3_000017,CTH,R3,fracture anterior arch of c1 vertebrae,"- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct. Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Fracture anterior arch of c1 vertebrae.
+
+Impression: Fracture anterior arch of c1 vertebrae."
+cth_train_r3_000018,CTH,R3,hypodensity with average ct attenuation of fat noted in occipital bone in left side suggestive of intra osseous lipoma,"- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct. Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Hypodensity with average CT attenuation of fat noted in occipital bone in left side suggestive of intra osseous lipoma.
+
+Impression: Hypodensity with average CT attenuation of fat noted in occipital bone in left side suggestive of intra osseous lipoma."
+cth_train_r3_000019,CTH,R3,"left hemotympanum with ossicular disruption and left temporal bone fracture HRCT, temporal bone advised","- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct. Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Blood density fluid noted in the middle ear cavity with ossicular disruption on the left side.
+- Linear undisplaced fracture of squamous part of left temporal bone.
+
+Impression: Left hemotympanum with ossicular disruption and left temporal bone fracture. HRCT Temporal bone advised."
+cth_train_r3_000020,CTH,R3,"Contour of the left ocular globe is not maintained, Fracture lateral, medial wall and roof of left orbit with pre septal thickening, loss of left globe contour with fracture of orbital walls, dedicated study for optic nerve advised","- Bilateral ventricular system and sulcal spaces normal.
+- No evidence of Intracranial space occupying lesion / Intracranial bleed / Infarct. Significant midline shift seen.
+- Posterior cranial fossa structures appear normal.
+- Contour of the left ocular globe is not maintained.
+- Fracture lateral, medial wall and roof of left orbit with pre septal thickening.
+
+Impression: Loss of left globe contour with fracture of orbital walls as described above. Dedicated study for optic nerve advised."

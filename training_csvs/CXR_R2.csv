@@ -1,0 +1,295 @@
+record_id,modality,radiologist,keywords,report
+cxr_train_r2_000001,CXR,R2,normal study,"# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Normal Study**"
+cxr_train_r2_000002,CXR,R2,"Cardiac shadow appears enlarged (CTR > 50%) along with a retrocardiac double shadow and carinal widening, suggestive of left atrial enlargement, advice 2D Echo for further work-up","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+
+- **Cardiac shadow appears enlarged (CTR > 50%) along with a retrocardiac double shadow and carinal widening, suggestive of left atrial enlargement.**
+
+- Trachea is central.
+
+- Bilateral hila appear non-bulky.
+
+- Bilateral visualized lung fields appear clear.
+
+- Bilateral domes of diaphragm appear normal.
+
+- Bilateral Costophrenic angles appear normal.
+
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Features suggestive of Left Atrial Enlargement.**
+
+**Advice - 2D Echo for further work-up.**"
+cxr_train_r2_000003,CXR,R2,Right Costophrenic angle appears blunted with tracking of fluid along the chest wall suggestive of pleural effusion,"# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Right Costophrenic angle appears blunted with tracking of fluid along the chest wall, suggestive of pleural effusion.**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Left Costophrenic angle appears normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Right sided pleural effusion**"
+cxr_train_r2_000004,CXR,R2,"Right Hemidiaphragm appears elevated (difference of >1.5 cm), ? diaphragmatic paralysis, ?? Liver enlargement, Advice USG and CT chest and abdomen for further evaluation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+
+- **Right Hemidiaphragm appears elevated (difference of >1.5 cm), ? diaphragmatic paralysis, ?? Liver enlargement.**
+
+- Trachea is central.
+
+- Bilateral hila appear non-bulky.
+
+- Bilateral visualized lung fields appear clear.
+
+- Cardiac shadow appears normal.
+
+- Right dome of diaphragm appear normal.
+
+- Bilateral Costophrenic angles appear normal.
+
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression - Right Hemidiaphragm appears elevated, ? diaphragmatic paralysis, ?? Liver enlargement.**
+
+**Advice – USG and CT chest and abdomen for further evaluation.**"
+cxr_train_r2_000005,CXR,R2,"Left hilum appears bulky, advice CT chest for further evaluation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Left hilum appears bulky.**
+- Trachea is central.
+- Right hilum appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression –** **Left hilum appears bulky.**  
+**Advice CT Chest for further evaluation**"
+cxr_train_r2_000006,CXR,R2,Right middle zone shows multiple air space opacities,"# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- **Right middle zone shows multiple air space opacities. Rest of the visualized lung fields appear clear.**
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Right middle zone shows multiple air space opacities**"
+cxr_train_r2_000007,CXR,R2,Radiodense opacity seen in the right lower zone along with obscuration of the right hemidiaphragm F/S/O right lower zone collapse,"# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- **Radiodense opacity seen in the right lower zone along with obscuration of the right hemidiaphragm, likely Right Lower Zone Collapse**
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Left Costophrenic angles appears normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – F/S/O Right Lower Zone Collapse**"
+cxr_train_r2_000008,CXR,R2,"Crescentic opacity visualized in the aortic shadow, suggestive of aortic calcification, likely age related","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- **Crescentic opacity visualized in the aortic shadow, suggestive of aortic calcification (likely age related).**
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Aortic calcification**"
+cxr_train_r2_000009,CXR,R2,"Bilateral hilar lymphadenopathy and Right Paratracheal lymphadenopathy, ? sarcoidosis","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- **Bilateral hilar lymphadenopathy and Right Paratracheal lymphadenopathy, ?sarcoidosis**
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Bilateral hilar lymphadenopathy and Right Paratracheal lymphadenopathy, ?sarcoidosis**"
+cxr_train_r2_000010,CXR,R2,"trachea deviated to the left sided right lung appears collapsed with hyper-translucency of right lung field zone and absent lung markings, F/S/O tension pneumothorax","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Trachea deviated to the left sided.**
+- **Right lung appears collapsed with hyper-translucency of right lung field zone and absent lung markings.**
+- Bilateral hila appear non-bulky.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – F/S/O Tension Pneumothorax.**"
+cxr_train_r2_000011,CXR,R2,"fibrotic band seen in the right upper zone along with tenting of right hemidiaphragm, F/S/O chronic infective etiology","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- **Fibrotic band seen in the Right Upper Zone along with tenting of right hemidiaphragm, likely chronic infective etiology.**
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – F/S/O chronic infective etiology**"
+cxr_train_r2_000012,CXR,R2,globular enlargement of cardiac shadow along with widening of carinal angle suggestive of pericardial effusion,"# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Globular enlargement of cardiac shadow along with widening of carinal angle, suggestive of pericardial effusion.**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Pericardial effusion**"
+cxr_train_r2_000013,CXR,R2,"breach in cortical continuity of 5th and 6th posterior rib shadows, suggestive of 5th and 6th rib fracture","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+
+- **Breach in cortical continuity of 5th and 6th posterior rib shadows, suggestive fracture.**
+
+- Trachea is central.
+
+- Bilateral hila appear non-bulky.
+
+- Bilateral visualized lung fields appear clear.
+
+- Cardiac shadow appears normal.
+
+- Bilateral domes of diaphragm appear normal.
+
+- Bilateral Costophrenic angles appear normal.
+
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – 5th and 6th rib fracture.**"
+cxr_train_r2_000014,CXR,R2,"Thin-walled cavity with air-fluid level visualized in the right lower zone, suggestive of lung abscess in right lower zone","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+
+- **Thin-walled cavity with air-fluid level visualized in the right lower zone, suggestive of lung abscess.**
+
+- Trachea is central.
+
+- Bilateral hila appear non-bulky.
+
+- Cardiac shadow appears normal.
+
+- Bilateral domes of diaphragm appear normal.
+
+- Bilateral Costophrenic angles appear normal.
+
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Lung abscess in Right Lower Zone.**"
+cxr_train_r2_000015,CXR,R2,"visualized lung fields appear hyperinflated, 11 posterior ribs visualised, with decreased markings along with tubular cardiac shadow, likely chronic obstructive pulmonary disease, advice - PFT correlation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Visualized lung fields appear hyperinflated (11 posterior ribs visualized) with decreased markings along with tubular cardiac shadow, likely chronic obstructive pulmonary disease**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression –F/S/O Chronic Obstructive Pulmonary Disease**  
+**Advice - PFT correlation.**"
+cxr_train_r2_000016,CXR,R2,"radio-dense opacity seen in the left upper zone along with a crescentic hyper-translucency around the aortic knuckle, suggestive of left upper lobe collapse","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+
+- **Radio-dense opacity seen in the left upper zone along with a crescentic hyper-translucency around the aortic knuckle, suggestive of left upper lobe collapse.**
+
+- Trachea is central.
+
+- Bilateral hila appear non-bulky.
+
+- Cardiac shadow appears normal.
+
+- Bilateral domes of diaphragm appear normal.
+
+- Bilateral Costophrenic angles appear normal.
+
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – F/S/O of Left Upper Lobe Collapse**"
+cxr_train_r2_000017,CXR,R2,"Multiple small nodules seen scattered throughout bilateral lung fields, likely miliary tuberculosis","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Multiple small nodules seen scattered throughout bilateral lung fields, likely miliary tuberculosis**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Miliary tuberculosis**"
+cxr_train_r2_000018,CXR,R2,"retrocardiac opacity visualized with an air-fluid level likely hiatal hernia, advice – CT correlation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Retrocardiac opacity visualized with an air-fluid level, ?Hiatal Hernia**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+- **Impression – ?Hiatal Hernia**
+  **Advice – CT correlation.**"
+cxr_train_r2_000019,CXR,R2,"reticular opacities seen in right upper and middle zones, ? interstitial disease, advice - HRCT and clinical correlation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- **Reticular opacities seen in Right Upper and Middle zones,? Interstitial disease.**
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – Reticular opacities seen in Right Upper and Middle zones, ? Interstitial disease**  
+**Advice – HRCT and clinical correlation**"
+cxr_train_r2_000020,CXR,R2,"radio-dense opacity seen in right lower zone with air bronchograms, thin walled cystic cavity seen in the right lower and middle zone, suggestive of acute infective etiology, ?staphylococcus aureus, advice – clinical and microbiological correlation","# CXR-PA
+
+- Well exposed, non-rotated, inspiratory film.
+- Radio-dense opacity seen in right lower zone with air bronchograms, suggestive of consolidation
+- Thin walled cystic cavity seen in the right lower and middle zone, likely pneumatocele.
+- Trachea is central.
+- Bilateral hila appear non-bulky.
+- Bilateral visualized lung fields appear clear.
+- Cardiac shadow appears normal.
+- Bilateral domes of diaphragm appear normal.
+- Bilateral Costophrenic angles appear normal.
+- Rest of the visualized soft tissue structures and bones appear normal.
+
+**Impression – F/S/O acute infective etiology, ?Staphylococcus aureus**
+**Advice – Clinical and microbiological correlation**"

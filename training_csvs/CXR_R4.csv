@@ -1,0 +1,411 @@
+record_id,modality,radiologist,keywords,report
+cxr_train_r4_000001,CXR,R4,AIR FLUID LEVEL IN RIGHT HEMITHORAX WITH ABSENCE OF LUNG MARKINGS ABOVE AIR FLUID LEVEL,"# CHEST X-RAY PA VIEW
+
+_Large air fluid level seen in the right hemithorax with absence of lung markings above the air fluid level._
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **features suggestive of hydropneumothorax**"
+cxr_train_r4_000002,CXR,R4,"radiolucent rim outlining the cardiac silhouette seen separating from lung fields by thin soft tissue, pneumopericardium","# CHEST X-RAY PA VIEW 
+
+_Radiolucent rim outlining the cardiac silhouette seen separating from lung fields by thin soft tissue._
+
+Trachea is centrally placed – normal.​
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **PNEUMOPERICARDIUM**"
+cxr_train_r4_000003,CXR,R4,opacification of left hemithorax with mediastinal shift to left causing compensatory hyperinflation of right lung,"# CHEST X-RAY PA VIEW 
+
+_Opacification of left hemithorax with mediastinal shift to the left side._
+
+_Crowding is ribs noted on the left side._
+
+_Compensatory hyperinflation of right lung noted._
+
+_Trachea is shifted to the left._
+
+Right lung appears normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:- STATUS POST LEFT PNEUMONECTOMY, PRESENT STUDY SHOWS -**
+
+- **UNREMARKABLE RIGHT HEMITHORAX.**"
+cxr_train_r4_000004,CXR,R4,"Circular radiopaque object seen at the C6-T1 level, foreign body in esophagus","# CHEST X-RAY PA VIEW
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+_Circular radiopaque object seen at the C6-T1 level._
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **FOREIGN BODY IN ESOPHAGUS.**"
+cxr_train_r4_000005,CXR,R4,"multiple gas filled bowel loops in the right hemithorax with trachea and mediastinal shift to left, right sided congenital diaphragmatic hernia","# CHEST X-RAY AP VIEW (PORTABLE)
+
+_Multiple gas filled bowel loops in the right hemithorax._
+
+_Trachea and mediastinum mildly shifted to the left side._
+
+Left lung appears to be normal.
+
+Cardiophrenic angles appear normal.
+
+Left diaphragm appears normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **RIGHT SIDED CONGENITAL DIAPHRAGMATIC HERNIA.**"
+cxr_train_r4_000006,CXR,R4,"increased cardiothoracic ratio with globular shaped cardiac borders, pericardial effusion","# CHEST X-RAY PA VIEW 
+
+_Increased cardiothoracic ratio with a globular shaped cardiac borders._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and angles appear normal.
+
+Cardiophrenic angles appear blunted.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **PERICARDIAL EFFUSION.**"
+cxr_train_r4_000007,CXR,R4,"radiolucent areas noted in the soft tissues of chest wall and neck, subcutaneous emphysema","# CHEST X-RAY PA VIEW 
+
+_Radiolucent areas noted in the soft tissues of chest wall and neck._
+
+_No evident pneumothorax or pneumomediastinum._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.​
+
+Aorta – Normal.​
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **SUBCUTANEOUS EMPHYSEMA.**"
+cxr_train_r4_000008,CXR,R4,"retrocardiac opacity with air fluid level, hiatus hernia","# CHEST X-RAY PA VIEW
+
+_Retrocardiac opacity with air fluid level noted._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **HIATUS HERNIA.**"
+cxr_train_r4_000009,CXR,R4,"cardiac apex pointing towards right and aortic arch on right side with gastric bubble beneath right hemidiaphragm, situs inversus, suggested CT thorax for further evaluation","# CHEST X-RAY PA VIEW 
+
+_Cardiac apex is pointing towards right side._
+
+_Aortic arch noted on the right side._
+
+_Gastric bubble is seen beneath the right hemidiaphragm._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.​
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **SITUS INVERSUS.**
+
+- Suggested: CT thorax for further evaluation."
+cxr_train_r4_000010,CXR,R4,"linear lucencies noted outlining the heart and great vessels, pneumomediastinum, suggested CT thorax for further evaluation","# CHEST X-RAY PA VIEW 
+
+_Linear lucencies noted outlining the heart and great vessels._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.​
+
+Aorta – Normal.​
+
+Costophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **PNEUMOMEDIASTINUM.**
+
+- Suggested: CT thorax for further evaluation."
+cxr_train_r4_000011,CXR,R4,"widened mediastinum with a well defined bulge in the descending aorta, aortic aneurysm","# CHEST X-RAY PA VIEW 
+
+_Mediastinum appears widened with a well defined bulge along the descending aorta._
+
+_Aortic knob appears prominent._
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.​
+
+Aorta – Normal.​
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **AORTIC ANEURYSM.**"
+cxr_train_r4_000012,CXR,R4,"irregularity and callus formation noted along the 6th and 7th posterior ribs, healing 6th and 7th rib fracture.","# CHEST X-RAY PA VIEW 
+
+_Irregularity and callus formation noted along the 6th and 7th posterior ribs - suggestive of healing rib fractures._
+
+No evident pneumothorax or pleural effusion noted
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.​
+
+Aorta – Normal.​
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **HEALING 6TH AND 7TH RIB FRACTURE.**"
+cxr_train_r4_000013,CXR,R4,pacemaker device noted in the left anterior chest wall with leads in appropriate locations,"# CHEST X-RAY PA VIEW 
+
+_Pacemaker device noted in the left anterior chest wall._
+
+Leads appear intact and in appropriate locations.
+
+No evidence of pneumothorax.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **NO SIGNIFICANT ABNORMALITY DETECTED.**"
+cxr_train_r4_000014,CXR,R4,"soft tissue density seen at the left hilar region, left hilar mass, suggested CT thorax for further evaluation.","# CHEST X-RAY PA VIEW
+
+Soft tissue density is seen at the left hilar region, obscuring the pulmonary vessels.
+
+There is no evidence of calcification or cavitation of the lesion.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **LEFT HILAR MASS.**
+
+- Suggested: CT thorax for further evaluation."
+cxr_train_r4_000015,CXR,R4,"homogenous opacity in the right upper zone in the region of azygos lobe noted, azygos fissure is seen demarcating the opacity, consolidation of azygous lobe, suggested CT thorax for further evaluation","# CHEST X-RAY PA VIEW
+
+Homogenous opacity in the right upper zone in the region of azygos lobe noted. Azygos fissure is seen demarcating the opacity.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **CONSOLIDATION OF AZYGOS LOBE.**
+
+- Suggested: CT thorax for further evaluation"
+cxr_train_r4_000016,CXR,R4,"calcific curvilinear radiopaque rim along the inferior aspect of heart in the region of mitral valve annulus, mitral annular calcification, suggested echocardiogram","# CHEST X-RAY PA VIEW
+
+Calcific curvilinear radiopaque rim is seen in the region of mitral valve annulus.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **MITRAL ANNULAR CALCIFICATION.**
+
+- Suggested: Echocardiogram"
+cxr_train_r4_000017,CXR,R4,"well defined soft tissue shadow on superior mediastinum on right side, normal thymic shadow for age","# CHEST X-RAY PA VIEW
+
+Well defined soft tissue shadow on superior mediastinum on right side.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **NORMAL THYMIC SHADOW FOR AGE.**"
+cxr_train_r4_000018,CXR,R4,"expansile broad and deformed appearance of multiple posterior ribs on both sides, extramedullary hematopoiesis, suggested: CT thorax for further evaluation","# CHEST X-RAY PA VIEW
+
+Expansile, broad and deformed appearance of the multiple posterior ribs on both sides.
+
+Both lung fields appear normal upto extent visualised.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **EXTRAMEDULLARY HEMATOPOIESIS.**
+
+- Suggested: CT thorax for further evaluation."
+cxr_train_r4_000019,CXR,R4,"smooth elevation of right hemidiaphragm with well defined contour, right diaphragmatic eventration, suggested: further evaluation if symptomatic","# CHEST X-RAY PA VIEW
+
+Smooth, elevated right hemidiaphragm noted with well defined contour.
+
+No evidence of diaphragmatic rupture or herniation.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic and cardiophrenic angles appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **RIGHT DIAPHRAGMATIC EVENTRATION.**
+
+- Suggested: Further evaluation if symptomatic."
+cxr_train_r4_000020,CXR,R4,"curvilinear calcific densities noted along the right and inferior heart borders, pericardial calcification, suggested further evaluation to rule out constrictive pericarditis","# CHEST X-RAY PA VIEW
+
+Curvilinear calcific densities noted along the right and inferior heart borders.
+
+Both lung fields appear normal.
+
+Trachea is centrally placed – normal.
+
+Aorta – Normal.
+
+Costophrenic angles appear normal.
+
+Both diaphragms appear normal.
+
+Visualized soft tissues and bones appear normal.
+
+**IMPRESSION:-**
+
+- **PERICARDIAL CALCIFICATION.**
+
+- Suggested: Further evaluation to rule out constrictive pericarditis."

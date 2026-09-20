@@ -1,0 +1,230 @@
+record_id,modality,radiologist,keywords,report
+cxr_train_r3_000001,CXR,R3,"bowel loops noted in the left hemithorax, underlying left lung appears collapsed, trachea appears to be placed slightly towards the right likely left diaphragmatic hernia","Diaphragmatic hernia
+
+
+This is an erect PA chest radiograph.  
+Bowel loops noted in the left hemithorax.  
+Underlying left lung appears collapsed.  
+Trachea appears to be placed slightly towards the right.  
+No evidence of pleural effusion.  
+Right hemithorax appears normal.
+
+Impression : left diaphragmatic hernia."
+cxr_train_r3_000002,CXR,R3,"reticular opacities, predominantly in the lower lobe in left lung, likely  
+fibrosis, HRCT chest advised","ILD
+
+
+This is an erect PA chest radiograph.  
+Left lung shows reticular opacities, predominantly in the lower lobe.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+Right hemithorax appears normal.
+
+Impression :Reticular opacities in left lung, likely fibrosis . HRCT chest advised."
+cxr_train_r3_000003,CXR,R3,"decreased anteroposterior diameter of thorax at the level of sternum,  
+likely pes excavatum","Pes excavatum
+
+
+This is a lateral chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Anteroposterior diameter of thorax appears to be reduced at the level of sternum
+
+Impression : Decreased anteroposterior diameter of thorax,likely pes excavatum."
+cxr_train_r3_000004,CXR,R3,left hilar prominence with few calcifications likely lymphadenopathy,"Hilar lymphadenopathy
+
+
+This is an erect PA chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears prominent on the left side and shows few calcifications.
+
+Impression : Left hilar prominence with few calcifications, likely lymphadenopathy."
+cxr_train_r3_000005,CXR,R3,central line and ET tube noted in situ,"ICU
+
+
+This is a supine AP chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Central line and ET tube noted in situ.
+
+Impression : Central line and ET tube noted in situ."
+cxr_train_r3_000006,CXR,R3,kyphotic deformity noted with T10 vertebral prominence,"Kyphosis
+
+
+This is a lateral chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Kyphotic deformity noted with T10 vertebral prominence.
+
+Impression : Kyphotic deformity as described above."
+cxr_train_r3_000007,CXR,R3,"lateral bending of spine towards left side noted, likely left side scoliosis","Scoliosis
+
+
+This is an erect PA chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Lateral bending of spine towards left side noted.
+
+Impression : Left side scoliosis."
+cxr_train_r3_000008,CXR,R3,pacemaker with battery and electrodes noted,"Pacemaker
+
+
+This is an erect PA chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Pacemaker with battery and electrodes noted.
+
+Impression : Pacemaker seen."
+cxr_train_r3_000009,CXR,R3,ICD bilateral,"ICD
+
+
+This is an erect PA chest radiograph.  
+ICD noted bilaterally.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : ICD bilateral."
+cxr_train_r3_000010,CXR,R3,"enlarged cardiac silhouette, cardiomegaly","Cardiomegaly
+
+
+This is an erect PA chest radiograph.  
+Cardiac silhouette appears enlarged.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : Cardiomegaly."
+cxr_train_r3_000011,CXR,R3,circular radiodensity in esophagus foreign body,"Foreignbody
+
+
+This is an erect PA chest radiograph.  
+Circular radiodensity noted in esophagus.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : Foreign body in esophagus."
+cxr_train_r3_000012,CXR,R3,"metallic linear radiopacity noted reaching upto sternum likely stab injury,
+
+HRCT chest advised","Stab
+
+
+This is a lateral chest radiograph.  
+Metallic linear radiopacity noted reaching upto sternum.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : stab injury with metal foreign body in situ, HRCT chest advised."
+cxr_train_r3_000013,CXR,R3,"vertically elongated thoracic cage, barrel chest, obstructive respiratory  
+pathology","Barrel chest
+
+
+This is an erect PA chest radiograph.  
+Thoracic cage appears elongated vertically.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : Barrel chest, likely due to obstructive respiratory pathology."
+cxr_train_r3_000014,CXR,R3,"T11 vertebral body fracture, thoracic spine CT","Vertebral fracture
+
+
+This is a lateral chest radiograph.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Fracture of 11th thoracic vertebral body noted.
+
+Impression : T11 vertebral body fracture, Thoracic spine CT suggested."
+cxr_train_r3_000015,CXR,R3,"sternum radiolucency, irregular shape, HRCT thorax advised","Sternal mass
+
+
+This is a lateral chest radiograph.  
+Irregular shaped radiolucency noted in sternum.  
+Both lungs appear normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Fracture of 11th thoracic vertebral body noted.
+
+Impression : Sternal radiolucency, HRCT thorax advised."
+cxr_train_r3_000016,CXR,R3,"radiopacity arising from the right hilum and obscuring lung parenchyma  
+likely mediastinal mass on right side, HRCT thorax advised, fracture of 11th thoracic  
+vertebral body noted","Mediastinal mass
+
+
+This is an erect PA chest radiograph.  
+Radiopacity noted arising from the right hilum and obscuring adjacent lung  
+parenchyma.  
+Left lung appears normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+Left hilum appears normal.  
+Fracture of 11th thoracic vertebral body noted.
+
+Impression : Mediastinal mass on right side, HRCT thorax advised."
+cxr_train_r3_000017,CXR,R3,"cavities in bilateral lung fields, HRCT thorax advised","Cavities
+
+
+This is an erect PA chest radiograph.  
+Bilateral lungs show few cavitary lesions.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : Cavities in bilateral lung fields, HRCT Thorax advised."
+cxr_train_r3_000018,CXR,R3,"boot shaped cardiac silhouette, likely TOF, CT pulmonary angiography
+
+advised","TOF
+
+
+This is an erect PA chest radiograph.  
+Cardiac silhouette appears boot shaped.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : TOF, CT Pulmonary angiography advised."
+cxr_train_r3_000019,CXR,R3,"prominent aortic knuckle, likely coarctation of aorta, CT Pulmonary  
+angiography advised","Aortic aneurysm
+
+This is an erect PA chest radiograph.
+Prominent aortic knuckle noted.
+Bilateral lungs show few cavitary lesions.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.
+
+Impression : Coarctation of aorta, CT Pulmonary angiography advised."
+cxr_train_r3_000020,CXR,R3,"air noted under diaphragm bilaterally, CECT abdomen advised","Air under diaphragm
+
+
+This is an erect PA chest radiograph.  
+Bilateral lungs normal.  
+Trachea appears to be centrally placed.  
+No evidence of pleural effusion/pneumothorax.  
+hila appears normal.  
+Air noted under diaphragm bilaterally.
+
+Impression : Pneumoperitoneum, CECT abdomen advised."

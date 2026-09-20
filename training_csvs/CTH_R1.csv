@@ -1,0 +1,436 @@
+record_id,modality,radiologist,keywords,report
+cth_train_r1_000001,CTH,R1,Normal study,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Normal study**"
+cth_train_r1_000002,CTH,R1,"A concavoconvex extraaxial collection of maximum width 10 mm underlying the right frontal and parietal bones collection is hypo to isoattanuating to the grey matter shows foci of hyperattenuating areas No subfalcine, transtentorial or tonsillar herniation.","**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **A concavoconvex extraaxial collection of maximum width 10 mm is seen underlying the right frontal and parietal bones. The collection is hypo to isoattanuating to the grey matter and shows foci of hyperattenuating areas. No subfalcine, transtentorial or tonsillar herniation.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Acute on chronic SDH underlying the right frontal and parietal bones. No subfalcine, transtentorial or tonsillar herniation.**"
+cth_train_r1_000003,CTH,R1,Glioencephalomalacic changes are noted in the left fronto-parieto-occipital lobe ex-vacuo dilatation of the left lateral ventricle left parieto-temporal post craniotomy changes,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Glioencephalomalacic changes are noted in the left parieto-occipital lobe and the white matter of left prefrontal gyrus with ex-vacuo dilatation of the occipital horn of the left lateral ventricle.**
+2. **Overlying left parieto-temporal post craniotomy changes noted.**
+3. Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+4. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+5. Bilateral basal ganglia are normal.
+6. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Glioencephalomalacic changes are noted in the left fronto-parieto-occipital lobe with ex-vacuo dilatation of the left lateral ventricle.**
+- **Findings consistent with post-operative changes**"
+cth_train_r1_000004,CTH,R1,A hemorrhage of size 17x 12 mm in the deep white matter of right parietal lobe just lateral to the lentiform nucleus with mild surrounding edema,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **A small area of hemorrhage (17x 12 mm) is seen in the deep white matter of right parietal lobe just lateral to the lentiform nucleus. Mild surrounding edema is present. No significant mass effect or midline shift.**
+2. Rest of the bilateral cerebral parenchyma is normal in attenuation.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **A hemorrhage (17x 12 mm) in the deep white matter of right parietal lobe just lateral to the lentiform nucleus with mild surrounding edema.**"
+cth_train_r1_000005,CTH,R1,Large hyperdense bleed of size 6.7x5.1x3 cm in the right frontal lobe midline shift 6 mm subfalcine herniation with secondary extension into the ventricles basal cisterns convexity sulci Diffuse cerebral edema,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **​Large hyperdense bleed (6.7x5.1x3 cm) is seen in the right frontal lobe, causing significant surrounding edema, mass effect and midline shift (6 mm). Diffuse cerebral edema is present. There is subfalcine herniation of the right frontal lobe. No transtentorial or tonsillar herniation. The hematoma has secondarily bled into the ventricular system, secondarily extending along and outlining the lateral ventricles, third ventricle, aqueduct, fourth ventricle, foramen of Monroe and Luschka. The blood is extending into the basal cisterns and convexity sulci, causing effacement.**
+2. ​Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. ​Bilateral basal ganglia are normal.
+4. ​Falx is not in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Large hyperdense bleed (6.7x5.1x3 cm) in the right frontal lobe, causing midline shift (6 mm) and subfalcine herniation with secondary extension into the ventricles, basal cisterns, convexity sulci. Diffuse cerebral edema.**"
+cth_train_r1_000006,CTH,R1,A concavoconvex extraaxial collection of maximum width 21 mm underlying the left fronto parietal lobes hypo to isoattanuating to the grey matter shows foci of hyperattenuating areas mass effect and midline shift of 5 mm,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **​A concavoconvex extraaxial collection of maximum width 21 mm is seen underlying the left frontal and parietal bones. The collection is hypo to isoattanuating to the grey matter and shows foci of hyperattenuating areas. There is mass effect and midline shift (5 mm). No subfalcine, transtentorial or tonsillar herniation.**
+2. ​Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. ​Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. ​Bilateral basal ganglia are normal.
+5. ​Falx is not in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Acute on chronic SDH (width 21 mm) underlying the left frontal and parietal bones, causing mass effect and midline shift (5 mm). No subfalcine, transtentorial or tonsillar herniation.**"
+cth_train_r1_000007,CTH,R1,Large hyperdense soft tissue mass with few areas of calcification within centred in bilateral ethmoid sinus causing its expansion and measuring 7 x 6.6 x 7.2 cm(AP xT CC). eroding roof of ethmoid air cells invasion of the bilateral basifrontal region surrounding edema and areas of intraparenchymal hemorrhage with suspicious cyst in right frontal region The lateral ventricles narrowed because of perilesional edema mild mildline shift of 3mm to left Laterally bilateral lamina papyracea eroded mass also invading into bilateral maxillary sinus and frontal sinus. Anteriorly mass reaching till the nasal cavity and frontal bone Inferiorly mass is reaching till the hard palate Posteriorly mass reaching into the sphenoid sinus erosions and rarefaction of sinus wall Bilateral lateral ventricles effaced,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Large hyperdense soft tissue mass with few areas of calcification within centred in bilateral ethmoid sinus causing its expansion and measuring 7 x 6.6 x 7.2 cm(AP xT CC).**
+2. **Superiorly mass is eroding roof of ethmoid air cells with invasion of the bilateral basifrontal region of brain with surrounding edema and areas of intraparenchymal hemorrhage with suspicious cyst in right frontal region.**
+3. **The lateral ventricles are narrowed because of perilesional edema with mild mildline shift of 3mm to left is seen. Laterally, the mass has eroded bilateral lamina papyracea and mass is also invading into bilateral maxillary sinus and frontal sinus. Anteriorly mass is reaching till the nasal cavity and frontal bone. Inferiorly mass is reaching till the hard palate. Posteriorly mass reaching into the sphenoid sinus erosions and rarefaction of sinus wall. Bilateral lateral ventricles are effaced.**
+4. Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+5. 3rd ventricle is normal in shape, size and position.
+6. Bilateral basal ganglia are normal.
+7. Falx is not in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Large hyperhense mass with areas of calcification and peripheral cysts and hemorrhage epicentred in bilateral ethmoid sinus with intracranial and intraorbital extension as descibed. Possibilities- 1.Esthesioneuroblastoma 2.undifferentiated sionasal Ca 3. Lymphoma**"
+cth_train_r1_000008,CTH,R1,Prominence of bilateral sulcal spaces cisterns ventricles suggestive of age related diffuse cerebral atrophy changes,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Prominence of bilateral sulcal spaces, cisterns and ventricles suggestive of age related diffuse cerebral atrophy changes.**
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Age related diffuse cerebral atrophy changes.**"
+cth_train_r1_000009,CTH,R1,Ill defined hypodense area seen in left parieto-temporal region with average attenuation 11-13 HU loss of gray-white matter differentiation a midline shift of 12 mm towards right side suggestive of late sub-acute to chronic infarct,"**NCCT HEAD**
+
+**FINDINGS:**  
+**SUPRATENTORIAL AREA:**  
+1. **An ill defined hypodense area seen in left parieto-temporal region with average attenuation 11-13 HU and loss of gray-white matter differentiation and a midline shift of 12 mm towards right side suggestive of late sub-acute to chronic infarct.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position. 
+3. Bilateral basal ganglia are normal. 
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+1. Cerebellar parenchyma shows normal attenuation. 
+2. Area of CP angle and the brainstem are normal. 
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Late sub-acute to chronic infarct.**"
+cth_train_r1_000010,CTH,R1,"comminuted displaced fracture seen involving the lateral walls and floor of right orbit, lateral and anterior wall of right maxillary sinus and right zygomatic arch.","**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+1. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen. 
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position. 
+3. Bilateral basal ganglia are normal. 
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+1. Cerebellar parenchyma shows normal attenuation. 
+2. Area of CP angle and the brainstem are normal. 
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvarium: **comminuted, displaced fracture seen involving the lateral walls and floor of right orbit, lateral and anterior wall of right maxillary sinus and right zygomatic arch. It is associated with mild soft tissue thickening involving right maxillary sinus.**
+
+**Impression:**
+
+- **Comminuted, displaced fracture seen involving the lateral walls and floor of right orbit, lateral and anterior wall of right maxillary sinus and right zygomatic arch.**"
+cth_train_r1_000011,CTH,R1,A well defined hypodense lesion of average attenuation 130 HU measuring 2.6mm * 2.8 mm * 4.7 mm (AP*TRA*CC) noted in right frontal lobe likely calcified granuloma,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **​A well defined hypodense lesion of average attenuation 130 HU measuring 2.6mm * 2.8 mm * 4.7 mm (AP*TRA*CC) noted in right frontal lobe s/o calcified granuloma.**
+2. ​Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. ​Bilateral basal ganglia are normal.
+4. ​Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+_​Note made of DNS towards left side_
+_​Note made of bilateral maxillary sinusitis._
+
+**Impression:**
+
+- **Small calcified granuloma in right frontal lobe as described**"
+cth_train_r1_000012,CTH,R1,Mild age related cerebral atrophy in form of prominence of bilateral sulcal spaces,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen. **Mild age related cerebral atrophy seen in form of prominence of bilateral sulcal spaces.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Mild age related cerebral atrophy.**"
+cth_train_r1_000013,CTH,R1,Intraparenchymal hematoma of size 4*3*3 cm (AP*TRA*CC) seen in right parietal lobe and GC region secondary edema effacement of bilateral sulcal spaces right lateral ventricle and midline shift of 9.4 mm towards left side transtentorial herniation.,"**NCCT HEAD**
+
+**FINDINGS:**
+
+**​ SUPRATENTORIAL AREA:**
+1. **Intraparenchymal hematoma of size 4\*3\*3 cm (AP\*TRA\*CC) is seen in right parietal lobe and GC region with secondary edema, effacement of bilateral sulcal spaces, right lateral ventricle and midline shift of 9.4 mm towards left side with transtentorial herniation.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is not in midline.
+
+**POSTERIOR FOSSA:**
+
+1.​ Cerebellar parenchyma shows normal attenuation.
+2.​ Area of CP angle and the brainstem are normal.
+3.​ Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Intraparenchymal hematoma in right side GC region extending into parietal region with midline shift and transtentorial herniation as described.**"
+cth_train_r1_000014,CTH,R1,Mild prominence of bilateral uncal spaces predominantly in bilateral parietal lobes Few areas of hypodensity noted in bilateral centrum semiovale advice clinical correlation,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Mild prominence of bilateral uncal spaces predominantly in bilateral parietal lobe. Few areas of hypodensity noted in bilateral centrum semiovale.**  
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **White matter hypodensities in bilateral centrum semi ovale- post ictal edema.**
+- **Mild diffuse cerebral atrophic changes. Adv: clinical correlation.**"
+cth_train_r1_000015,CTH,R1,"Few normal to oval hypodense lesions with hyperdense rim seen in right cerebral hemisphere and left frontal region (Intra-axial) surrounding white matter edema effacement of adjacent sulcal spaces, third ventricle resultant mild dilatation of bilateral lateral ventricles midline shift of 9 mm Large post craniectomy defect seen in right side with herniation of brain parenchyma.","**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Few normal to oval hypodense lesions with hyperdense rim are seen in right cerebral hemisphere and left frontal region (Intra-axial) with surrounding white matter edema causing effacement of adjacent sulcal spaces, third ventricle with resultant mild dilatation of bilateral lateral ventricles and midline shift of 9 mm. Large post craniectomy defect seen in right side with herniation of brain parenchyma.**
+2. Bilateral basal ganglia are normal.
+3. Falx is not in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Intraaxial hypodense lesions with surrounding edema and mass defect as described.**"
+cth_train_r1_000016,CTH,R1,Ill defined hypodensities of average attenuation 12-13 HU seen involving left caudate anterior internal capsule putamenn suggestive of acute to subacute infarct.,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Ill defined hypodensities of average attenuation 12-13 HU seen involving left caudate, anterior internal capsule and putamen suggestive of acute to subacute infarct.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Acute to subacute infarct of GC region as described.**
+- **Adv : clinical correlation**"
+cth_train_r1_000017,CTH,R1,Ill defined hypodensity of average attenuation 15-16 HU seen involving right occipital lobe loss of gray white matter differentiation suggestive of subacute infarct No evidence of hemorrhagic transformation,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **Ill defined hypodensity of average attenuation 15-16 HU seen involving right occipital lobe with loss of gray white matter differentiation suggestive of subacute infarct. No evidence of hemorrhagic transformation.**
+2. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+3. Bilateral basal ganglia are normal.
+4. Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Subacute infarct involving right occipital lobe.**
+
+- **Adv : clinical correlation**"
+cth_train_r1_000018,CTH,R1,Large area of glioencephalomalacic changes involving right fronto-temporo-parietal region ex-vacuo dilatation of right lateral ventricle Mild diffuse age related cerebral atrophic changes,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. ​**Large area of glioencephalomalacic changes is seen involving right fronto-temporo-parietal region with ex-vacuo dilatation of right lateral ventricle.**
+2. ​Left lateral and 3rd ventricle are normal in shape, size and position.
+3. ​Bilateral basal ganglia are normal.
+4. ​Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Glioencephalomalacic changes in right cerebral hemisphere.**
+- **Mild diffuse cerebral atrophic changes : age related.**"
+cth_train_r1_000019,CTH,R1,Subdural chronic collection overlying left fronto-temporal lobe Convexity of maximum 4.6 mm thickness with dependent hyperdensity of average attenuation 50-60 HU within sugestive of acute on chronic SDH Ventricular system collapsed shunt tip seen in right lateral ventricle,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. **​Subdural chronic collection is seen overlying left fronto-temporal lobe. Convexity of maximum 4.6 mm thickness with dependent hyperdensity of average attenuation 50-60 HU seen within sugestive of acute on chronic SDH.**
+2. ​Ventricular system appears collapsed with shunt tip seen in right lateral ventricle.
+3. ​Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. ​Bilateral basal ganglia are normal.
+5. ​Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Acute on chronic SDH.**
+- **S/P VP shunt**"
+cth_train_r1_000020,CTH,R1,Calcified granuloma without perilesional edema in right precentral gyrus of right lobe of size- 5*4 mm atleast 3 mildly irregular calcific foci noted in the pineal gland region-likely physiological,"**NCCT HEAD**
+
+**FINDINGS:**
+**SUPRATENTORIAL AREA:**
+
+1. ​**Calcified granuloma seen without perilesional edema in right precentral gyrus of right lobe of size- 5*4 mm**
+2. **Multiple (atleast 3) mildly irregular calcific foci noted in the pineal gland region-likely physiological.**
+3. ​Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. ​Bilateral basal ganglia are normal.
+5. ​Falx is in midline.
+
+**POSTERIOR FOSSA:**
+
+1. ​Cerebellar parenchyma shows normal attenuation.
+2. ​Area of CP angle and the brainstem are normal.
+3. ​Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
+
+**Impression:**
+
+- **Calcified granuloma in right frontal lobe without perilesional edema.**"

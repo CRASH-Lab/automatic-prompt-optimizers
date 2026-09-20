@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
-"""Run GEPA on radiology JSONL training data only."""
+"""Run GEPA on the per-selection radiology training CSVs only.
+
+Training data lives in training_csvs/<selection>.csv (one file per
+selection, e.g. CTH_R1.csv), generated from dataset_jsonl/ by
+scripts/build_training_csvs.py. Run that script first if training_csvs/
+is missing or out of date.
+"""
 
 from __future__ import annotations
 
 import argparse
 import contextlib
+import csv
 import datetime
 import json
 import logging
@@ -40,9 +47,7 @@ if removed_script_path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 
-DATASET_ROOT = Path(
-    "/Users/sid/Documents/CRASH LABS/GITHUB/medical-doc-to-markdown/dataset_jsonl"
-)
+DATASET_ROOT = Path(__file__).resolve().parent / "training_csvs"
 REFLECTION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_API_BASE = "http://localhost:11434"
@@ -152,22 +157,19 @@ def example_from_row(row: dict) -> dspy.Example:
 
 
 def load_data_by_selection(dataset_root: Path = DATASET_ROOT) -> dict[str, list[dspy.Example]]:
-    train_files = sorted(dataset_root.glob("*/train/*/*.jsonl"))
+    train_files = sorted(dataset_root.glob("*.csv"))
     if not train_files:
-        raise ValueError(f"No training JSONL files found under {dataset_root}")
+        raise ValueError(
+            f"No training CSVs found under {dataset_root}. "
+            "Run scripts/build_training_csvs.py first."
+        )
 
     examples_by_selection: dict[str, list[dspy.Example]] = {}
     for path in train_files:
-        if "test" in [part.lower() for part in path.parts]:
-            raise ValueError(f"Refusing to read test file: {path}")
-
-        modality = path.parts[-4]
-        radiologist = path.parent.name
-        selection = f"{modality}_{radiologist}"
+        selection = path.stem
         examples_by_selection.setdefault(selection, [])
         with path.open(encoding="utf-8") as file:
-            for line in file:
-                row = json.loads(line)
+            for row in csv.DictReader(file):
                 examples_by_selection[selection].append(example_from_row(row))
 
     return examples_by_selection

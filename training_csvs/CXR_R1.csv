@@ -1,0 +1,296 @@
+record_id,modality,radiologist,keywords,report
+cxr_train_r1_000001,CXR,R1,normal study,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angle appear normal.
+5. Bilateral domes of diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+- Note is made of bilateral cervical ribs.
+
+**IMPRESSION:**
+
+- **Normal study**"
+cxr_train_r1_000002,CXR,R1,Right dome of diaphragm higher than the left > 3 cm radiodensity below the right hemidiaphragm liver border visualised separately likely subdiaphragmatic collection advice USG correlation,"**Findings:**
+
+1. Well exposed, full inspiratory, right rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. **Right dome of diaphragm higher than the left > 3 cm with a radiodensity below the right hemi-diaphragm, liver border visualised separately, likely a subdiaphragmatic collection.** Left dome of diaphragm normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **F/S/O right subdiaphragmatic collection. Advice USG correlation.**"
+cxr_train_r1_000003,CXR,R1,Fibrocalcific changes and collapse in the right lung upper zone suggestive of old infective sequelae. Bulky and hazy right hila with right sides blunted CP angle likely acute on chronic infective changes.,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated
+2. **Trachea shifted towards the right.**
+3. **Right side hila appears bulky, hazy and higher than the left likely hilar lymph nodes. Left hila appears normal.**
+4. **Right CP angle blunted ? pleural effusion. Left CP angle appears normal.**
+5. Bilateral domes of the diaphragm appear normal.
+6.**Fibrotic bands with nodular opacities seen in the right lung upper zone likely fibrocalcific changes. Right lung upper zone opacified suggestive of right lung upper zone collapse.**
+7. Left lung field appears normal.
+8. Cardiac silhouette appears normal.
+9. **Decreased rib space between right sided 2nd, 3rd, 4th ribs.**
+10. Rest of the visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Fibrocalcific changes and collapse in the right lung upper zone suggestive of old infective sequelae.**
+- **Bulky and hazy right hila with right sides blunted CP angle, likely acute on chronic infective changes.**"
+cxr_train_r1_000004,CXR,R1,reticulonodular opacities in bilateral lung fields suggestive of interstitial lung disease,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. **Bilateral visualised lung fields show reticulonodular opacities predominantly in the lower zones.**
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION: Reticulonodular opacities in bilateral lung fields suggestive of interstitial lung disease.**"
+cxr_train_r1_000005,CXR,R1,Right side pleural effusion,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. **Right CP angle blunted with fluid tracking along the lateral wall suggestive of pleural effusion. Left CP angle appears normal.**
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Right sided pleural effusion as described.**"
+cxr_train_r1_000006,CXR,R1,right middle lobe consolidation right bulky hilum likely infective,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly left rotated.
+2. Trachea in midline.
+3. **Right hilum appears bulky,** left hilum appears normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. **Right lung field shows a radio-opacity in the left middle zone silhouetting the right heart border with air bronchogram within likely right middle lobe consolidation.** Left lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Right middle lobe consolidation with right bulky hilum, likely infective etiology.**"
+cxr_train_r1_000007,CXR,R1,Thickened paratracheal stripe Bilateral hila bulky homogenous radio-opacity with air bronchogram within in left lung fields likely pneumonia,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. **Thickened paratracheal stripe.**
+4. **Bilateral hila bulky.**
+5. Bilateral CP angles appear normal.
+6. Bilateral domes of the diaphragm appear normal.
+7. **Left lung fields show a homogenous radio-opacity with air bronchogram within, likely consolidation.** Right visualised lung fields appear normal.
+8. Cardiac silhouette appears normal.
+9. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+**F/S/O acute infective changes-pneumonia**"
+cxr_train_r1_000008,CXR,R1,Cortical breach in left side 5th 6th and 7th ribs fragments undisplaced multiple rib fractures,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. **Cortical breach noted in left sided 5th 6th and 7th ribs, fragments undisplaced, suggestive of multiple rib fractures.**
+9. Rest of the Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Cortical breach noted in left sided 5th 6th and 7th ribs, fragments undisplaced-multiple rib fractures.**"
+cxr_train_r1_000009,CXR,R1,trachea deviated to left hyperlucency in right lung peripheral to lateral lung margin without bronchovascular markings suggestive of right sided pneumothorax cardiac silhouette shifted to left,"**Findings:**
+
+1. Well exposed, full inspiratory, right rotated.
+2. **Trachea deviated towards left.**
+3. Left hila normal, right not visualised, overlapped by vertebrae.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. **Hyperlucency in the region of the right lung field peripheral to the right lung lateral border without any bronchovascular markings, right sided pneumothorax. Left lung fields appear normal.**
+7. **Cardiac silhouette appears shifted towards left.**
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Right pneumothorax.**"
+cxr_train_r1_000010,CXR,R1,Left CP angle obscured likely by breast shadow,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. **Left CP angle obscured ?soft tissue (breast) shadow. Right CP angle appears normal.**
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Left CP angle obscured.**"
+cxr_train_r1_000011,CXR,R1,"expiratory film, Cardiothoracic ratio >50 % advice repeat xray with full inspiration","**Findings:**
+
+1. Well exposed, expiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. **Cardiothoracic ratio appears to be increased (>50 %), however not reliable as expiratory film. Advice: repeat chest X-ray with full inspiration.**
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Cardiothoracic ratio appears to be increased (>50 %). Advice: repeat chest X-ray with full inspiration**"
+cxr_train_r1_000012,CXR,R1,Cardiothoracic ratio >50 % grade 1 cardiomegaly bridging osteophytes in vertebrae suggestive of degenerative joint disease,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. **Cardiothoracic ratio >50 %, grade 1 cardiomegaly.**
+8. **Visualised vertebrae show bridging osteophytes.**
+
+**IMPRESSION:**
+
+- **Grade 1 cardiomegaly. Advice: ECHO if clinically indicated.**
+- **Degenerative joint disease.**"
+cxr_train_r1_000013,CXR,R1,air under the right hemidiaphragm suggestive of pneumoperitoneum Cardiothoracic ratio >50 % grade 1 cardiomegaly Visualised vertebrae show marginal osteophytes likely degenerative joint disease,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly left rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal in contour. **Note is made of air under the right hemidiaphragm suggestive of pneumoperitoneum.**
+6. Bilateral visualised lung fields appear normal.
+7. **Cardiothoracic ratio >50 %, grade 1 cardiomegaly.**
+8. **Visualised vertebrae show marginal osteophytes.**
+
+**IMPRESSION:**
+
+- **Pneumoperitoneum.**
+- **Grade 1 cardiomegaly. Advice: ECHO if clinically indicated.**
+- **Degenerative joint disease.**"
+cxr_train_r1_000014,CXR,R1,degenerative joint disease,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. Bilateral visualised lung fields appear normal.
+7. Cardiac silhouette appears normal.
+8. **Visualised vertebrae show marginal osteophytes suggestive of degenerative changes.**
+9. Other visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Degenerative joint disease.**"
+cxr_train_r1_000015,CXR,R1,A well defined round radio-opacity seen in the lateral part of right lung lower lobe of approximate diameter 2 cm likely a solitary pulmonary nodule degenerative joint disease,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. **A well defined, round radio-opacity seen in the lateral part of right lung lower lobe of approximate diameter 2 cm likely a solitary pulmonary nodule.** Left lung field appears normal.
+7. Cardiac silhouette appears normal.
+8. **Visualised vertebrae show marginal osteophytes suggestive of degenerative changes.**
+9. Other visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Solitary pulmonary nodule in right lung.**
+- **Degenerative joint disease.**"
+cxr_train_r1_000016,CXR,R1,right lower lung radio-opaque linear band suggestive of basal atelectasis decreased rib spaces between right 6th 7th 8th ribs,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Eventration of the right hemidiaphragm. Left hemidiaphragm appears normal.
+6. **Right lower lung field shows radio-opaque linear bands suggestive of basal atelectasis. Left lung field appears normal.**
+7. Cardiac silhouette appears normal.
+8. **Decreased rib spaces on the right side, between 6th, 7th, 8th ribs.**
+9. Rest of the visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Right lung basal atelectasis.**"
+cxr_train_r1_000017,CXR,R1,Trachea shows a round radioopacity with metal density suggestive of foreign body likely coin in esophagus or airway advice lateral chest xray,"**Findings:**
+
+1.​ Well exposed, full inspiratory, not rotated.
+2.​ Trachea in midline. **Trachea shows a round radio-opacity with metal density suggestive of foreign body likely coin in ?esophagus ??airway.**
+3.​ Bilateral hila appear normal.
+4.​ Bilateral CP angles appear normal.
+5.​ Bilateral domes of the diaphragm appear normal.
+6.​ Bilateral visualised lung fields appear normal.
+7.​ Cardiac silhouette appears normal.
+8.​ Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Foreign body in esophagus > airway. Advice lateral chest x-ray for further delineation.**"
+cxr_train_r1_000018,CXR,R1,Right hilum appears bulky Prominence of pulmonary vasculature in right lung upper zone cephalisation of vessels Right lung confluent hazy opacities suggestive of alveolar edema kerley B lines cardiomegaly features suggestive of grade 2 pulmonary venous hypertension.,"**Findings:**
+
+1. Well exposed, full inspiratory, not rotated.  
+2. Trachea in midline.  
+3. **Right hilum appears bulky. Left hilum appears normal.**  
+4. **Prominence of pulmonary vasculature in right lung upper zone-cephalisation of vessels.**  
+5. Bilateral CP angles appear normal.  
+6. Bilateral domes of the diaphragm appear normal.  
+7. **Right visualised lung fields show confluent hazy opacities suggestive of alveolar edema.**  
+8. **Linear radio-opaque lines near right pleura in the lower zone of right lung perpendicular to the pleura- s/o kerley B lines.**  
+9. Left visualised lung fields appear normal.  
+10. **Cardiac silhouette appears enlarged, CT ratio >50 %- cardiomegaly**   
+11. Visualised bones and soft tissues appear normal.  
+
+**IMPRESSION:**
+
+- **f/s/o grade-2 pulmonary venous hypertension**"
+cxr_train_r1_000019,CXR,R1,Bilateral domes of the diaphragm appear flattened Bilateral visualised lung fields appear hyperlucent decreased bronchovascular markings Diffusely increased rib spaces features consistent with emphysema advice CT correlation,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly right rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appears normal.
+5. **Bilateral domes of the diaphragm appear flattened.**
+6. **Bilateral visualised lung fields appear hyperlucent with decreased bronchovascular markings.**
+7. Cardiac silhouette appears normal.
+8. **Diffusely increased rib spaces.**
+9. Other visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Features consistent with emphysematous lung changes. Advice: CT chest correlation and clinical correlation.**"
+cxr_train_r1_000020,CXR,R1,Bilateral visualised lung fields show diffusely spread small nodular opacities suggestive of miliary tuberculosis,"**Findings:**
+
+1. Well exposed, full inspiratory, mildly left rotated
+2. Trachea in midline.
+3. Bilateral hila appear normal.
+4. Bilateral CP angles appear normal.
+5. Bilateral domes of the diaphragm appear normal.
+6. **Bilateral visualised lung fields show diffusely spread small nodular opacities - miliary pattern**
+7. Cardiac silhouette appears normal.
+8. Visualised bones and soft tissues appear normal.
+
+**IMPRESSION:**
+
+- **Features suggestive of miliary tuberculosis.**"

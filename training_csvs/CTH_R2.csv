@@ -1,0 +1,319 @@
+record_id,modality,radiologist,keywords,report
+cth_train_r2_000001,CTH,R2,Two calcified granulomas seen in the bilateral occipital lobes with no perilesional edema,"CT Head
+
+Study Reveals:
+
+- **Two calcified granulomas seen in the bilateral occipital lobes with no perilesional edema, measuring 6 x 4 mm in right occipital lobe and 5 x 4 mm in left occipital lobe.**
+
+- Rest of the bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria intact.
+
+**IMPRESSION:** **in a k/c/o of seizure disorde the current scan shows, two calcified granulomas in the bilateral occipital lobes with no perilesional edema.**"
+cth_train_r2_000002,CTH,R2,No significant abnormality in NCCT Head study,"CT Head
+
+Study Reveals:
+
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -No significant abnormality in NCCT Head study.**"
+cth_train_r2_000003,CTH,R2,"a ring enhancing hypodense lesion with central necrosis and surrounding edema, features suggestive of a brain abscess in left temporal lobe","CT Head
+
+Study Reveals:
+
+- **A ring enhancing hypodense lesion with central necrosis is seen in the left temporal lobe with surrounding edema, suggestive of Brain Abscess.**
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of a Brain Abscess in left temporal lobe.**"
+cth_train_r2_000004,CTH,R2,"mild age related cerebral and cerebellar atrophy in form of prominence of bilateral sulcal spaces and cerebellar folia, mild age related cerebral and cerebellar atrophy","CT HEAD
+
+Study Reveals:
+
+- **Mild age related cerebral and cerebellar atrophy in form of prominence of bilateral sulcal spaces and cerebellar folia.**
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION- Mild age related cerebral and cerebellar atrophy.**"
+cth_train_r2_000005,CTH,R2,empty sella with bony remodelling seen in the form of sellar widening,"CT HEAD
+
+Study Reveals:
+
+- **Empty sella with bony remodelling seen in the form of sellar widening**
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation. Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+- Note made of soft tissue attenuation contents in the left maxillary sinus likely left maxillary sinusitis.
+
+**IMPRESSION: Empty sella with bony remodelling seen in the form of sellar widening.**"
+cth_train_r2_000006,CTH,R2,"there is evidence of expansion of right frontal, some part of left frontal bone, right parietal bone along with body of sphenoid and right greater wing of sphenoid roof right orbit with mixed ground glass appearance with intact cortex, loss of corticomedullary differentiation and few areas of cystic changes within, features suggestive of craniofacial fibrous dysplasia","CT HEAD
+
+Study Reveals:
+
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Ventricular system appears normal.
+- Basal ganglia appear normal in morphology and attenuation.
+- Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- **There is evidence of expansion of right frontal, some part of left frontal bone, right parietal bone along with body of sphenoid and right greater wing of sphenoid roof right orbit with mixed ground glass appearance with intact cortex, loss of corticomedullary differentiation and few areas of cystic changes within.**
+- **There is associated mild downward and outward displacement of right eye. Bony foramina are preserved.**
+
+**IMPRESSION:F/S/O craniofacial fibrous dysplasia**"
+cth_train_r2_000007,CTH,R2,"a biconvex shaped hyper-density of blood attenuation measuring 5 mm in thickness is seen in the right temporoparietal region, suggestive of acute extradural haemorrhage, features suggestive of acute extradural haemorrhage","CT Head
+
+Study Reveals:
+
+- **A biconvex shaped hyper-density of blood attenuation measuring 5 mm in thickness is seen in the right temporoparietal region, suggestive of Acute Extradural Haemorrhage.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION – F/S/O Right sided Acute Extradural Haemorrhage.**"
+cth_train_r2_000008,CTH,R2,"a crescent-shaped hyper-density of blood attenuation measuring upto 10 mm is seen in left frontoparietal region with a midline shift on 4 mm to the right suggestive of acute subdural haemorrhage, with mass effect","CT Head
+
+Study Reveals:
+
+- **A crescent-shaped hyper-density of blood attenuation measuring upto 10 mm is seen in left frontoparietal region with a midline shift on 4 mm to the right, suggestive of Acute Subdural Haemorrhage.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O Left sided Acute Subdural Haemorrhage with Mass effect as described.**"
+cth_train_r2_000009,CTH,R2,"hyper-density of blood attenuation is seen in bilateral sylvian fissures and basal cisterns, features suggestive oof acute subarachnoid hemorrhage","CT Head
+
+Study Reveals:
+
+- **Hyper-density of blood attenuation is seen in bilateral sylvian fissures and basal cisterns, suggestive of Acute Subarachnoid Haemorrhage.**
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Acute Subarachnoid Haemorrhage.**"
+cth_train_r2_000010,CTH,R2,"calavarial bony defect in right temporal bone extending into external auditory canal, right sided temporal bone fracture extending into right external auditory canal","CT Head
+
+Study Reveals:
+
+- **Calavarial bony defect in right temporal bone extending into external auditory canal, suggestive of temporal bone fracture.**
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+
+**IMPRESSION -Right sided temporal bone fracture extending into right external auditory canal.**"
+cth_train_r2_000011,CTH,R2,"loss of gray white matter differentiation is seen in the right insular cortex along with sulcal effacement and mca territory appears hypo-attenuated, features suggestive of right sided mca ischemic stroke","CT Head
+
+Study Reveals:
+
+- **​Loss of gray-white matter differentiation is seen in the right insular cortex along with sulcal effacement.**
+- **​MCA territory appears hypo-attenuated,**
+- ​Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- ​Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- ​No midline shift.
+- ​Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- ​Brainstem appear normal in morphology and attenuation.
+- ​Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Right Sided MCA Ischemic Stroke.**"
+cth_train_r2_000012,CTH,R2,"hyperdensity of blood attenuation with surrounding edema is seen within in the right basal ganglia, features suggestive of acute hemorrhagic stroke in right basal ganglia","CT Head
+
+Study Reveals:
+
+- **Hyperdensity of blood attenuation measuring 2 cm with surrounding edema is seen within in the right basal ganglia, suggestive of Acute Haemorrhagic Stroke.**
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Acute Haemorrhagic Stroke in Right Basal Ganglia.**"
+cth_train_r2_000013,CTH,R2,"marked dilatation of the bilateral lateral, maximum atrial diameter of 25 mm, and third ventricles, maximum atrial diameter of 19 mm, with no periventricular ooze. fourth ventricle appears normal in size, sulcal spaces and cisterns appear normal, features suggestive of hydrocephalus","CT Head
+
+Study Reveals:
+
+- **Marked dilatation of the bilateral lateral (maximum atrial diameter of 25 mm) and third ventricles (maximum atrial diameter of 19 mm) with no periventricular ooze. Fourth ventricle appears normal in size. Sulcal Spaces and Cisterns appear normal.**
+
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O Hydrocephalus.**"
+cth_train_r2_000014,CTH,R2,"a hyperdense mass with a dural tail, suggestive of right parasagittal meningioma, advice mri for further workup","CT Head
+
+Study Reveals:
+
+- **A hyperdense mass with a dural tail is seen in the right parasagittal region, suggestive of Meningioma.**
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Right Parasagittal Meningioma.**
+**Advice- MRI for further work-up.**"
+cth_train_r2_000015,CTH,R2,"a cystic lesion with a mural nodule is seen in the right cerebellar region, suggestive of Hemangioblastoma, advice clinical correlation and further workup of VHL syndrome","CT Head
+
+Study Reveals:
+
+- **A cystic lesion with a mural nodule is seen in the right cerebellar region, suggestive of Hemangioblastoma.**
+- Bilateral cerebral parenchymal appears normal in morphology and attenuation. No focal lesion seen.
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Right Cerebellar Hemangioblastoma.**
+**Advice – Clinical correlation and further work-up for VHL syndrome.**"
+cth_train_r2_000016,CTH,R2,"a well defined hyperdense mass is seen extending from the left porus acusticus to the cerebellopontine angle, features suggestive of left sided vestibular schwannoma","CT Head
+
+Study Reveals:
+
+- **A well defined hyperdense mass is seen extending from the left porus acusticus to the cerebellopontine angle, suggestive of Vestibular Schwannoma.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Left sided Vestibular Schwannoma.**"
+cth_train_r2_000017,CTH,R2,"a well-defined hyperdense mass is at the sella with suprasellar extension compressing the optic chiasm, suggestive of pituitary microadenoma","CT Head
+
+Study Reveals:
+
+- **A well-defined hyperdense mass is at the sella with suprasellar extension compressing the optic chiasm, suggestive of Pituitary Macroadenoma.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/SO of Pituitary Macroadenoma.**"
+cth_train_r2_000018,CTH,R2,"a large ill-defined mass showing heterogenous enhancement with surrounding vasogenic edema and a midline shift of 7 mm is seen in the right frontal lobe, suggestive of glioblastoma, features suggestive of right frontal lobe glioblastoma","CT Head
+
+Study Reveals:
+
+- **A large ill-defined mass showing heterogenous enhancement with surrounding vasogenic edema and a midline shift of 7 mm is seen in the right frontal lobe, suggestive of Glioblastoma.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Right Frontal Lobe Glioblastoma.**"
+cth_train_r2_000019,CTH,R2,"encephalomalacic changes seen in the right parietal lobe with a well hypodense area, suggestive of chronic infarct, features suggestive of chronic infarct with encephalomalacia","CT Head
+
+Study Reveals:
+
+- **Encephalomalacic changes seen in the right parietal lobe with a well hypodense area, suggestive of chronic infarct.**
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+- No midline shift.
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+- Brainstem appear normal in morphology and attenuation.
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Chronic Right Parietal Infarct with encephalomalacia.**"
+cth_train_r2_000020,CTH,R2,"multiple small punctate lesions of blood attenuation are seen at the gray-white matter junction, in bilateral frontal lobes and corpus callosum, suggestive of diffuse axonal injury","CT Head
+
+Study Reveals:
+
+- **Multiple small punctate lesions of blood attenuation are seen at the gray-white matter junction in bilateral frontal lobes and corpus callosum, suggestive of Diffuse Axonal Injury.**
+
+- Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
+
+- Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
+
+- No midline shift.
+
+- Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
+
+- Brainstem appear normal in morphology and attenuation.
+
+- Bony calvaria is normal.
+
+**IMPRESSION -F/S/O of Diffuse Axonal Injury.**"

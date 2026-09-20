@@ -33,6 +33,7 @@ DEFAULT_GREEN_BASE_URL = "http://127.0.0.1:8765"
 GREEN_API_TOKEN_ENV = "GREEN_API_TOKEN"
 GREEN_API_HEADER_ENV = "GREEN_API_HEADER"
 DEFAULT_GREEN_API_HEADER = "X-API-Key"
+GREEN_URL_ENV = "GREEN_URL"
 
 
 class GreenError(RuntimeError):
@@ -217,6 +218,26 @@ def _urllib_json_transport(
 
 _GREEN_SCORE_SEMAPHORE = threading.BoundedSemaphore(value=1)
 _GLOBAL_GREEN_CACHE = InMemoryGreenCache()
+
+
+def resolve_green_url(
+    cli_value: str | None,
+    *,
+    env_var: str = GREEN_URL_ENV,
+    default: str = DEFAULT_GREEN_BASE_URL,
+    prompt: Callable[[str], str] = input,
+) -> str:
+    """Resolve the GREEN scoring endpoint: CLI flag, then env var, then an
+    interactive prompt (never silently falls back to `default` without
+    telling the caller where it came from)."""
+
+    if cli_value:
+        return cli_value
+    env_value = os.environ.get(env_var)
+    if env_value:
+        return env_value
+    entered = prompt(f"No {env_var} set. Enter GREEN scorer URL [{default}]: ").strip()
+    return entered or default
 
 
 class GreenClient:

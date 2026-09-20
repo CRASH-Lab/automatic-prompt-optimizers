@@ -16,10 +16,12 @@ from radiology_omni.data import (
     load_training_selections,
 )
 from radiology_omni.green import (
+    DEFAULT_GREEN_BASE_URL,
     GREEN_API_TOKEN_ENV,
     GREEN_SERVICE_CONTRACT,
     GREEN_SOURCE_COMMIT,
     GREEN_MODEL_NAME,
+    GREEN_URL_ENV,
     GreenClient,
     GreenDependencyError,
     GreenModelRuntime,
@@ -28,6 +30,7 @@ from radiology_omni.green import (
     InMemoryGreenCache,
     _bearer_authorized,
     green_cache_key,
+    resolve_green_url,
 )
 from radiology_omni import metrics
 from radiology_omni.metrics import (
@@ -128,6 +131,37 @@ class MetricTests(unittest.TestCase):
         self.assertAlmostEqual(mean.composite, 0.7)
         with self.assertRaises(MetricError):
             composite_score(1.01, 0.5)
+
+
+class ResolveGreenUrlTests(unittest.TestCase):
+    def test_cli_value_wins_over_everything(self) -> None:
+        with mock.patch.dict("os.environ", {GREEN_URL_ENV: "http://env.example"}):
+            resolved = resolve_green_url(
+                "http://cli.example", prompt=lambda _: self.fail("must not prompt")
+            )
+        self.assertEqual(resolved, "http://cli.example")
+
+    def test_env_var_wins_when_no_cli_value(self) -> None:
+        with mock.patch.dict("os.environ", {GREEN_URL_ENV: "http://env.example"}):
+            resolved = resolve_green_url(
+                None, prompt=lambda _: self.fail("must not prompt")
+            )
+        self.assertEqual(resolved, "http://env.example")
+
+    def test_prompts_interactively_when_nothing_else_is_set(self) -> None:
+        with mock.patch.dict("os.environ", {}, clear=True):
+            resolved = resolve_green_url(None, prompt=lambda _: "http://typed.example")
+        self.assertEqual(resolved, "http://typed.example")
+
+    def test_empty_prompt_response_falls_back_to_default(self) -> None:
+        with mock.patch.dict("os.environ", {}, clear=True):
+            resolved = resolve_green_url(None, prompt=lambda _: "   ")
+        self.assertEqual(resolved, DEFAULT_GREEN_BASE_URL)
+
+    def test_empty_cli_and_env_values_are_treated_as_unset(self) -> None:
+        with mock.patch.dict("os.environ", {GREEN_URL_ENV: ""}, clear=True):
+            resolved = resolve_green_url("", prompt=lambda _: "http://typed.example")
+        self.assertEqual(resolved, "http://typed.example")
 
 
 class GreenClientTests(unittest.TestCase):

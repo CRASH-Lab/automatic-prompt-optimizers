@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Sequence
 
 from .config import DEFAULT_SELECTIONS, PipelineConfig
-from .green import GreenClient, run_green_server
+from .green import GREEN_URL_ENV, GreenClient, resolve_green_url, run_green_server
 from .runner import OmniRunner, plan_payload
 
 
@@ -77,7 +77,14 @@ def build_parser() -> argparse.ArgumentParser:
         "green-health",
         help="Check a GREEN endpoint, using GREEN_API_TOKEN from the environment when set.",
     )
-    health.add_argument("--url", default="http://127.0.0.1:8765")
+    health.add_argument(
+        "--url",
+        default=None,
+        help=(
+            f"GREEN endpoint URL. Falls back to the {GREEN_URL_ENV} environment "
+            "variable, then prompts interactively if neither is set."
+        ),
+    )
 
     phase1 = subparsers.add_parser(
         "phase1",
@@ -107,7 +114,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         )
         return 0
     if args.command == "green-health":
-        result = GreenClient(base_url=args.url).health()
+        result = GreenClient(base_url=resolve_green_url(args.url)).health()
         print(
             json.dumps(
                 {

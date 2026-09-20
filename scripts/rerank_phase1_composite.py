@@ -54,8 +54,10 @@ from radiology_omni.green import (
     GREEN_MODEL_NAME,
     GREEN_SERVICE_CONTRACT,
     GREEN_SOURCE_COMMIT,
+    GREEN_URL_ENV,
     BatchGreenClient,
     GreenClient,
+    resolve_green_url,
 )
 from radiology_omni.metrics import composite_score, rouge_l_f1
 from radiology_omni.openrouter import (
@@ -1339,7 +1341,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--phase1-base", type=Path, required=True)
     parser.add_argument("--output-root", type=Path, required=True)
     parser.add_argument("--config", type=Path, required=True)
-    parser.add_argument("--green-url", default="http://127.0.0.1:8765")
+    parser.add_argument(
+        "--green-url",
+        default=None,
+        help=(
+            f"GREEN endpoint URL. Falls back to the {GREEN_URL_ENV} environment "
+            "variable, then prompts interactively if neither is set."
+        ),
+    )
     parser.add_argument(
         "--green-api-style",
         choices=["official", "batch"],
@@ -1433,7 +1442,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         }
         atomic_write_json(output_root / "provider_preflight.json", provider_record)
         green_client_cls = BatchGreenClient if args.green_api_style == "batch" else GreenClient
-        green_client = green_client_cls(base_url=args.green_url, timeout=1800.0, retries=2)
+        green_client = green_client_cls(base_url=resolve_green_url(args.green_url), timeout=1800.0, retries=2)
         health = green_client.health()
         print(
             json.dumps(

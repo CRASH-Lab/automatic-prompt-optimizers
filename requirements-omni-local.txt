@@ -2,7 +2,16 @@
 # later matched composite re-score and is not installed here.
 rouge-score==0.1.2
 tiktoken==0.14.0
-cloudpickle==3.1.1
+cloudpickle==3.1.2
 tqdm==4.67.1
 pytest==8.4.2
 gepa @ git+https://github.com/gepa-ai/gepa.git@e121bfd4762b9c8f32ba4ad12ec3183b79f4f8e1
+
+# Needed by optimizers/gepa, optimizers/mipro, optimizers/simba,
+# optimizers/textgrad (all four run their technique through DSPy).
+dspy==3.3.1
+
+# Needed by scripts/paired_stats.py.
+pandas==3.0.6
+numpy==2.5.3
+scipy==1.18.1

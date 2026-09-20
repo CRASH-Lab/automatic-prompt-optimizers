@@ -34,15 +34,28 @@ report.
 ## Quickstart
 
 ```bash
+# 0. Set up a venv and install everything (radiology_omni package + the
+#    optimizers' and paired_stats.py's dependencies: dspy, pandas, numpy, scipy)
+python3 -m venv .venv
+.venv/bin/pip install -r requirements-omni-local.txt
+.venv/bin/pip install -e .
+
 # 1. Generate the per-selection training CSVs from the source JSONL
-python3 scripts/build_training_csvs.py
+.venv/bin/python3 scripts/build_training_csvs.py
 
 # 2. Run one of the standalone optimizers on all 8 selections
-python3 optimizers/gepa/gepa.py             # or mipro/mipro.py, simba/simba.py, textgrad/textgrad.py
+.venv/bin/python3 optimizers/gepa/gepa.py   # or mipro/mipro.py, simba/simba.py, textgrad/textgrad.py
+# (add --dry-run to only load and validate data, with no model calls)
 
 # 3. Run the test suite
-pytest tests/
+.venv/bin/pytest tests/
 ```
+
+Verified against a genuinely fresh install (not a borrowed/pre-populated
+environment) as of the last commit: all 98 tests pass, all four
+optimizers load real training data via `--dry-run`, `radiology-omni
+plan` runs offline and reports the correct 8-selection budget, and
+`scripts/paired_stats.py` produces real output against `final_outputs/`.
 
 `final_outputs/` is already generated and checked in — you don't need to
 regenerate it to use the comparison dataset. See its

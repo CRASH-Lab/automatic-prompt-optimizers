@@ -70,7 +70,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", type=int, default=8765)
-    server.add_argument("--output-dir", type=Path, default=Path("/content/green_runtime"))
+    server.add_argument("--output-dir", type=Path, default=Path("./green_runtime"))
     server.add_argument("--log-level", default="info")
 
     health = subparsers.add_parser(

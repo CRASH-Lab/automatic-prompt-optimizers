@@ -20,12 +20,12 @@ report.
 
 | Path | What it is | Details |
 |---|---|---|
-| [`dataset_jsonl/`](dataset_jsonl/README.md) | Source dataset: 8 selections (CTH/CXR × R1–R4), each with a 20-example train split and a 30-example held-out test split | [README](dataset_jsonl/README.md) |
+| [`dataset_jsonl/`](dataset_jsonl/README.md) | Source dataset: 8 selections (CTH/CXR × R1–R4), each with a 20-example train split and a 30-example held-out test split. Generated upstream by [CRASH-Lab/medical-doc-to-markdown](https://github.com/CRASH-Lab/medical-doc-to-markdown) from raw PDF radiology reports — see its README for the full PDF→JSONL pipeline | [README](dataset_jsonl/README.md) |
 | [`training_csvs/`](training_csvs/README.md) | Generated: one training CSV per selection, flattened from `dataset_jsonl/` | [README](training_csvs/README.md) |
 | [`final_outputs/`](final_outputs/README.md) | The scored comparison dataset: 35 CSVs (5 models × 7 prompt methods), 240 rows each, up to 8 metrics per row | [README](final_outputs/README.md) |
 | [`radiology_omni/`](radiology_omni/README.md) | Core Python package implementing the Omni prompt-optimization pipeline | [README](radiology_omni/README.md) |
 | [`optimizers/`](optimizers/README.md) | Standalone entry points that run GEPA, MIPROv2, SIMBA, and TextGrad (via DSPy) against `training_csvs/`, one subfolder each | [README](optimizers/README.md) |
-| [`scripts/`](scripts/README.md) | Data-prep, scoring, auditing, and one-off generation scripts | [README](scripts/README.md) |
+| [`scripts/`](scripts/README.md) | Data-prep, statistical analysis, and Omni campaign auditing tools | [README](scripts/README.md) |
 | [`tests/`](tests/README.md) | Unit tests for `radiology_omni/` and the auditing scripts | [README](tests/README.md) |
 | [`configs/`](configs/README.md) | JSON budget/engine configs consumed by `radiology_omni/config.py` | [README](configs/README.md) |
 | `docs/omni/`, `notebooks/` | Colab/GPU-specific setup docs and notebooks for the Omni pipeline. Optional — not required to reproduce `final_outputs/` | — |

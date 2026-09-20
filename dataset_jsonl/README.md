@@ -56,3 +56,44 @@ e.g. `CTH_R1`. There are 8 selections total (2 modalities × 4 radiologists).
   `radiology_omni/data.py` enforces this split in code — it raises
   `TestDataAccessError` if anything under a `test/` path is loaded through
   its training-data API.
+
+## Where this data actually comes from
+
+This dataset is generated (not authored) by a separate, upstream
+repository: **[CRASH-Lab/medical-doc-to-markdown](https://github.com/CRASH-Lab/medical-doc-to-markdown)**.
+That repo takes raw PDF radiology reports and turns them into this
+JSONL format through several stages:
+
+```
+input/docs/                                    raw PDF radiology reports
+  -> scripts/05_structured_hybrid_converter.py  PDF -> Markdown (final approach;
+     (or 06_local_qwen_converter.py)            06_local_qwen is the $0 local alternative)
+  -> InputOutputSplit/Markdown_combined/{CTH,CXR}/...
+  -> InputOutputSplit/markdown_splitter.py       splits each report's markdown into
+     (batched via process_all_folders.sh)        separate keywords/report content
+  -> InputOutputSplit/combine_csv_reports.py     combines every folder's split CSV
+  -> combined_processing_results_<ts>.csv        columns: Category, Radiologist,
+                                                  Page_Number, Report_Content,
+                                                  Keywords_Content
+  -> scripts/clean_csv_columns.py                strips markdown/"Keywords:" labels
+                                                  from the keywords column
+  -> combined_processing_results_<ts>_cleaned.csv
+  -> [manual train/test/radiologist curation —   datasets/ was added as a single
+     not a script in that repo]                  commit ("Added datasets"), so this
+                                                  split step happened outside git
+  -> datasets/{modality}/{split}/{radiologist}/*.csv   columns: Keywords, Report
+  -> scripts/07_convert_datasets_csv_to_jsonl.py
+  -> dataset_jsonl/{modality}/{split}/{radiologist}/*.jsonl   <- copied byte-for-byte
+                                                                  into this repo
+```
+
+That upstream repo also has `scripts/08_convert_datasets_csv_to_markdown.py`
+(mirrors the same data as human-readable Markdown under `dataset_markdown/`)
+and `InputOutputSplit/test_keyword_leakage.py` (a QA check that keyword
+content didn't leak into the report text — relevant if you're auditing
+data quality upstream of this repo).
+
+**This repo's `dataset_jsonl/` was verified byte-for-byte identical** to
+that repo's `dataset_jsonl/` at the time it was copied in. If the upstream
+dataset changes, this copy will not automatically follow — treat this as
+a pinned snapshot, not a live reference.

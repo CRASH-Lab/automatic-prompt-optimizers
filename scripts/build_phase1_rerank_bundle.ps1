@@ -47,7 +47,7 @@ try {
         "Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb",
         "OMNI_PHASE1_GREEN_ROUGE_RERANK.md",
         "scripts\rerank_phase1_composite.py",
-        "configs\omni_radiology_deepseek_v4pro_gmicloud_4m_total.json"
+        "configs\omni_radiology_deepseek_v4pro_4m_total.json"
     )) {
         Copy-BundleFile -Source (Join-Path $workspace $relative) -RelativeDestination $relative
     }

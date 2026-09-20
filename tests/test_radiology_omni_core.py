@@ -53,57 +53,6 @@ def test_checked_in_json_is_the_exact_runtime_configuration() -> None:
     assert loaded.to_dict() == json.loads(path.read_text(encoding="utf-8"))
 
 
-def test_streamlake_runtime_configuration_is_recalibrated_for_four_million_total() -> None:
-    from pathlib import Path
-
-    path = (
-        Path(__file__).resolve().parents[1]
-        / "configs"
-        / "omni_radiology_deepseek_v4pro_streamlake_4m_total.json"
-    )
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    loaded = PipelineConfig.from_dict(payload)
-
-    assert loaded.to_dict() == payload
-    assert loaded.model.model == "deepseek/deepseek-v4-pro"
-    assert loaded.model.provider == "StreamLake"
-    assert loaded.model.context_window == 1_024_000
-    assert loaded.model.input_usd_per_million == 0.472758
-    assert loaded.model.output_usd_per_million == 0.945516
-    assert loaded.model.temperature == 0.7
-    assert loaded.model.top_p == 0.9
-    assert loaded.budget.campaign_tokens == 4_000_000
-    assert loaded.budget.campaign_usd == 3.8
-    assert loaded.budget.per_engine_stage_tokens == 125_000
-    assert loaded.budget.minimum_stage_tokens == 106_250
-    assert loaded.budget.per_engine_stage_usd == 0.11875
-    assert loaded.budget.per_selection_tokens == 500_000
-    assert loaded.budget.per_selection_usd == 0.475
-    assert loaded.budget.max_evals == 1_000_000
-    assert loaded.budget.total_for(8) == (4_000_000, Decimal("3.800"))
-
-
-def test_gmicloud_runtime_configuration_keeps_usd_cap_nonbinding() -> None:
-    from pathlib import Path
-
-    path = (
-        Path(__file__).resolve().parents[1]
-        / "configs"
-        / "omni_radiology_deepseek_v4pro_gmicloud_4m_total.json"
-    )
-    payload = json.loads(path.read_text(encoding="utf-8"))
-    loaded = PipelineConfig.from_dict(payload)
-
-    assert loaded.to_dict() == payload
-    assert loaded.budget.total_for(8) == (4_000_000, Decimal("9.6000"))
-    worst_case_stage_cost = (
-        Decimal(loaded.budget.per_engine_stage_tokens)
-        * Decimal(str(loaded.model.output_usd_per_million))
-        / Decimal(1_000_000)
-    )
-    assert Decimal(str(loaded.budget.per_engine_stage_usd)) >= worst_case_stage_cost
-
-
 def test_configuration_rejects_four_million_per_selection_regression() -> None:
     with pytest.raises(ValueError, match="campaign token budget"):
         PipelineConfig(

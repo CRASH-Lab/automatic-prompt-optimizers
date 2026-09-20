@@ -6,7 +6,7 @@ param(
     [ValidateSet("CTH_R1", "CTH_R2", "CTH_R3", "CTH_R4", "CXR_R1", "CXR_R2", "CXR_R3", "CXR_R4")]
     [string[]]$Selections = @("CTH_R1", "CTH_R2", "CTH_R3", "CTH_R4", "CXR_R1", "CXR_R2", "CXR_R3", "CXR_R4"),
 
-    [string]$ConfigPath = "configs\omni_radiology_deepseek_v4pro_gmicloud_4m_total.json",
+    [string]$ConfigPath = "configs\omni_radiology_deepseek_v4pro_4m_total.json",
     [string]$OutputBase = "omni_4m_total_campaign",
     [ValidateRange(1, 100)]
     [int]$MaxUnderfillResumes = 25,

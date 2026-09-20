@@ -37,7 +37,7 @@ if [[ ! -x "$PYTHON" ]]; then
   exit 1
 fi
 
-CONFIG="$REPO_ROOT/configs/omni_radiology_deepseek_v4pro_novita_4m_total_20260910.json"
+CONFIG="$REPO_ROOT/configs/omni_radiology_deepseek_v4pro_4m_total.json"
 # Each selection gets its own dedicated output-root nested under BASE_ROOT
 # (BASE_ROOT/<SELECTION>): rerank_phase1_composite.py's --phase1-base looks
 # for <phase1-base>/<selection>/run_manifest.json, so Phase-1, rerank, and

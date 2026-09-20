@@ -55,7 +55,7 @@ with temperature 0.7 and top-p 0.9.
   `RadiologyRougeEvaluator` and the later composite evaluator.
 - `radiology_omni/runner.py` — runs, audits, resumes, and exports the three
   Phase-1 candidates without a premature winner.
-- `configs/omni_radiology_deepseek_v4pro_gmicloud_4m_total.json` —
+- `configs/omni_radiology_deepseek_v4pro_4m_total.json` —
   fixed model, provider route, sampling settings, and budgets.
 
 ## Colab walkthrough

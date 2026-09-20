@@ -48,7 +48,7 @@ if removed_script_path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 
-DATASET_ROOT = Path(__file__).resolve().parent / "training_csvs"
+DATASET_ROOT = Path(__file__).resolve().parents[2] / "training_csvs"
 REFLECTION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_API_BASE = ""

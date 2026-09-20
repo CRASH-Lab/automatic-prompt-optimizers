@@ -4,7 +4,8 @@
 Each of the 8 selections (CTH_R1..CTH_R4, CXR_R1..CXR_R4) has a 20-row
 training split stored as JSONL under dataset_jsonl/<modality>/train/<radiologist>/.
 This script flattens each split into a matching CSV under training_csvs/,
-which is what gepa.py, mipro.py, simba.py, and textgrad.py read from.
+which is what optimizers/gepa/gepa.py, optimizers/mipro/mipro.py,
+optimizers/simba/simba.py, and optimizers/textgrad/textgrad.py read from.
 
 Usage:
     python3 scripts/build_training_csvs.py

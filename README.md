@@ -24,7 +24,7 @@ report.
 | [`training_csvs/`](training_csvs/README.md) | Generated: one training CSV per selection, flattened from `dataset_jsonl/` | [README](training_csvs/README.md) |
 | [`final_outputs/`](final_outputs/README.md) | The scored comparison dataset: 35 CSVs (5 models × 7 prompt methods), 240 rows each, up to 8 metrics per row | [README](final_outputs/README.md) |
 | [`radiology_omni/`](radiology_omni/README.md) | Core Python package implementing the Omni prompt-optimization pipeline | [README](radiology_omni/README.md) |
-| `gepa.py`, `mipro.py`, `simba.py`, `textgrad.py` | Standalone entry points that run GEPA, MIPROv2, SIMBA, and TextGrad (via DSPy) against `training_csvs/` | see docstring at the top of each file |
+| [`optimizers/`](optimizers/README.md) | Standalone entry points that run GEPA, MIPROv2, SIMBA, and TextGrad (via DSPy) against `training_csvs/`, one subfolder each | [README](optimizers/README.md) |
 | [`scripts/`](scripts/README.md) | Data-prep, scoring, auditing, and one-off generation scripts | [README](scripts/README.md) |
 | [`tests/`](tests/README.md) | Unit tests for `radiology_omni/` and the auditing scripts | [README](tests/README.md) |
 | [`configs/`](configs/README.md) | JSON budget/engine configs consumed by `radiology_omni/config.py` | [README](configs/README.md) |
@@ -38,7 +38,7 @@ report.
 python3 scripts/build_training_csvs.py
 
 # 2. Run one of the standalone optimizers on all 8 selections
-python3 gepa.py       # or mipro.py / simba.py / textgrad.py
+python3 optimizers/gepa/gepa.py             # or mipro/mipro.py, simba/simba.py, textgrad/textgrad.py
 
 # 3. Run the test suite
 pytest tests/

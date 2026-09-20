@@ -7,8 +7,12 @@ import pytest
 
 
 ROOT = Path(__file__).resolve().parents[1]
-DSPY_OPTIMIZERS = ("gepa.py", "mipro.py", "simba.py")
-ALL_OPTIMIZERS = (*DSPY_OPTIMIZERS, "textgrad.py")
+DSPY_OPTIMIZERS = (
+    "optimizers/gepa/gepa.py",
+    "optimizers/mipro/mipro.py",
+    "optimizers/simba/simba.py",
+)
+ALL_OPTIMIZERS = (*DSPY_OPTIMIZERS, "optimizers/textgrad/textgrad.py")
 
 
 def _tree(filename: str) -> ast.Module:
@@ -61,10 +65,10 @@ def test_optimizer_examples_expose_only_keywords_and_report(filename: str) -> No
 
 
 def test_textgrad_forward_and_gradient_prompts_are_keywords_only() -> None:
-    tree = _tree("textgrad.py")
+    tree = _tree("optimizers/textgrad/textgrad.py")
     generation_source = ast.unparse(_definition(tree, "generation_prompt"))
     loss_source = ast.unparse(_definition(tree, "loss_instruction"))
-    complete_source = (ROOT / "textgrad.py").read_text(encoding="utf-8")
+    complete_source = (ROOT / "optimizers" / "textgrad" / "textgrad.py").read_text(encoding="utf-8")
 
     assert "Keywords:" in generation_source
     assert "Modality:" not in generation_source

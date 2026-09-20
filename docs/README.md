@@ -2,8 +2,8 @@
 
 Setup documentation for running the Omni pipeline (`radiology_omni/`) on
 Google Colab GPU runtimes. **Optional** — none of this is needed to use
-`final_outputs/` or run the standalone `gepa.py`/`mipro.py`/`simba.py`/`textgrad.py`
-optimizers, which run locally.
+`final_outputs/` or run the standalone optimizers in
+[`../optimizers/`](../optimizers/README.md), which run locally.
 
 | File | Covers |
 |---|---|

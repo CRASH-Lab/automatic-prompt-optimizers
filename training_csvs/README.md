@@ -8,9 +8,10 @@ python3 scripts/build_training_csvs.py
 
 This flattens the 8 training JSONL splits under
 [`dataset_jsonl/`](../dataset_jsonl/README.md) into one flat CSV per
-selection, which is what `gepa.py`, `mipro.py`, `simba.py`, and
-`textgrad.py` actually read at runtime (`DATASET_ROOT` in each of those
-scripts points here).
+selection, which is what [`../optimizers/`](../optimizers/README.md)'s
+four scripts (`gepa/gepa.py`, `mipro/mipro.py`, `simba/simba.py`,
+`textgrad/textgrad.py`) actually read at runtime (`DATASET_ROOT` in each
+of those scripts points here).
 
 ## Files
 

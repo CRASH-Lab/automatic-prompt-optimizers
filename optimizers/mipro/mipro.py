@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run GEPA on the per-selection radiology training CSVs only.
+"""Run MIPROv2 on the per-selection radiology training CSVs only.
 
 Training data lives in training_csvs/<selection>.csv (one file per
 selection, e.g. CTH_R1.csv), generated from dataset_jsonl/ by
@@ -13,6 +13,7 @@ import argparse
 import contextlib
 import csv
 import datetime
+import importlib.util
 import json
 import logging
 import os
@@ -40,21 +41,21 @@ if sys.path and Path(sys.path[0] or ".").resolve() == SCRIPT_DIR:
     sys.path.pop(0)
 
 import dspy
-from dspy.teleprompt import GEPA
+from dspy.teleprompt import MIPROv2
 from rouge_score import rouge_scorer
 
 if removed_script_path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 
-DATASET_ROOT = Path(__file__).resolve().parent / "training_csvs"
+DATASET_ROOT = Path(__file__).resolve().parents[2] / "training_csvs"
 REFLECTION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_MODEL = "openrouter/deepseek/deepseek-v4-pro"
 GENERATION_API_BASE = "http://localhost:11434"
-OUTPUT_PROGRAM = "optimized_gepa_program.json"
-OUTPUT_PROMPT = "optimized_gepa_prompt.txt"
-LOG_DIR = Path("gepa_logs")
-OUTPUT_DIR = Path("gepa_outputs")
+OUTPUT_PROGRAM = "optimized_mipro_program.json"
+OUTPUT_PROMPT = "optimized_mipro_prompt.txt"
+LOG_DIR = Path("mipro_logs")
+OUTPUT_DIR = Path("mipro_outputs")
 ROUGE_SCORER = rouge_scorer.RougeScorer(["rougeL"], use_stemmer=True)
 
 
@@ -109,13 +110,16 @@ def rouge_l_score(reference: str, candidate: str) -> float:
     return ROUGE_SCORER.score(reference, candidate)["rougeL"].fmeasure
 
 
-def define_gepa(
+def define_mipro(
     openrouter_api_key: str,
-    max_metric_calls: int = 400,
     generation_api_base: str = GENERATION_API_BASE,
     generation_model: str = GENERATION_MODEL,
+    auto: str | None = None,
+    num_candidates: int | None = None,
+    max_bootstrapped_demos: int = 3,
+    max_labeled_demos: int = 3,
     num_threads: int | None = None,
-) -> tuple[GEPA, dspy.LM, dspy.LM]:
+) -> tuple[MIPROv2, dspy.LM, dspy.LM]:
     generation_lm = dspy.LM(
         model=generation_model,
         api_base=generation_api_base,
@@ -138,13 +142,20 @@ def define_gepa(
     def metric(gold, pred, trace=None, pred_name=None, pred_trace=None):
         return rouge_l_score(gold.report, pred.report)
 
-    optimizer = GEPA(
+    if auto is None and num_candidates is None:
+        num_candidates = 4
+
+    optimizer = MIPROv2(
         metric=metric,
-        reflection_lm=reflection_lm,
-        max_metric_calls=max_metric_calls,
-        candidate_selection_strategy="pareto",
+        prompt_model=reflection_lm,
+        task_model=generation_lm,
+        auto=auto,
+        num_candidates=num_candidates,
+        max_bootstrapped_demos=max_bootstrapped_demos,
+        max_labeled_demos=max_labeled_demos,
         num_threads=num_threads,
         track_stats=True,
+        log_dir=str(LOG_DIR / "mipro_candidates"),
     )
     return optimizer, generation_lm, reflection_lm
 
@@ -175,20 +186,34 @@ def load_data_by_selection(dataset_root: Path = DATASET_ROOT) -> dict[str, list[
     return examples_by_selection
 
 
-def run_gepa(examples: list[dspy.Example], optimizer: GEPA, selection: str):
+def run_mipro(
+    examples: list[dspy.Example],
+    optimizer: MIPROv2,
+    selection: str,
+    num_trials: int | None = 24,
+    minibatch_size: int = 16,
+):
     random.Random(13).shuffle(examples)
 
-    logging.info("GEPA trainset: %s", len(examples))
-    logging.info("GEPA valset: not passed; GEPA will use trainset for Pareto tracking")
+    val_examples = min(1000, max(1, int(len(examples) * 0.80)))
+    train_examples = len(examples) - val_examples
+    logging.info("MIPROv2 examples passed: %s", len(examples))
+    logging.info("MIPROv2 valset: not passed; MIPROv2 will split trainset internally")
+    logging.info("Expected MIPROv2 internal split: %s train, %s val", train_examples, val_examples)
 
     optimized_program = optimizer.compile(
-        ReportGenerator(instructions_for_selection(selection)), trainset=examples
+        ReportGenerator(instructions_for_selection(selection)),
+        trainset=examples,
+        num_trials=num_trials,
+        minibatch=False,
+        minibatch_size=minibatch_size,
+        program_aware_proposer=False,
     )
     return optimized_program, {
         "total_examples": len(examples),
-        "train_examples": len(examples),
-        "val_examples": None,
-        "valset_mode": "not_passed_gepa_uses_trainset",
+        "train_examples": train_examples,
+        "val_examples": val_examples,
+        "valset_mode": "not_passed_mipro_splits_trainset",
     }
 
 
@@ -275,9 +300,9 @@ def setup_run_logging() -> tuple[Path, Path, Path]:
     LOG_DIR.mkdir(exist_ok=True)
     OUTPUT_DIR.mkdir(exist_ok=True)
     run_id = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
-    text_log_path = LOG_DIR / f"gepa_run_{run_id}.log"
-    summary_path = LOG_DIR / f"gepa_run_{run_id}_summary.json"
-    output_summary_path = OUTPUT_DIR / f"gepa_run_{run_id}_summary.json"
+    text_log_path = LOG_DIR / f"mipro_run_{run_id}.log"
+    summary_path = LOG_DIR / f"mipro_run_{run_id}_summary.json"
+    output_summary_path = OUTPUT_DIR / f"mipro_run_{run_id}_summary.json"
 
     root_logger = logging.getLogger()
     root_logger.handlers.clear()
@@ -350,7 +375,7 @@ def lm_history_report(model: dspy.LM) -> dict:
 
 def save_selection_usage_log(selection: str, generation_lm: dspy.LM, reflection_lm: dspy.LM, usage_tracker) -> Path:
     LOG_DIR.mkdir(exist_ok=True)
-    path = LOG_DIR / f"gepa_usage_{selection}.jsonl"
+    path = LOG_DIR / f"mipro_usage_{selection}.jsonl"
     with path.open("w", encoding="utf-8") as file:
         for model, entries in usage_tracker.usage_data.items():
             for entry in entries:
@@ -374,11 +399,11 @@ def save_selection_usage_log(selection: str, generation_lm: dspy.LM, reflection_
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Run GEPA on radiology JSONL data.")
+    parser = argparse.ArgumentParser(description="Run MIPROv2 on radiology JSONL data.")
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Only load and validate data; do not call the model or run GEPA.",
+        help="Only load and validate data; do not call the model or run MIPROv2.",
     )
     parser.add_argument(
         "--limit",
@@ -396,10 +421,46 @@ def parse_args() -> argparse.Namespace:
         help="Skip selections that already have saved prompt and program outputs.",
     )
     parser.add_argument(
+        "--num-trials",
+        type=int,
+        default=None,
+        help="Number of MIPROv2 optimization trials. Only valid when --auto none.",
+    )
+    parser.add_argument(
         "--max-metric-calls",
         type=int,
-        default=400,
-        help="Maximum GEPA metric calls. Use a small value for a test run.",
+        default=None,
+        help="Deprecated alias for --num-trials when --auto none.",
+    )
+    parser.add_argument(
+        "--auto",
+        choices=("light", "medium", "heavy", "none"),
+        default="none",
+        help="MIPROv2 automatic run budget. Use 'none' with --num-trials and --num-candidates for manual budget.",
+    )
+    parser.add_argument(
+        "--num-candidates",
+        type=int,
+        default=None,
+        help="Number of MIPROv2 prompt/demo candidates. Only valid when --auto none.",
+    )
+    parser.add_argument(
+        "--max-bootstrapped-demos",
+        type=int,
+        default=3,
+        help="Maximum bootstrapped demos for MIPROv2.",
+    )
+    parser.add_argument(
+        "--max-labeled-demos",
+        type=int,
+        default=3,
+        help="Maximum labeled demos for MIPROv2.",
+    )
+    parser.add_argument(
+        "--minibatch-size",
+        type=int,
+        default=16,
+        help="MIPROv2 minibatch size.",
     )
     parser.add_argument(
         "--skip-save",
@@ -420,7 +481,7 @@ def parse_args() -> argparse.Namespace:
         "--num-threads",
         type=int,
         default=None,
-        help="Number of parallel GEPA evaluation threads.",
+        help="Number of parallel MIPROv2 evaluation threads.",
     )
     return parser.parse_args()
 
@@ -473,6 +534,9 @@ if __name__ == "__main__":
         print("Dry run complete; no model calls were made.")
         raise SystemExit(0)
 
+    if importlib.util.find_spec("optuna") is None:
+        raise ImportError("MIPROv2 requires optuna. Install it with: .venv/bin/pip install 'dspy[optuna]'")
+
     run_summary = {
         "started_at": datetime.datetime.now().isoformat(),
         "text_log_path": str(text_log_path),
@@ -483,7 +547,15 @@ if __name__ == "__main__":
             "generation_model": args.generation_model,
             "generation_api_base": args.generation_api_base,
             "reflection_model": REFLECTION_MODEL,
-            "max_metric_calls_per_selection": args.max_metric_calls,
+            "optimizer": "MIPROv2",
+            "auto": None if args.auto == "none" else args.auto,
+            "num_trials": None,
+            "num_candidates": None,
+            "max_bootstrapped_demos": args.max_bootstrapped_demos,
+            "max_labeled_demos": args.max_labeled_demos,
+            "minibatch": False,
+            "minibatch_size": args.minibatch_size,
+            "program_aware_proposer": False,
             "num_threads": args.num_threads,
             "limit_per_selection": args.limit,
             "requested_selections": args.selections,
@@ -494,25 +566,45 @@ if __name__ == "__main__":
     }
 
     api_key = os.environ["OPENROUTER_API_KEY"]
+    auto = None if args.auto == "none" else args.auto
+    num_trials = args.max_metric_calls if args.max_metric_calls is not None else args.num_trials
+    num_candidates = args.num_candidates
+    if auto is None:
+        num_trials = 24 if num_trials is None else num_trials
+        num_candidates = 4 if num_candidates is None else num_candidates
+    if auto is not None and (args.num_candidates is not None or num_trials is not None):
+        raise ValueError("--num-candidates/--num-trials can only be used with --auto none")
+    run_summary["settings"]["num_trials"] = num_trials
+    run_summary["settings"]["num_candidates"] = num_candidates
+
     for selection, data in data_by_selection.items():
         print(f"\nOptimizing selection {selection}")
-        print(f"Examples: {len(data)} train, no valset passed")
-        logging.info("Starting GEPA optimization for selection %s with %s examples", selection, len(data))
-        gepa, generation_lm, reflection_lm = define_gepa(
+        print(f"Examples: {len(data)} total; MIPROv2 will split internally because no valset is passed")
+        logging.info("Starting MIPROv2 optimization for selection %s with %s examples", selection, len(data))
+        mipro, generation_lm, reflection_lm = define_mipro(
             api_key,
-            max_metric_calls=args.max_metric_calls,
             generation_api_base=args.generation_api_base,
             generation_model=args.generation_model,
+            auto=auto,
+            num_candidates=num_candidates,
+            max_bootstrapped_demos=args.max_bootstrapped_demos,
+            max_labeled_demos=args.max_labeled_demos,
             num_threads=args.num_threads,
         )
         selection_started_at = datetime.datetime.now().isoformat()
         start = time.perf_counter()
         with text_log_path.open("a", encoding="utf-8", buffering=1) as live_log:
-            live_log.write(f"\n===== GEPA stdout/stderr for {selection} =====\n")
+            live_log.write(f"\n===== MIPROv2 stdout/stderr for {selection} =====\n")
             with contextlib.redirect_stdout(Tee(sys.stdout, live_log)), contextlib.redirect_stderr(Tee(sys.stderr, live_log)):
                 with dspy.track_usage() as usage_tracker:
-                    optimized, split_stats = run_gepa(data, gepa, selection)
-            live_log.write(f"===== End GEPA stdout/stderr for {selection} =====\n")
+                    optimized, split_stats = run_mipro(
+                        data,
+                        mipro,
+                        selection,
+                        num_trials=num_trials,
+                        minibatch_size=args.minibatch_size,
+                    )
+            live_log.write(f"===== End MIPROv2 stdout/stderr for {selection} =====\n")
         elapsed_seconds = time.perf_counter() - start
 
         usage_log_path = save_selection_usage_log(selection, generation_lm, reflection_lm, usage_tracker)

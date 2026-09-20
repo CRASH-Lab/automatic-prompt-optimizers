@@ -6,13 +6,14 @@ method compared in `final_outputs/omni_*.csv`. Installed as the
 `radiology-omni` → `radiology_omni.cli:main`.
 
 **Important distinction:** this package is *not* the same thing as the
-standalone `../gepa.py`, `../mipro.py`, `../simba.py`, `../textgrad.py`
-scripts at the repo root. Those four run GEPA/MIPROv2/SIMBA/TextGrad
-independently via DSPy. Omni (this package) runs **three** engines per
-selection — GEPA, AutoResearch, and Meta-Harness — under a shared token
-budget, picks the best candidate by composite score, then runs a Phase 2
-continuation of the winner. `radiology_omni/gepa_engine.py` is Omni's
-GEPA engine adapter, distinct from `../gepa.py`.
+standalone scripts in [`../optimizers/`](../optimizers/README.md)
+(`gepa/gepa.py`, `mipro/mipro.py`, `simba/simba.py`, `textgrad/textgrad.py`).
+Those four run GEPA/MIPROv2/SIMBA/TextGrad independently via DSPy. Omni
+(this package) runs **three** engines per selection — GEPA, AutoResearch,
+and Meta-Harness — under a shared token budget, picks the best candidate
+by composite score, then runs a Phase 2 continuation of the winner.
+`gepa_engine.py` (this package's own, not under `engines/`) is Omni's GEPA
+engine adapter, distinct from `../optimizers/gepa/gepa.py`.
 
 ## Module map
 
@@ -28,9 +29,9 @@ GEPA engine adapter, distinct from `../gepa.py`.
 | `openrouter.py` | Minimal, auditable OpenRouter chat-completions client |
 | `green.py` | Local GREEN scoring service + HTTP client |
 | `cli.py` | Command-line entry points (also used by the Colab notebooks under `../notebooks/omni/`) |
+| `gepa_engine.py` | GEPA engine adapter used as one of Omni's three candidate engines (not under `engines/`, despite the name pattern) |
 | `engines/autoresearch.py` | AutoResearch engine (OpenRouter-native) |
 | `engines/meta_harness.py` | Meta-Harness engine (OpenRouter-native, prompt evolution) |
-| `engines/gepa_engine.py` (`../radiology_omni/gepa_engine.py`) | GEPA engine adapter used as one of Omni's three candidate engines |
 | `engines/openrouter_agent.py` | Shared primitives for the OpenRouter-backed engines |
 
 ## Tests

@@ -9,7 +9,6 @@ cross-engine decision before Phase 2 can start.
 from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import asdict
 from datetime import datetime, timezone
 from decimal import Decimal
 import hashlib

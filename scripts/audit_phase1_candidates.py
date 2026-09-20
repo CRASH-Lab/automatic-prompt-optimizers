@@ -15,8 +15,7 @@ import hashlib
 import json
 import math
 from pathlib import Path
-import sys
-from typing import Any, Iterable, Mapping, Sequence
+from typing import Any, Mapping, Sequence
 
 
 ENGINES = ("gepa", "autoresearch", "meta_harness")

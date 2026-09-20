@@ -1,6 +1,6 @@
 # Radiology Omni implementation
 
-The executable entry point is [Omni_Radiology_DeepSeekV4Pro_GREEN_A100.ipynb](Omni_Radiology_DeepSeekV4Pro_GREEN_A100.ipynb). It keeps GREEN and the complete optimization run inside one Colab GPU runtime and checkpoints every stage directly to Google Drive.
+The executable entry point is [Omni_Radiology_DeepSeekV4Pro_GREEN_A100.ipynb](../../notebooks/omni/Omni_Radiology_DeepSeekV4Pro_GREEN_A100.ipynb). It keeps GREEN and the complete optimization run inside one Colab GPU runtime and checkpoints every stage directly to Google Drive.
 
 ## What is implemented
 

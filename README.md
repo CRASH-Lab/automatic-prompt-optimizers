@@ -1,7 +1,62 @@
-# Prompt Optimisers
+# Automatic Prompt Optimizers — Radiology Report Generation
 
-This branch contains the completed radiology **Omni prompt-optimization campaign** for eight independent CTH/CXR radiologist targets.
+This repository benchmarks automatic prompt-optimization techniques against
+hand-written prompts for radiology report generation, across two imaging
+modalities (CT Head / CTH and Chest X-ray / CXR) and five open-weight
+generation models.
 
-Start with [OMNI_PROMPTS_README.md](OMNI_PROMPTS_README.md) for the exact method, all Phase 1 and Phase 2 token/cost/call statistics, composite-selection scores, final prompt hashes, reproducibility instructions, and artifact map.
+**Compared prompt sources (7):** a naive baseline prompt, a clinician
+hand-written prompt, and five automatic optimizers — Omni, GEPA, MIPROv2,
+SIMBA, and TextGrad.
 
-The primary outputs are under [results/omni_4m_20260805](results/omni_4m_20260805). The publication is deliberately curated: all phase prompts and meaningful intermediate decisions/accounting are included, while repeated raw report payloads and engine caches are not.
+**Generation models (5):** Qwen3.5-4B, Gemma3-4B-it, Llama3.2-3B-Instruct,
+Ministral3-3B, MedGemma1.5-4B-it.
+
+**Task:** given a short list of dictated keywords/findings, generate a
+complete radiology report matching the style and structure of a reference
+report.
+
+## Repository map
+
+| Path | What it is | Details |
+|---|---|---|
+| [`dataset_jsonl/`](dataset_jsonl/README.md) | Source dataset: 8 selections (CTH/CXR × R1–R4), each with a 20-example train split and a 30-example held-out test split | [README](dataset_jsonl/README.md) |
+| [`training_csvs/`](training_csvs/README.md) | Generated: one training CSV per selection, flattened from `dataset_jsonl/` | [README](training_csvs/README.md) |
+| [`final_outputs/`](final_outputs/README.md) | The scored comparison dataset: 35 CSVs (5 models × 7 prompt methods), 240 rows each, up to 8 metrics per row | [README](final_outputs/README.md) |
+| [`radiology_omni/`](radiology_omni/README.md) | Core Python package implementing the Omni prompt-optimization pipeline | [README](radiology_omni/README.md) |
+| `gepa.py`, `mipro.py`, `simba.py`, `textgrad.py` | Standalone entry points that run GEPA, MIPROv2, SIMBA, and TextGrad (via DSPy) against `training_csvs/` | see docstring at the top of each file |
+| [`scripts/`](scripts/README.md) | Data-prep, scoring, auditing, and one-off generation scripts | [README](scripts/README.md) |
+| [`tests/`](tests/README.md) | Unit tests for `radiology_omni/` and the auditing scripts | [README](tests/README.md) |
+| [`configs/`](configs/README.md) | JSON budget/engine configs consumed by `radiology_omni/config.py` | [README](configs/README.md) |
+| `docs/omni/`, `notebooks/` | Colab/GPU-specific setup docs and notebooks for the Omni pipeline. Optional — not required to reproduce `final_outputs/` | — |
+| `compute_analysis.md` | Compute/cost/token breakdown comparing GEPA, MIPROv2, SIMBA, and TextGrad on this task | — |
+
+## Quickstart
+
+```bash
+# 1. Generate the per-selection training CSVs from the source JSONL
+python3 scripts/build_training_csvs.py
+
+# 2. Run one of the standalone optimizers on all 8 selections
+python3 gepa.py       # or mipro.py / simba.py / textgrad.py
+
+# 3. Run the test suite
+pytest tests/
+```
+
+`final_outputs/` is already generated and checked in — you don't need to
+regenerate it to use the comparison dataset. See its
+[README](final_outputs/README.md) for the exact schema and known gaps.
+
+## Known limitations
+
+These are documented, not hidden — see each linked README for the full
+detail:
+- TextGrad has no FineRadScore/CRIMSON scores (never computed for that
+  method), and its VERT scores are borrowed from a different, earlier
+  generation run rather than the reports actually kept — see
+  [`final_outputs/README.md`](final_outputs/README.md).
+- MedGemma's Omni results are missing GREEN/Composite for 30 rows (one
+  selection), backfilled from an incomplete source run.
+- RadGraph-F1, FineRadScore, and CRIMSON are only meaningful for CXR
+  (chest) reports; they are correctly blank for CTH rows in most methods.

@@ -1,6 +1,6 @@
 # Phase-1 GREEN + ROUGE matched rerank
 
-Use [Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb](Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb) with the dedicated bundle:
+Use [Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb](../../notebooks/omni/Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb) with the dedicated bundle:
 
 ```text
 omni-phase1-green-rouge-vote-a100-20260804.zip

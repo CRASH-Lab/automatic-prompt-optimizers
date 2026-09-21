@@ -72,3 +72,10 @@ detail:
   selection), backfilled from an incomplete source run.
 - RadGraph-F1, FineRadScore, and CRIMSON are only meaningful for CXR
   (chest) reports; they are correctly blank for CTH rows in most methods.
+- Omni's CTH_R1 prompt had a real anatomical error (instructed every
+  model to write "Cerebral" instead of "Cerebellar" parenchyma under
+  `POSTERIOR FOSSA`), which 143 of 150 generated reports echoed. The
+  stored `Prompt` has been corrected, but the `report`/score columns for
+  those 150 rows still reflect generation under the old prompt —
+  regenerating them needs live model access this repo doesn't have. See
+  [`final_outputs/README.md`](final_outputs/README.md).

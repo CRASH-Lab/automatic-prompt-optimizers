@@ -1,37 +1,37 @@
 S.No,subcategory,Prompt,Ground truth,Keywords,report,exact_match,rougeL,radgraph_f1,ratescore,vert,fineradscore,crimson,green,composite,source_file
-21,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+21,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 expansion of bilateral frontal bone right parietal bone along with body of sphenoid right greater wing of sphenoid roof of right orbit with mixed ground glass appearance with intact cortex loss of corticomedullary differentiation few areas of cystic changes within","**NCCT HEAD**
@@ -78,39 +78,39 @@ Bony calvaria is intact.
 **Impression:**
 *   Expansion of bilateral frontal bone and right parietal bone with right greater wing of sphenoid and roof of right orbit involvement with mixed ground glass appearance and cystic changes as described.
 *   Loss of corticomedullary differentiation as described.",0,0.590747331,0.584615385,0.752449711,0.82,0.76,0.9,0.42857142857142855,0.5096593797857143,Data/omni_gemma.csv
-22,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+22,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 two calcified granulomas in bilateral occipital lobes with no perilesional edema measuring 6 4 mm in right occipital lobe and 5 4 mm in left occipital lobe","**NCCT HEAD**
@@ -152,39 +152,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Two calcified granulomas in bilateral occipital lobes** as described.",0,0.803571429,0.64516129,0.883936951,0.98,0.9,1,1.0,0.9017857145,Data/omni_gemma.csv
-23,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+23,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 empty sella with sellar widening","**NCCT HEAD**
@@ -227,39 +227,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Empty sella with sellar widening as described.**",0,0.801980198,0.703296703,0.900263948,0.85,0.88,1,0.8333333333333334,0.8176567656666667,Data/omni_gemma.csv
-24,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+24,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 calcification of habenula and pineal gland likely physiological","**NCCT HEAD**
@@ -302,39 +302,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **Calcification of habenula and pineal gland** as described.",0,0.829545455,0.75,0.857975869,0.95,0.85,1,0.8333333333333334,0.8314393941666667,Data/omni_gemma.csv
-25,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+25,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 well defined small hypodense lesion of average attenuation noted in the right corona radiata likely chronic lacunar infarct Mild diffuse cerebral and cerebellar atrophy","**NCCT HEAD**
@@ -378,39 +378,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Well defined small hypodense lesion in the right corona radiata, likely chronic lacunar infarct** as described.",0,0.777292576,0.566371681,0.909042103,0.9,0.73,1,1.0,0.888646288,Data/omni_gemma.csv
-26,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+26,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 small extraxial hyperdense collection of 76 HU attenuation measuring 4.5 mm in thickness of size 7x 4.5x23 mm, seen in left inferior frontal region, Subdural hematoma in left inferior frontal region","**NCCT HEAD**
@@ -452,39 +452,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Subdural hematoma in left inferior frontal region as described.**",0,0.849315068,0.684684685,0.938658931,0.96,0.9,1,1.0,0.9246575340000001,Data/omni_gemma.csv
-27,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+27,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 an ill defined hypodensity of blood hu measuring 9.7 x 9.1 x 9 mm seen in left inferior frontal region suggestive of small hemorrhagic contusion in left inferior frontal region","**NCCT HEAD**
@@ -526,39 +526,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Small hemorrhagic contusion in left inferior frontal region as described.**",0,0.80349345,0.545454545,0.925673932,0.95,1,1,0.8333333333333334,0.8184133916666667,Data/omni_gemma.csv
-28,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+28,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 an ill defined hypodensity of approximately 23 hu attenuation is noted in the right frontoparietal region, right insular cortex, basal ganglia and temporal region, effacement of frontal horn of right lateral ventricle suggestive of acute infarct involving right frontoparietal, temporal cortex, right insular cortex and right basal ganglia","**NCCT HEAD**
@@ -600,39 +600,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Acute to subacute infarct of GC region as described.**",0,0.757446809,0.583333333,0.840877516,0.45,0,0.5,0.8333333333333334,0.7953900711666667,Data/omni_gemma.csv
-29,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+29,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 age related cortical atrophic changes","**NCCT HEAD**
@@ -674,39 +674,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Age-related cortical atrophic changes as described.**",0,0.849162011,0.658227848,0.866152139,0.95,1,1,0.8571428571428571,0.8531524340714285,Data/omni_gemma.csv
-30,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+30,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 nasal bone fracture with minimal displacement towards left","**NCCT HEAD**
@@ -747,39 +747,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Nasal bone fracture with minimal displacement towards left as described.**",0,0.806282723,0.680851064,0.936936461,0.9,0.83,1,1.0,0.9031413615,Data/omni_gemma.csv
-31,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+31,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 diffuse effacement of bilateral sulcal spaces dilatation of bilateral lateral ventricles (evan’s index = 0.36), third ventricle = 19.5 mm, dilated fourth ventricle is 11.5 mm, dilated dilatation of bilateral lateral ventricles, 3rd and 4th ventricles as described suggestive of communicating hydrocephalus with diffuse effacement of bilateral sulcal spaces","**NCCT HEAD**
@@ -824,39 +824,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Communicating hydrocephalus with diffuse effacement of bilateral sulcal spaces as described.**",0,0.666666667,0.617021277,0.890119887,0.75,0.5,1,0.875,0.7708333334999999,Data/omni_gemma.csv
-32,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+32,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 chronic lacunar infarct in the left basal ganglia, age related cortical atrophic changes.","**NCCT HEAD**
@@ -900,39 +900,39 @@ Bony calvaria is intact.
 **Impression:**
 **1. Chronic lacunar infarct in the left basal ganglia** as described.
 **2. Age-related cortical atrophic changes** as described.",0,0.815533981,0.592592593,0.893551778,0.85,0.9,1,1.0,0.9077669905,Data/omni_gemma.csv
-33,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+33,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 small extra axial hyperdense collection of 78 hu attenuation measuring 5 mm in thickness, of size 7.6 x 5 x 16mm is seen in right inferior frontal region suggestive of sub dural hematoma","**NCCT HEAD**
@@ -975,39 +975,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Small extra axial hyperdense collection, suggestive of sub dural hematoma in right inferior frontal region as described.**",0,0.801687764,0.628571429,0.895787401,1,1,1,1.0,0.900843882,Data/omni_gemma.csv
-34,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+34,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 bilateral lateral ventricles dilated with evan’s index= 0.37 with asymmetric dilatation of posterior and temporal horns of left lateral ventricles with bilateral periventricular ooze suggestive of non communicating hydrocephalus with evd in situ with tip in left lateral ventricle","**NCCT HEAD**
@@ -1052,39 +1052,39 @@ Bony calvaria is intact.
 
 **Impression:**
 *   **Bilateral periventricular hydrocephalus with Evans’ drain placement as described.**",0,0.602941176,0.626086957,0.885601096,0.7,0.63,0.9444,0.8571428571428571,0.7300420165714285,Data/omni_gemma.csv
-35,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+35,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 mildly displaced linear fracture of left parietal bone, scalp hematoma of maximum thickness 10 mm in left parieto-occipital region","**NCCT HEAD**
@@ -1129,39 +1129,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **Mildly displaced linear fracture of the left parietal bone with scalp hematoma in the left parieto-occipital region as described.**",0,0.746781116,0.761904762,0.927768269,0.85,0.75,1,0.8333333333333334,0.7900572246666666,Data/omni_gemma.csv
-36,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+36,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 scalp hematoma of maximum thickness 14 mm in the left frontal region","**NCCT HEAD**
@@ -1205,39 +1205,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Scalp hematoma of maximum thickness 14 mm in the left frontal region as described.**",0,0.801980198,0.808510638,0.962026849,0.95,1,1,1.0,0.9009900989999999,Data/omni_gemma.csv
-37,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+37,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 hyperdense left mca. no acute intracranial hemorrhage, there is loss of grey-white matter differentiation in the region of left lentiform and caudate nuclei suggestive of acute left mca stroke","**NCCT HEAD**
@@ -1279,39 +1279,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Acute left MCA stroke involving the left lentiform and caudate nuclei as described.**",0,0.71875,0.615384615,0.872559951,0.8,0.5,1,0.8333333333333334,0.7760416666666667,Data/omni_gemma.csv
-38,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+38,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 age related cortical atrophic changes seen, an ill defined hypodensity of average hu= 16 seen in bilateral ganglio-capsular region (subcentimetric) likely subacute lacunar infarcts","**NCCT HEAD**
@@ -1354,39 +1354,39 @@ Bony calvaria is intact.
 
 **Impression:**
 *   **Age-related cortical atrophic changes with an ill-defined hypodensity in the bilateral ganglio-capsular region, likely representing subacute lacunar infarcts as described.**",0,0.744588745,0.54,0.933564338,0.98,0.4651,1,0.5,0.6222943725000001,Data/omni_gemma.csv
-39,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+39,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 multiple well defined subcentimetric hyperintense lesions in both cerebral and cerebellar hemispheres including bilateral basal ganglia and thalami, with internal eccentric scolex suggestive of neurocysticercosis, no evidence of mass effect","**NCCT HEAD**
@@ -1426,39 +1426,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **Multiple well defined subcentimetric hyperintense lesions in both cerebral and cerebellar hemispheres including bilateral basal ganglia and thalami, with internal eccentric scolex suggestive of neurocysticercosis as described.**",0,0.857142857,0.725663717,0.909926915,0.85,0.45,1,0.6,0.7285714285,Data/omni_gemma.csv
-40,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+40,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 an ill defined hypodensity of blood hu (average=55) with few hypodense areas within measuring 8.6 x 3.5 x 4.2 mm involving left basal ganglia extending into left fronto-parieto-temporal lobe with surrounding eddema with mass effect seen in the form of surrounding sulcal spaces and left lateral ventricle, with a midline shift of 5.3 mm towards right side, extension of bleed into the left lateral ventricle, falx is not in midline, intraparenchymal hemorrhage in left basal ganglia with extension into the left fronto-partieto-occipital region with midline shift towards right side and mass effect as described","**NCCT HEAD**
@@ -1501,39 +1501,39 @@ Bony calvaria is intact.
 **Impression:**
 **1.** Acute to subacute infarct of GC region as described.
 **2.** Intraparenchymal hemorrhage in the left basal ganglia with extension into the left fronto-parieto-occipital region with midline shift towards the right side and mass effect as described.",0,0.797720798,0.687022901,0.856970467,0.55,0,0.6667,0.5,0.6488603989999999,Data/omni_gemma.csv
-41,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+41,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 linear undisplaced fracture of the right parietal bone with overlying scalp hematoma of maximum thickness 7 mm","**NCCT HEAD**
@@ -1574,39 +1574,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Linear undisplaced fracture of the right parietal bone with overlying scalp hematoma of maximum thickness 7 mm** as described.",0,0.758293839,0.765957447,0.877372908,0.85,0.7,1,0.8333333333333334,0.7958135861666666,Data/omni_gemma.csv
-42,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+42,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 a concavo convex extra axial collection of maximum width 13 mm underlying the left frontal and parietal bones, collection is hypo to isoattenuating to the grey matter, shows foci of hyperattenuating areas, mass effect and midline shift of 5 mm, no subfalcine, transtentorial, tonsillar herniation, suggestive of acute on chronic sdh underlying the left frontal and parietal bones, causing mass effect and midline shift as described","**NCCT HEAD**
@@ -1648,39 +1648,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Acute on chronic SDH underlying the left frontal and parietal bones causing mass effect and midline shift as described.**",0,0.866425993,0.624,0.837323078,0.7,0.45,0.75,0.6666666666666666,0.7665463298333333,Data/omni_gemma.csv
-43,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+43,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 intraparenchymal hematoma of size 5 4.2 3.6 cm (ap tra cc) seen in left parietal lobe and gc region with secondary edema, effacement of bilateral sulcal spaces, left lateral ventricle, midline shift of 7.6 towards right side with transtentorial herniation","**NCCT HEAD**
@@ -1726,39 +1726,39 @@ Bony calvaria is intact.
 **Impression:**
 **Intraparenchymal hematoma of size 5 4.2 3.6 cm (ap tra cc) with secondary edema and transtentorial herniation in the left parietal lobe and GC region as described.**
 **Significant midline shift of 7.6 mm towards right side as described.**",0,0.675767918,0.590163934,0.861698887,0.7,0.2,0.8095,0.8333333333333334,0.7545506256666668,Data/omni_gemma.csv
-44,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+44,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 a calcified granuloma seen in the left occipital lobe with no perilesional edema, measuring 6 4 mm","**NCCT HEAD**
@@ -1800,39 +1800,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **Calcified granuloma in the left occipital lobe, measuring 6 mm x 4 mm as described.**",0,0.79,0.688888889,0.894758244,0.88,0.85,1,1.0,0.895,Data/omni_gemma.csv
-45,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+45,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 a small area of hemorrhage (20 x 16 mm) is seen in the deep white matter of left parietal lobe just lateral to the lentiform nucleus suggestive of intraparenchymal hemorrhage, mild surrounding edema, no significant mass effect or midline shift","**NCCT HEAD**
@@ -1878,39 +1878,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1.** Intraparenchymal hemorrhage in the left parietal lobe, just lateral to the lentiform nucleus, as described.",0,0.840989399,0.671875,0.947532018,0.98,0.7,1,1.0,0.9204946995000001,Data/omni_gemma.csv
-46,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+46,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 An ill defined hypodense area of size 4.5 x 5.2 cm seen in left parieto-temporal region with average attenuation 15 HU and loss of gray-white matter differentiation and a midline shift of 15 mm towards right side suggestive of late sub-acute to chronic infarct.","**NCCT HEAD**
@@ -1951,39 +1951,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Acute to subacute infarct of GC region as described.**",0,0.81147541,0.619469027,0.864745332,0.55,0,0.4667,0.5714285714285714,0.6914519907142858,Data/omni_gemma.csv
-47,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+47,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 ill defined hypodensity of size 3.2 cm x 3.6 cm, of average attenuation 14-15 hu seen involving left occipital lobe with loss of gray white matter differentiation suggestive of subacute infarct subacute infarct involving left occipital lobe","**NCCT HEAD**
@@ -2025,39 +2025,39 @@ Bony calvaria is intact.
 
 **Impression:**
 **1. Acute to subacute infarct of GC region as described.**",0,0.827586207,0.736842105,0.88466383,0.6,0.45,0.75,0.8571428571428571,0.8423645320714286,Data/omni_gemma.csv
-48,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+48,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 large hyperdense intraparenchymal bleed of size 7.7x5.3x4.6 cm seen in the right frontal lobe causing mass effect and midline shift of 7 mm towards left, diffuse cerebral edema is present, no transtentorial or tonsillar herniation, hematoma has secondarily bled into the ventricular system, extending along and outlining the lateral ventricles","**NCCT HEAD**
@@ -2102,39 +2102,39 @@ Bony calvaria is intact.
 **Impression:**
 **1. Large intraparenchymal hemorrhage in the right frontal lobe with mass effect and midline shift as described.**
 **2. Diffuse cerebral edema as described.**",0,0.746666667,0.688,0.848285814,0.92,0.13,0.8333,0.875,0.8108333335,Data/omni_gemma.csv
-49,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+49,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 a well defined small hypodense lesion of average attenuation 12-13 noted in left corona radiata likely chronic lacunar infarct, prominence of bilateral sulcal spaces, cisterns and ventricles suggestive of age related diffuse cerebral atrophic changes","**NCCT HEAD**
@@ -2179,39 +2179,39 @@ Bony calvaria is intact.
 **Impression:**
 **A well-defined small hypodense lesion of average attenuation 12-13 noted in left corona radiata, likely chronic lacunar infarct as described.**
 **Prominence of bilateral sulcal spaces, cisterns and ventricles suggestive of age-related diffuse cerebral atrophic changes as described.**",0,0.76702509,0.677165354,0.98080226,0.85,1,1,1.0,0.883512545,Data/omni_gemma.csv
-50,CTH R1,"You are a seasoned radiology reporting assistant. Based on the dictated keywords, generate a complete NCCT HEAD radiology report. Return only the final report, following the structure and phrasing conventions below.
+50,CTH R1,"You are a radiology reporting assistant. Generate the final NCCT HEAD report using the supplied keywords.
 
-**Title:** **NCCT HEAD**
+Use exactly this report structure and wording unless the supplied keywords force a change in a numbered line:
+
+**NCCT HEAD**
 
 **FINDINGS:**
 **SUPRATENTORIAL AREA:**
-- For each distinct abnormality or related cluster of findings, create a numbered point in **bold**. Preserve the exact wording, measurements, and laterality from the keywords, correcting only obvious typographical errors. If the keywords say ""likely [diagnosis]"", you may use ""s/o [diagnosis]"" instead to match standard dictation.
-- For post-craniotomy changes, phrase the finding as ""Overlying [location] post craniotomy changes noted."" when it accompanies a parenchymal abnormality in the same region.
-- After the abnormal points, add normal statements as additional numbered points in plain text (not bold), continuing the numbering:
-  - Include ""Rest of the bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen."" only when the keywords describe diffuse, multi-lobar, hemispheric, or extensive parenchymal abnormality. Omit it for a single focal lesion or single infarct.
-  - ""Bilateral lateral and 3rd ventricle are normal in shape, size and position.""
-  - ""Bilateral basal ganglia are normal.""
-  - ""Falx is in midline."" (Use ""Falx is not in midline."" if midline shift is present.)
-- Do not omit the ventricular and basal ganglia statements even if the keywords describe focal ventricular dilatation or basal ganglia involvement.
+
+1. [Insert supplied abnormal findings here as a complete, bolded sentence or sentences.]
+2. Bilateral cerebral parenchyma is normal in attenuation. No focal lesion seen.
+3. Bilateral lateral and 3rd ventricle are normal in shape, size and position.
+4. Bilateral basal ganglia are normal.
+5. Falx is in midline.
 
 **POSTERIOR FOSSA:**
-- Include the following normal statements as numbered points in plain text, unless the keywords explicitly describe a posterior fossa abnormality:
-  1. Cerebral parenchyma shows normal attenuation.
-  2. Area of CP angle and the brainstem are normal.
-  3. Fourth ventricle is normal in shape, size and position.
 
-Always write ""Bony calvaria is intact."" on its own line after the posterior fossa section, without a label or bold.
+1. Cerebellar parenchyma shows normal attenuation.
+2. Area of CP angle and the brainstem are normal.
+3. Fourth ventricle is normal in shape, size and position.
+
+Bony calvaria is intact.
 
 **Impression:**
-- Provide one or more bullet points summarizing the key abnormalities. Use **bold** for each bullet text.
-- Use concise diagnostic phrasing rather than purely descriptive terms. End bullet points with ""as described"" where it improves flow and matches standard dictation.
-- For a single calcified granuloma, use ""Calcified granuloma in [location] as described."" without adding size descriptors absent from the keywords.
-- For an acute/subacute infarct involving the caudate, anterior internal capsule, and putamen, use ""Acute to subacute infarct of GC region as described."" (do not add ""left"" before GC region).
-- For post-craniotomy/post-operative changes associated with a primary lesion, summarize the surgical change as ""Findings consistent with post-operative changes."" rather than repeating the full craniotomy location, unless multiple surgical sites are dictated.
-- If there are multiple distinct findings, list each as a separate bullet point.
-- Do not add diagnoses, incidental findings, recommendations, or ""clinical correlation"" unless explicitly dictated.
 
-Important: Incorporate all abnormalities from the supplied keywords exactly as described. Do not invent findings. The report must be grounded solely in the keywords.
+- **[Insert a concise bolded summary of the supplied abnormal findings here.]**
+
+Rules:
+- Put the supplied keywords into item 1 under SUPRATENTORIAL AREA, expanding them into grammatical radiology sentences and keeping all measurements, laterality, attenuation values, and impressions.
+- If the supplied keywords describe a bony calvarial or facial fracture only, place that finding in the Bony calvarium line instead of item 1 and keep the supratentorial numbered items as normal.
+- Do not omit the words ""Bony calvaria is intact."" unless the supplied keywords describe a calvarial abnormality.
+- Keep the normal template lines verbatim as shown.
+- Return only the final report with no preamble or explanation.
 
 Keywords:
 bilateral lateral ventricles dilated with evan’s index of 0.39, suggestive of a non communicating hydrocephalus","**NCCT HEAD**

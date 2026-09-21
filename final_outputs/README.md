@@ -78,3 +78,22 @@ repository; `final_outputs/` is the durable result.
    every other model's file for the same items. Cosmetic — doesn't affect
    already-computed scores, but don't treat `Ground truth` in this file as
    byte-identical to the other 4 models' files for those rows.
+
+6. **`omni_*.csv`'s `Prompt` for CTH_R1 (S.No 21–50, all 5 models) has
+   been updated to a corrected version; the `report`/score columns for
+   those same 150 rows have not.** The original Omni-optimized prompt for
+   this selection had a real anatomical error — it instructed every model
+   to write "Cerebral parenchyma shows normal attenuation" under
+   `POSTERIOR FOSSA`, when the posterior fossa contains the cerebellum,
+   not the cerebrum. 143 of 150 generated reports for this selection
+   echoed that exact wrong phrase, confirmed by inspecting the actual
+   `report` text. A later Omni re-optimization run (completed, but never
+   applied to any of the 5 generation models) fixed this and rewrote the
+   prompt more generally; that corrected text is now what `Prompt` shows
+   here. The `report`/`rougeL`/`green`/`composite`/etc. columns for these
+   150 rows **still reflect generation under the old, buggy prompt** —
+   they have not been regenerated, since that requires live model access
+   this repository's data-prep tooling doesn't have. Do not read the
+   current CTH_R1 Omni scores as reflecting the corrected prompt's actual
+   quality; they reflect the old one. Regenerating and rescoring these 150
+   rows with the corrected prompt is the accurate fix, still pending.

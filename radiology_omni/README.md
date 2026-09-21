@@ -28,7 +28,7 @@ engine adapter, distinct from `../optimizers/gepa/gepa.py`.
 | `checkpoint.py` | Atomic JSON checkpoint primitives so runs are resumable |
 | `openrouter.py` | Minimal, auditable OpenRouter chat-completions client |
 | `green.py` | Local GREEN scoring service + HTTP client |
-| `cli.py` | Command-line entry points (also used by the Colab notebooks under `../notebooks/omni/`) |
+| `cli.py` | Command-line entry points (`plan`, `green-server`, `green-health`, `phase1`, `phase2`) |
 | `gepa_engine.py` | GEPA engine adapter used as one of Omni's three candidate engines (not under `engines/`, despite the name pattern) |
 | `engines/autoresearch.py` | AutoResearch engine (OpenRouter-native) |
 | `engines/meta_harness.py` | Meta-Harness engine (OpenRouter-native, prompt evolution) |

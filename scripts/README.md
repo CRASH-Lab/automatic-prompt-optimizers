@@ -27,8 +27,8 @@ just use `final_outputs/`.
 | `run_omni_phase2_rouge_ablation.py` | Runs a ROUGE-only Phase-2 ablation |
 | `run_omni_hybrid_local.sh` | Bash orchestration: local + cloud hybrid Omni run (phase1/phase2 controller with budget cross-checks, provider-health polling, and underfill/transient-failure resume logic) |
 | `run_omni_remaining_selections.sh` | Bash orchestration: finishes an in-progress campaign selection-by-selection |
-| `build_phase1_rerank_bundle.sh` | Bash: bundles Phase-1 candidates + the rerank script/notebook/config/dataset into a zip for reranking on a separate machine |
-| `create_metric_shard_notebooks.py` | Generates the Colab notebooks under `notebooks/omni/` that run each metric (RadGraph, CRIMSON, VERT, FineRadScore, GREEN, HeadCT-ONE) as its own GPU shard |
+| `build_phase1_rerank_bundle.sh` | Bash: bundles Phase-1 candidates + the rerank script/config/dataset into a zip for reranking on a separate GPU machine |
+| `create_metric_shard_notebooks.py` | Generates standalone Colab notebooks (into a local `metric_notebooks/` output directory, not checked into this repo) that run each metric (RadGraph, CRIMSON, VERT, FineRadScore, GREEN, HeadCT-ONE) as its own GPU shard — useful for computing the FineRadScore/CRIMSON scores that TextGrad is still missing, see `final_outputs/README.md` |
 
 `audit_phase1_candidates.py` and `rerank_phase1_composite.py` have direct
 test coverage — see [`../tests/README.md`](../tests/README.md).

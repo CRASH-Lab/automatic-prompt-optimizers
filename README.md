@@ -28,7 +28,6 @@ report.
 | [`scripts/`](scripts/README.md) | Data-prep, statistical analysis, and Omni campaign auditing tools | [README](scripts/README.md) |
 | [`tests/`](tests/README.md) | Unit tests for `radiology_omni/` and the auditing scripts | [README](tests/README.md) |
 | [`configs/`](configs/README.md) | JSON budget/engine configs consumed by `radiology_omni/config.py` | [README](configs/README.md) |
-| `docs/omni/`, `notebooks/` | Colab/GPU-specific setup docs and notebooks for the Omni pipeline. Optional — not required to reproduce `final_outputs/` | — |
 | `compute_analysis.md` | Compute/cost/token breakdown comparing GEPA, MIPROv2, SIMBA, and TextGrad on this task | — |
 
 ## Quickstart

@@ -1,8 +1,7 @@
 #!/usr/bin/env bash
 # Bundle everything needed to run the Phase-1 GREEN/ROUGE rerank on a
-# separate machine (e.g. a Colab GPU runtime): the rerank script, its
-# notebook, the pinned config, the source dataset, and the Phase-1
-# candidates/audits for all 8 selections.
+# separate GPU machine: the rerank script, the pinned config, the source
+# dataset, and the Phase-1 candidates/audits for all 8 selections.
 #
 # Bash port of the original build_phase1_rerank_bundle.ps1.
 #
@@ -80,14 +79,9 @@ copy_bundle_file() {
     cp "$source" "$target"
 }
 
-# NOTE: the notebook and doc live under notebooks/omni/ and docs/omni/ in
-# this repo's layout (the original PowerShell script expected them at the
-# workspace root, from an earlier layout).
 for relative in \
     "pyproject.toml" \
     "requirements-omni-colab.txt" \
-    "notebooks/omni/Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb" \
-    "docs/omni/OMNI_PHASE1_GREEN_ROUGE_RERANK.md" \
     "scripts/rerank_phase1_composite.py" \
     "configs/omni_radiology_deepseek_v4pro_4m_total.json"
 do
@@ -179,7 +173,6 @@ rm -f "$DESTINATION_PATH"
 REQUIRED_ENTRIES=(
     "bundle_manifest.json"
     "scripts/rerank_phase1_composite.py"
-    "notebooks/omni/Omni_Phase1_GREEN_ROUGE_Rerank_A100.ipynb"
 )
 ZIP_ENTRIES="$(unzip -Z1 "$DESTINATION_PATH")"
 for required in "${REQUIRED_ENTRIES[@]}"; do

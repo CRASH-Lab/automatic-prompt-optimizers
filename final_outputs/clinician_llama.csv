@@ -1,4 +1,4 @@
-S.No,subcategory,Prompt,Ground truth,Keywords,report,exact_match,rougeL,radgraph_f1,ratescore,vert,fineradscore,crimson,green,composite,source_file
+S.No,subcategory,Prompt,Ground truth,Keywords,report,exact_match,rougeL,radgraph_f1,ratescore,vert,fineradscore,crimson,headct_one_score,green,composite,source_file
 21,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -86,7 +86,7 @@ POSTERIOR FOSSA:
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.489655172,,0.70965836,0.35,,,0.428571429,0.4591133005,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.489655172,,0.70965836,0.35,,,0.322222222,0.428571429,0.4591133005,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 22,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -169,7 +169,7 @@ POSTERIOR FOSSA:
 
 Impression:
 • Normal study
-Adv : clinical correlation",0,0.617021277,,0.663713932,0.2,,,0.666666667,0.641843972,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Adv : clinical correlation",0,0.617021277,,0.663713932,0.2,,,0.181818182,0.666666667,0.641843972,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 23,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -254,7 +254,7 @@ POSTERIOR FOSSA:
 Impression:
 • Normal study
  
-Additional findings: Bony calvaria is intact.",0,0.70212766,,0.700997908,0.6,,,0.833333333,0.7677304965,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Additional findings: Bony calvaria is intact.",0,0.70212766,,0.700997908,0.6,,,0.125,0.833333333,0.7677304965,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 24,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -340,7 +340,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.905660377,,0.848512492,0.95,,,1,0.9528301885,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.905660377,,0.848512492,0.95,,,0,1,0.9528301885,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 25,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -431,7 +431,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-Adv: clinical correlation",0,0.687782805,,0.704255199,0.6,,,0.5,0.5938914024999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Adv: clinical correlation",0,0.687782805,,0.704255199,0.6,,,0.425263158,0.5,0.5938914024999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 26,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -515,7 +515,7 @@ POSTERIOR FOSSA:
 3. Fourth ventricle is normal in shape, size and position.
 
 Impression:
-• **Normal study**",0,0.578512397,,0.789316246,0.5,,,0.714285714,0.6463990555,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study**",0,0.578512397,,0.789316246,0.5,,,0,0.714285714,0.6463990555,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 27,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -602,7 +602,7 @@ Bony calvaria is intact.
 
 Impression:
 • **Small hemorrhagic contusion** • **in left inferior frontal region (HU 9.7 x 9.1 x 9 mm)**
-• Normal study",0,0.738916256,,0.786971174,0.75,,,0.8,0.769458128,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.738916256,,0.786971174,0.75,,,0.333333333,0.8,0.769458128,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 28,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -692,7 +692,7 @@ Bony calvaria is intact.
 Impression:
 • **Acute right frontoparietal infarct involving temporal cortex, right insular cortex, and basal ganglia** 
 • Normal study
-• Adv: clinical correlation",0,0.58302583,,0.823879206,0.78,,,0.666666667,0.6248462484999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv: clinical correlation",0,0.58302583,,0.823879206,0.78,,,0.613157895,0.666666667,0.6248462484999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 29,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -775,7 +775,7 @@ POSTERIOR FOSSA:
 3.	**Fourth ventricle is slightly enlarged**, measuring **(14x 10 mm)**, but no significant impact on surrounding structures.
 
 Impression:
-• Normal study • Adv : clinical correlation",0,0.604395604,,0.712281425,0.65,,,0.666666667,0.6355311355,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study • Adv : clinical correlation",0,0.604395604,,0.712281425,0.65,,,0.317460317,0.666666667,0.6355311355,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 30,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -857,7 +857,7 @@ POSTERIOR FOSSA:
 3. **Fourth ventricle** is slightly enlarged (22 mm x 15 mm) with mild rightward displacement, suggestive of possible hydrocephalus.
 
 Impression:
-• Normal study",0,0.666666667,,0.779276813,0.65,,,0.571428571,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.666666667,,0.779276813,0.65,,,0,0.571428571,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 31,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -940,7 +940,7 @@ POSTERIOR FOSSA:
 4. Dilatation of 3rd ventricle (19.5 mm) is suggestive of communicating hydrocephalus.
 
 Impression:
-• **Suggestive of communicating hydrocephalus with diffuse effacement of bilateral sulcal spaces**",0,0.717391304,,0.799999892,0.98,,,0.833333333,0.7753623185,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Suggestive of communicating hydrocephalus with diffuse effacement of bilateral sulcal spaces**",0,0.717391304,,0.799999892,0.98,,,0.517857143,0.833333333,0.7753623185,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 32,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1023,7 +1023,7 @@ POSTERIOR FOSSA:
 Bony calvaria is intact.
 
 Impression: 
-• Normal study",0,0.658959538,,0.649778339,0.2,,,0.5,0.579479769,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.658959538,,0.649778339,0.2,,,0.153846154,0.5,0.579479769,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 33,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1109,7 +1109,7 @@ POSTERIOR FOSSA:
 
 Impression: 
 • Normal study
-Adv : clinical correlation",0,0.6875,,0.716492952,0.7,,,0.714285714,0.7008928569999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Adv : clinical correlation",0,0.6875,,0.716492952,0.7,,,0,0.714285714,0.7008928569999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 34,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1200,7 +1200,7 @@ POSTERIOR FOSSA:
 Bony calvaria is intact.
 
 Impression:
-• Normal study",0,0.540983607,,0.689309973,0.18,,,0.5,0.5204918035,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.540983607,,0.689309973,0.18,,,0.296703297,0.5,0.5204918035,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 35,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1287,7 +1287,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.753926702,,0.820889553,0.4,,,0.5,0.626963351,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.753926702,,0.820889553,0.4,,,0.083333333,0.5,0.626963351,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 36,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1374,7 +1374,7 @@ POSTERIOR FOSSA:
 4.	Bony posterior fossa sutures are intact.
 
 Impression:
-• **Left frontal scalp hematoma with significant mass effect** • Adv : clinical correlation",0,0.769230769,,0.820760073,0.8,,,0.5,0.6346153845,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Left frontal scalp hematoma with significant mass effect** • Adv : clinical correlation",0,0.769230769,,0.820760073,0.8,,,0.288888889,0.5,0.6346153845,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 37,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1459,7 +1459,7 @@ Bony calvaria is intact.
 
 Impression:
 • No acute intracranial hemorrhage; 
-• **Loss of grey-white matter differentiation in the region of left lentiform and caudate nuclei suggestive of acute left MCA stroke (17x 12 mm) with no mass effect or midline shift.**",0,0.602739726,,0.84074927,0.75,,,0.5,0.551369863,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Loss of grey-white matter differentiation in the region of left lentiform and caudate nuclei suggestive of acute left MCA stroke (17x 12 mm) with no mass effect or midline shift.**",0,0.602739726,,0.84074927,0.75,,,0.392857143,0.5,0.551369863,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 38,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1544,7 +1544,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.679425837,,0.875233202,0.8,,,0.833333333,0.756379585,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.679425837,,0.875233202,0.8,,,0.210526316,0.833333333,0.756379585,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 39,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1628,7 +1628,7 @@ POSTERIOR FOSSA:
 
 Impression:
 • **Normal study**
-• Adv: clinical correlation",0,0.572687225,,0.717832259,0.45,,,0.4,0.4863436125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv: clinical correlation",0,0.572687225,,0.717832259,0.45,,,0.3125,0.4,0.4863436125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 40,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1708,7 +1708,7 @@ POSTERIOR FOSSA:
 3. Fourth ventricle is normal in shape, size and position.
 
 Impression:
-• **Mass effect due to large intraparenchymal hemorrhage extending into left basal ganglia, left fronto-parieto-temporal lobe, and surrounding structures, with midline shift of 5.3 mm towards right side; extension of bleed into the left lateral ventricle**",0,0.505576208,,0.711236539,0.65,,,0.4,0.452788104,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Mass effect due to large intraparenchymal hemorrhage extending into left basal ganglia, left fronto-parieto-temporal lobe, and surrounding structures, with midline shift of 5.3 mm towards right side; extension of bleed into the left lateral ventricle**",0,0.505576208,,0.711236539,0.65,,,0.318181818,0.4,0.452788104,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 41,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1791,7 +1791,7 @@ POSTERIOR FOSSA:
 4.	Bony calvaria is intact.
 
 Impression:
-• **Linear undisplaced fracture of the right parietal bone with overlying scalp hematoma of maximum thickness 7 mm**",0,0.841025641,,0.826518711,0.7,,,0.666666667,0.753846154,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Linear undisplaced fracture of the right parietal bone with overlying scalp hematoma of maximum thickness 7 mm**",0,0.841025641,,0.826518711,0.7,,,0.555555556,0.666666667,0.753846154,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 42,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1879,7 +1879,7 @@ Bony calvaria is intact.
 Impression:
 • **Acute on chronic subdural hematoma (SDH) suggestive of SDH with mass effect causing midline shift of 5 mm**
 • **Mass effect present**
-• **Normal study**",0,0.634146341,,0.62643858,0.55,,,0.8,0.7170731705,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study**",0,0.634146341,,0.62643858,0.55,,,0.333333333,0.8,0.7170731705,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 43,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -1963,7 +1963,7 @@ POSTERIOR FOSSA:
 Bony calvaria is intact.
 
 Impression:
-• **Intraparenchymal hematoma of size (17x 12 mm) seen in left parietal lobe and GC region with secondary edema, effacement of bilateral sulcal spaces, left lateral ventricle, midline shift of 7.6 towards right side with transtentorial herniation**",0,0.627615063,,0.803539276,0.45,,,0.222222222,0.4249186425,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Intraparenchymal hematoma of size (17x 12 mm) seen in left parietal lobe and GC region with secondary edema, effacement of bilateral sulcal spaces, left lateral ventricle, midline shift of 7.6 towards right side with transtentorial herniation**",0,0.627615063,,0.803539276,0.45,,,0.552941176,0.222222222,0.4249186425,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 44,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2046,7 +2046,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.56969697,,0.63027911,0.5,,,0.6,0.584848485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.56969697,,0.63027911,0.5,,,0.2,0.6,0.584848485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 45,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2130,7 +2130,7 @@ POSTERIOR FOSSA:
 
 Impression: 
 • **Normal study**
-• Adv : clinical correlation",0,0.588785047,,0.628727225,0.2,,,0.75,0.6693925235,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.588785047,,0.628727225,0.2,,,0.25,0.75,0.6693925235,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 46,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2221,7 +2221,7 @@ Bony calvaria is intact.
 Impression:
 • **Normal study**
  
-• Adv : clinical correlation",0,0.734513274,,0.727238044,0.4,,,0.5,0.617256637,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.734513274,,0.727238044,0.4,,,0.176470588,0.5,0.617256637,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 47,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2303,7 +2303,7 @@ POSTERIOR FOSSA:
 3. **Fourth ventricle is normal in shape, size and position.**
 
 Impression:
-• **Normal study**",0,0.697142857,,0.656441307,0.5,,,0.75,0.7235714285,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study**",0,0.697142857,,0.656441307,0.5,,,0,0.75,0.7235714285,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 48,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2391,7 +2391,7 @@ Bony calvaria is intact.
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.591240876,,0.758750554,0.3,,,0.5,0.545620438,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.591240876,,0.758750554,0.3,,,0.291666667,0.5,0.545620438,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 49,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2477,7 +2477,7 @@ POSTERIOR FOSSA:
 
 Impression:
 • Normal study
-• Adv : clinical correlation",0,0.453781513,,0.803590661,0.65,,,0.333333333,0.393557423,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv : clinical correlation",0,0.453781513,,0.803590661,0.65,,,0.608465608,0.333333333,0.393557423,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 50,CTH R1,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean NCCT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""NCCT HEAD
@@ -2561,7 +2561,7 @@ POSTERIOR FOSSA:
  
 Impression:
 • **Normal study**
-• Adv: clinical correlation",0,0.698924731,,0.846280206,0.6,,,0.666666667,0.6827956989999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Adv: clinical correlation",0,0.698924731,,0.846280206,0.6,,,0.2,0.666666667,0.6827956989999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 71,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -2641,7 +2641,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Extradural Haemorrhage.",0,0.895927602,,0.923434763,1,,,1,0.947963801,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Extradural Haemorrhage.",0,0.895927602,,0.923434763,1,,,0.670588235,1,0.947963801,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 72,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -2721,7 +2721,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Left Hemorrhagic Cavernoma.",0,0.8,,0.776963498,0.98,,,0.888888889,0.8444444445,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Left Hemorrhagic Cavernoma.",0,0.8,,0.776963498,0.98,,,0.616666667,0.888888889,0.8444444445,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 73,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -2795,7 +2795,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Trauma with Comminuted Fracture.",0,0.923913043,,0.90351388,0.85,,,0.875,0.8994565215,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Trauma with Comminuted Fracture.",0,0.923913043,,0.90351388,0.85,,,0.628571429,0.875,0.8994565215,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 74,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -2878,7 +2878,7 @@ Study Reveals:
 • Brainstem appears normal in morphology but shows slight basilar thickening (2-3 mm).
 • Bony calvaria is normal.
  
-IMPRESSION - F/S/O of Chronic Lacunar Infarct in Right Thalamus and Insular Cortex Region.",0,0.593886463,,0.808691542,0.5,,,0.333333333,0.463609898,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Chronic Lacunar Infarct in Right Thalamus and Insular Cortex Region.",0,0.593886463,,0.808691542,0.5,,,0.288888889,0.333333333,0.463609898,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 75,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -2960,7 +2960,7 @@ Study Reveals:
 • Bilateral thalami and basal ganglia appear normal in morphology and attenuation.
 • Bilateral lateral ventricles, third and fourth ventricles are normal. Sulcal spaces and cisterns are normal.
 • Brainstem appear normal in morphology and attenuation.
-IMPRESSION - F/S/O of Growing Fracture with Encephalomalacic Changes, likely secondary to Trauma.",0,0.763485477,,0.709264156,0.85,,,0.777777778,0.7706316275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Growing Fracture with Encephalomalacic Changes, likely secondary to Trauma.",0,0.763485477,,0.709264156,0.85,,,0.685294118,0.777777778,0.7706316275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 76,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3033,7 +3033,7 @@ Study Reveals:
 • No midline shift.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Dandy-Walker malformation with cerebellar hypoplasia.",0,0.733727811,,0.87188736,0.9,,,1,0.8668639055,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Dandy-Walker malformation with cerebellar hypoplasia.",0,0.733727811,,0.87188736,0.9,,,0.596590909,1,0.8668639055,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 77,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3109,7 +3109,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Cervical Spinal Cord Enlargement with Suspected Chiari Malformation Type I.",0,0.641860465,,0.80223721,0.72,,,0.888888889,0.7653746770000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Cervical Spinal Cord Enlargement with Suspected Chiari Malformation Type I.",0,0.641860465,,0.80223721,0.72,,,0.479020979,0.888888889,0.7653746770000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 78,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3183,7 +3183,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Features Suggestive of Corpus Callosal Agenesis.",0,0.502994012,,0.782362242,0.8,,,0.5,0.501497006,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Features Suggestive of Corpus Callosal Agenesis.",0,0.502994012,,0.782362242,0.8,,,0.285714286,0.5,0.501497006,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 79,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3257,7 +3257,7 @@ Study Reveals:
 • No midline shift.
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Chiari malformation type II with herniation of cerebellar tonsils and cerebellar vermis.",0,0.625698324,,0.913531142,0.98,,,1,0.812849162,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Chiari malformation type II with herniation of cerebellar tonsils and cerebellar vermis.",0,0.625698324,,0.913531142,0.98,,,0.490740741,1,0.812849162,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 80,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3338,7 +3338,7 @@ No midline shift.
 Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 Brainstem appears normal in morphology and attenuation.
 Bony calvaria is normal.
-IMPRESSION - F/S/O of Parietal Bone Fracture with scalp hematoma.",0,0.683168317,,0.922455827,0.9,,,0.888888889,0.786028603,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Parietal Bone Fracture with scalp hematoma.",0,0.683168317,,0.922455827,0.9,,,0.53968254,0.888888889,0.786028603,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 81,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3418,7 +3418,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of watershed infarct involving the ACA & MCA territory.",0,0.869158879,,0.833734946,0.9,,,0.875,0.8720794395,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of watershed infarct involving the ACA & MCA territory.",0,0.869158879,,0.833734946,0.9,,,0.363636364,0.875,0.8720794395,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 82,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3498,7 +3498,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Watershed Infarct.",0,0.87254902,,0.860679203,0.75,,,0.875,0.8737745100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Watershed Infarct.",0,0.87254902,,0.860679203,0.75,,,0.487719298,0.875,0.8737745100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 83,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3578,7 +3578,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Acute Infarct in Right MCA Territory.",0,0.821782178,,0.850851939,0.85,,,0.875,0.8483910889999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Infarct in Right MCA Territory.",0,0.821782178,,0.850851939,0.85,,,0.479166667,0.875,0.8483910889999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 84,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3658,7 +3658,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Acute Hemorrhagic Stroke in Right Basal Ganglia.",0,0.792079208,,0.81574474,0.45,,,0.75,0.771039604,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Hemorrhagic Stroke in Right Basal Ganglia.",0,0.792079208,,0.81574474,0.45,,,0.621052632,0.75,0.771039604,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 85,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3738,7 +3738,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Acute Infarct in Left ACA Territory.",0,0.862385321,,0.840576647,0.85,,,0.875,0.8686926605,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Infarct in Left ACA Territory.",0,0.862385321,,0.840576647,0.85,,,0.723684211,0.875,0.8686926605,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 86,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3814,7 +3814,7 @@ Study Reveals:
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
 
-IMPRESSION - F/S/O of Craniopharyngioma.",0,0.806629834,,0.747641847,1,,,0.875,0.840814917,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Craniopharyngioma.",0,0.806629834,,0.747641847,1,,,0.572192513,0.875,0.840814917,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 87,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3893,7 +3893,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Holoprosencephaly.",0,0.585106383,,0.835991523,0.9,,,0.875,0.7300531914999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Holoprosencephaly.",0,0.585106383,,0.835991523,0.9,,,0.266666667,0.875,0.7300531914999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 88,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -3974,7 +3974,7 @@ Study Reveals:
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
 
-IMPRESSION - F/S/O of Active Colloidal Neurocysticercosis.",0,0.625641026,,0.806812306,0.8,,,0.75,0.687820513,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Active Colloidal Neurocysticercosis.",0,0.625641026,,0.806812306,0.8,,,0.596949891,0.75,0.687820513,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 89,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4054,7 +4054,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of inactive neurocysticercosis.",0,0.846560847,,0.865586035,0.9,,,0.888888889,0.867724868,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of inactive neurocysticercosis.",0,0.846560847,,0.865586035,0.9,,,0.775537634,0.888888889,0.867724868,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 90,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4131,7 +4131,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Acute MCA Infarct.",0,0.784946237,,0.872600484,1,,,0.875,0.8299731185,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute MCA Infarct.",0,0.784946237,,0.872600484,1,,,0.591666667,0.875,0.8299731185,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 91,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4206,7 +4206,7 @@ Study Reveals:
 • Biconvex shaped hyper-density of blood attenuation measuring 12 mm in thickness is seen in the right temporoparietal region, suggestive of acute extradural haemorrhage.
 • Mass effect is seen in the form of midline shift of 2 mm to the contralateral side, suggestive of right sided acute extra dural haemorrhage.
 
-IMPRESSION - F/S/O of Acute Extradural Haemorrhage in Right Temporoparietal Region.",0,0.604651163,,0.777981836,0.95,,,0.285714286,0.44518272449999996,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Extradural Haemorrhage in Right Temporoparietal Region.",0,0.604651163,,0.777981836,0.95,,,0.557422969,0.285714286,0.44518272449999996,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 92,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4286,7 +4286,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Acute Subdural Haemorrhage.",0,0.912087912,,0.969011865,1,,,1,0.956043956,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Subdural Haemorrhage.",0,0.912087912,,0.969011865,1,,,0.561538462,1,0.956043956,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 93,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4363,7 +4363,7 @@ Study Reveals:
 • A biconvex shaped hyper-density of blood attenuation measuring 18 mm in thickness, seen in the left parietal lobe, is present. Mass effect is seen in the form of midline shift of 6 mm.
 • Un-cal herniation and effacement of sulci are observed.
 • Compression of the left lateral ventricle is suggestive of left sided extradural haemorrhage.
-IMPRESSION - F/S/O of Acute Haemorrhagic Stroke with Uncal Herniation.",0,0.6,,0.751153519,0.9,,,0.5,0.55,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Acute Haemorrhagic Stroke with Uncal Herniation.",0,0.6,,0.751153519,0.9,,,0.523809524,0.5,0.55,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 94,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4444,7 +4444,7 @@ Study Reveals:
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
 
-IMPRESSION - F/S/O of brain abscess in right parietal lobe.",0,0.908163265,,0.895997468,0.9,,,1,0.9540816325,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of brain abscess in right parietal lobe.",0,0.908163265,,0.895997468,0.9,,,0.875,1,0.9540816325,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 95,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4514,7 +4514,7 @@ Study Reveals:
 • Soft tissue swelling measuring 2 cm in the right orbital region, with peri-lesional fat stranding predominantly in the post-septal region.
 • Mild proptosis of the right globe suggestive of orbital cellulitis.
 
-IMPRESSION - F/S/O of Orbital Cellulitis.",0,0.490566038,,0.713646678,0.95,,,0.125,0.307783019,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Orbital Cellulitis.",0,0.490566038,,0.713646678,0.95,,,0.410869565,0.125,0.307783019,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 96,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4589,7 +4589,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of bilateral ethmoidal sinusitis.",0,0.802197802,,0.945747077,0.98,,,0.875,0.838598901,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of bilateral ethmoidal sinusitis.",0,0.802197802,,0.945747077,0.98,,,0.486013986,0.875,0.838598901,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 97,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4663,7 +4663,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appear normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of calcifications seen in bilateral basal ganglia likely physiological.",0,0.908045977,,0.881458117,1,,,0.875,0.8915229885,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of calcifications seen in bilateral basal ganglia likely physiological.",0,0.908045977,,0.881458117,1,,,0.553846154,0.875,0.8915229885,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 98,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4744,7 +4744,7 @@ Study Reveals:
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
 
-IMPRESSION - F/S/O of Arachnoid Cyst.",0,0.807692308,,0.858937887,0.9,,,1,0.903846154,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Arachnoid Cyst.",0,0.807692308,,0.858937887,0.9,,,0.444444444,1,0.903846154,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 99,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4822,7 +4822,7 @@ Study Reveals:
 • No midline shift.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - F/S/O of Brain Metastases.",0,0.751515152,,0.812837745,0.95,,,1,0.875757576,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - F/S/O of Brain Metastases.",0,0.751515152,,0.812837745,0.95,,,0.563793103,1,0.875757576,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 100,CTH R2,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4896,7 +4896,7 @@ Study Reveals:
 • Bilateral cerebellar hemispheres appear normal in morphology and attenuation.
 • Brainstem appears normal in morphology and attenuation.
 • Bony calvaria is normal.
-IMPRESSION - Normal study with findings suggestive of Cerebellar Atrophy.",0,0.651162791,,0.926807794,0.95,,,0.875,0.7630813955,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+IMPRESSION - Normal study with findings suggestive of Cerebellar Atrophy.",0,0.651162791,,0.926807794,0.95,,,0.725,0.875,0.7630813955,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 121,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -4950,7 +4950,7 @@ Impression: Left DNS.",Left DNS,"CT Head
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear abnormal, with a left cerebellar hemangioma measuring approx. 2*3 cm.
 • Bilateral ventricular system and sulcal spaces normal.
-Impression: Likely intracranial lesion present.",0,0.430379747,,0.543031051,0.5,,,0.6,0.5151898735,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely intracranial lesion present.",0,0.430379747,,0.543031051,0.5,,,0,0.6,0.5151898735,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 122,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5007,7 +5007,7 @@ Impression: Metallic foreign body noted in left EAC. Dedicated temporal bone stu
 • No evidence of Parenchymal edema or significant cerebral atrophy noted.
 • No fractures detected in the skull base or facial bones.
 
-Impression: Normal study.",0,0.36036036,,0.429150594,0.5,,,0.666666667,0.5135135135,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.36036036,,0.429150594,0.5,,,0,0.666666667,0.5135135135,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 123,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5061,7 +5061,7 @@ Impression: Soft tissue opacification noted in right mastoid sinus suggestive of
 • Soft tissue opacification noted in right mastoid sinus measuring 6 mm, suggestive of mastoiditis.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Normal study.",0,0.4,,0.746708406,0.7,,,0.75,0.575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.4,,0.746708406,0.7,,,0.476190476,0.75,0.575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 124,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5118,7 +5118,7 @@ Impression: left temporal region hemorrhagic contusion with postoperative collec
 • Bony defect approximately 1 cm in size is seen adjacent to the hematoma.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely related to recent surgical intervention.",0,0.37037037,,0.592156427,0.6,,,0.5,0.43518518500000003,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely related to recent surgical intervention.",0,0.37037037,,0.592156427,0.6,,,0.454545455,0.5,0.43518518500000003,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 125,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5172,7 +5172,7 @@ Impression: Tiny metallic foreign body spherical in shape noted in intraconal co
 • Tiny metallic foreign body measuring 2 mm in diameter, spherical in shape, located within the intraconal compartment of the left orbit.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely traumatic injury.",0,0.343434343,,0.535394314,0.65,,,0.75,0.5467171715,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely traumatic injury.",0,0.343434343,,0.535394314,0.65,,,0.583333333,0.75,0.5467171715,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 126,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5229,7 +5229,7 @@ Impression: Acute left parieto - temporal SDH with left parietal temporal bone f
 • Posterior cranial fossa structures appear normal.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Bilateral ventricular system and sulcal spaces normal.
-Impression: Likely subdural hematoma with associated temporal bone fracture.",0,0.384615385,,0.532101475,0.85,,,1,0.6923076925,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely subdural hematoma with associated temporal bone fracture.",0,0.384615385,,0.532101475,0.85,,,0.273026316,1,0.6923076925,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 127,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5284,7 +5284,7 @@ Impression: Left temporal EDH with right midline shift.","lenticular extra axial
 • Significant lenticular extra-axial hyperdensity with average CT attenuation of blood measuring 4.7 mm in maximum thickness in the left temporal region suggestive of Epidural Hematoma (EDH).
 • Midline shift of 2 mm towards the right side noted.
 • Left temporal extra-axial hyperdensity likely representing epidural hematoma.
-Impression: Likely EDH with midline shift.",0,0.559322034,,0.655531376,0.9,,,0.75,0.654661017,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely EDH with midline shift.",0,0.559322034,,0.655531376,0.9,,,0.678571429,0.75,0.654661017,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 128,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5338,7 +5338,7 @@ Impression: left lateral ventricle Intraventricular Hemorrhage.",intra axial hyp
 • Intra-axial hyperdensity with average CT attenuation of blood measuring 2 mm in diameter, located in the left occipital horn of the lateral ventricle, suggestive of intraventricular hemorrhage.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely intraventricular hemorrhage.",0,0.767676768,,0.852431906,0.8,,,1,0.8838383839999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely intraventricular hemorrhage.",0,0.767676768,,0.852431906,0.8,,,0.485714286,1,0.8838383839999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 129,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5395,7 +5395,7 @@ Impression: Right frontal hemorrhagic contusion with fracture of right frontal b
 • Fracture of right frontal bone measuring 1 cm x 0.5 cm.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Suggestive of acute trauma with hemorrhagic contusion and fracture.",0,0.452830189,,0.767349272,0.85,,,0.714285714,0.5835579515,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Suggestive of acute trauma with hemorrhagic contusion and fracture.",0,0.452830189,,0.767349272,0.85,,,0.626373626,0.714285714,0.5835579515,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 130,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5449,7 +5449,7 @@ Impression: brain atrophy, likely age related.","Bilateral sulcal spaces appear 
 • Bilateral ventricular system and sulcal spaces appear slightly prominent, likely age-related change.
 No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 Posterior cranial fossa structures appear normal.
-Impression: Normal study.",0,0.72,,0.810282446,0.7,,,0.75,0.735,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.72,,0.810282446,0.7,,,0.25,0.75,0.735,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 131,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5503,7 +5503,7 @@ Impression: anterior interhemispheric fissure old healed granuloma.",Calcified i
 • Calculated intra-axial hyperdensity measuring approximately 2*3 cm noted along the anterior interhemispheric fissure, likely indicative of an old, healed granuloma.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Normal study.",0,0.666666667,,0.805632068,0.6,,,0.75,0.7083333334999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.666666667,,0.805632068,0.6,,,0.428571429,0.75,0.7083333334999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 132,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5557,7 +5557,7 @@ Impression: left temporal hypodensity, likely infarct. MRI advised.","hypodensit
 • Hypodensity measuring approx. 2*3 cm in the left temporal region with loss of grey-white differentiation and significant attenuation difference from adjacent brain tissue.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely to be a lesion requiring further characterization.",0,0.560747664,,0.699750353,0.78,,,0.75,0.655373832,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely to be a lesion requiring further characterization.",0,0.560747664,,0.699750353,0.78,,,0.45,0.75,0.655373832,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 133,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5610,7 +5610,7 @@ Impression: Normal study.",Normal study,"CT Head
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Bilateral ventricular system and sulcal spaces normal.
 • Posterior cranial fossa structures appear normal.
-Impression: Normal study.",0,0.655172414,,0.915268829,0.9,,,1,0.827586207,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.655172414,,0.915268829,0.9,,,1,1,0.827586207,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 134,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5664,7 +5664,7 @@ Impression: right high frontal subarachnoid hemorrhage.",Linear extra axial hype
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Linear extra-axial hyperdensities measuring 2*3 cm located in the right high frontal region, averaging 50 Hounsfield units and suggestive of subarachnoid hemorrhage.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely Subarachnoid Hemorrhage.",0,0.448979592,,0.838665698,0.8,,,0.75,0.599489796,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely Subarachnoid Hemorrhage.",0,0.448979592,,0.838665698,0.8,,,0.25,0.75,0.599489796,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 135,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5720,7 +5720,7 @@ Impression: Right sided intracranial and intraventricular haemorrhage as describ
 • Sulcal space effacement on the right side.
 • Midline shift of 5mm towards the left side.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely Large Intra-Axial Hemorrhage.",0,0.715328467,,0.632699753,0.75,,,0.666666667,0.6909975669999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely Large Intra-Axial Hemorrhage.",0,0.715328467,,0.632699753,0.75,,,0.541666667,0.666666667,0.6909975669999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 136,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5774,7 +5774,7 @@ Impression: hemorrhagic contusion involving left grey-white matter junction. MRI
 • Significant multiple tiny hyperdensities measuring 1-3 mm in size and averaging approximately 20 Hounsfield Units (HU), indicative of hemorrhage within the left cerebral hemisphere, likely resulting from a hemorrhagic contusion.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely hemorrhagic contusion.",0,0.491525424,,0.70584078,0.65,,,0.6,0.5457627119999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely hemorrhagic contusion.",0,0.491525424,,0.70584078,0.65,,,0.426470588,0.6,0.5457627119999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 137,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5828,7 +5828,7 @@ Impression: Hyperdensity in superior sagittal sinus suggestive of thrombosis. MR
 • Hyperdensity in superior sagittal sinus measuring approximately 1 cm x 2 mm, CT attenuation values averaging 75, likely thrombosis.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely thrombosis in superior sagittal sinus.",0,0.680412371,,0.893809536,0.85,,,0.75,0.7152061855,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely thrombosis in superior sagittal sinus.",0,0.680412371,,0.893809536,0.85,,,0.522727273,0.75,0.7152061855,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 138,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5882,7 +5882,7 @@ Impression: Effacement of sulcal spaces and ventricles noted, suggestive of diff
 • Bilateral ventricular system and sulcal spaces effaced, indicating increased intracranial pressure.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely cerebral edema.",0,0.577777778,,0.785186013,0.8,,,0.8,0.688888889,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely cerebral edema.",0,0.577777778,,0.785186013,0.8,,,0.430147059,0.8,0.688888889,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 139,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5936,7 +5936,7 @@ Impression: hyperdense intracranial mass as described above. MRI brain advised."
 • Well-defined hyperdense intracranial mass measuring approximately 3-4 cm noted in the left frontal lobe with surrounding hypodensity suggestive of edema.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely to be a brain tumor, further evaluation advised.",0,0.761904762,,0.790451296,0.95,,,1,0.880952381,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely to be a brain tumor, further evaluation advised.",0,0.761904762,,0.790451296,0.95,,,0.873684211,1,0.880952381,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 140,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -5992,7 +5992,7 @@ Impression: Well defined bony outgrowth from frontal bone on left side, likely o
 • Bilateral ventricular system and sulcal spaces normal.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely benign osteoma.",0,0.425531915,,0.813889107,0.9,,,0.642,0.5337659575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely benign osteoma.",0,0.425531915,,0.813889107,0.9,,,0.2416,0.642,0.5337659575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 141,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6045,7 +6045,7 @@ soft tissue opacification noted in bilateral frontal, maxillary, sphenoid, ethmo
 Impression: Pansinusitis.","soft tissue opacification noted in bilateral frontal, maxillary, sphenoid, ethmoid sinuses, pansinusitis","CT Head
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Soft tissue opacification noted in bilateral frontal (each measuring 3 mm), maxillary (each measuring 2 mm), sphenoid, and ethmoid sinuses; pansinusitis suggestive of chronic sinusitis.
-Impression: Chronic sinusitis likely.",0,0.543209877,,0.783559186,0.82,,,0.5,0.5216049385,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Chronic sinusitis likely.",0,0.543209877,,0.783559186,0.82,,,0.48951049,0.5,0.5216049385,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 142,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6100,7 +6100,7 @@ Impression: Dilated bilateral lateral ventricles - hydrocephalus.","bilateral la
 • Bilateral lateral ventricles appear prominent with increased caliber compared to typical inter-ventricular diameter.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely hydrocephalus.",0,0.581818182,,0.837930146,0.85,,,0.8,0.690909091,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely hydrocephalus.",0,0.581818182,,0.837930146,0.85,,,0.4,0.8,0.690909091,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 143,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6156,7 +6156,7 @@ Impression: Left temporal parenchymal bleed with bilateral SAH. CT Angiography b
 • Multiple linear hyperdensities with average attenuation of blood noted along sulcal spaces of bilateral cerebral hemispheres (left more than right), suggestive of SAH.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely SAH due to hyperdensities in sulcal spaces.",0,0.652777778,,0.816767907,0.8,,,0.666666667,0.6597222225,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely SAH due to hyperdensities in sulcal spaces.",0,0.652777778,,0.816767907,0.8,,,0.385964912,0.666666667,0.6597222225,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 144,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6209,7 +6209,7 @@ Impression: Left cerebellar hemorrhage with ventricular extension as described a
 • Significant left cerebellar hemorrhage with IV extension, measuring 6 mm in diameter, located within the left fourth ventricle.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely hemorrhagic transformation.",0,0.373626374,,0.649658815,0.81,,,0.6,0.486813187,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely hemorrhagic transformation.",0,0.373626374,,0.649658815,0.81,,,0.333333333,0.6,0.486813187,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 145,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6264,7 +6264,7 @@ Impression: Right fronto-temporal encephalomalacia with ex-vacuo dilatation of i
 • Right fronto-temporal region exhibiting ex-vacuo dilatation of ipsilateral lateral ventricle, with a maximal anterior diameter of approximately 24 mm.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely encephalomalacia with ex-vacuo dilatation.",0,0.471544715,,0.754906737,0.74,,,1,0.7357723575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely encephalomalacia with ex-vacuo dilatation.",0,0.471544715,,0.754906737,0.74,,,0.785714286,1,0.7357723575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 146,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6318,7 +6318,7 @@ Impression: Extra axial mass as described above. MRI brain advised.","solid well
 • Extra axial mass measuring approx 3-4 cm noted involving midline falx with few peripheral calcifications.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely an extra axial mass.",0,0.734693878,,0.543744972,0.9,,,0.75,0.7423469389999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely an extra axial mass.",0,0.734693878,,0.543744972,0.9,,,0.745192308,0.75,0.7423469389999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 147,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6373,7 +6373,7 @@ Impression: Hydrocephalus with tip of VP shunt on the left frontal horn.","bilat
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
 • Bilateral frontal horns contain a VP shunt, left frontal horn with tip of VP shunt noted (measuring 6 mm).
-Impression: Likely hydrocephalus.",0,0.480769231,,0.818810301,0.8,,,0.666666667,0.573717949,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely hydrocephalus.",0,0.480769231,,0.818810301,0.8,,,0.515151515,0.666666667,0.573717949,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 148,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6427,7 +6427,7 @@ Impression: Round hypoechoic lesion as described above with smooth enhancing rim
 • Abscess with fluid level and peripheral rim enhancement seen.
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
-Impression: Likely abscess.",0,0.483333333,,0.682858434,0.5,,,0.428571429,0.455952381,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely abscess.",0,0.483333333,,0.682858434,0.5,,,0.568181818,0.428571429,0.455952381,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 149,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6481,7 +6481,7 @@ Impression: right parieto-occipital region cyst communicating with the occipital
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Posterior cranial fossa structures appear normal.
 • Bilateral ventricular system and sulcal spaces normal.
-Impression: Normal study.",0,0.357894737,,0.600969049,0.4,,,0.8,0.5789473685000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study.",0,0.357894737,,0.600969049,0.4,,,0,0.8,0.5789473685000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 150,CTH R3,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean CT Head radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CT Head
@@ -6537,7 +6537,7 @@ Impression: 2*1 cm hyper dense round lesion noted along midline falx with surrou
 • No evidence of Intracranial bleed / Infarct / Significant midline shift seen.
 • Bilateral ventricular system and sulcal spaces normal.
 • Incidental finding: Small calcification within the lesion measuring 1.5 mm, likely representing a degenerating cyst wall (not related to main finding).
-Impression: Likely neurocysticercosis with possible posterior fossa involvement.",0,0.287769784,,0.64164522,0.6,,,0.666666667,0.4772182255,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Likely neurocysticercosis with possible posterior fossa involvement.",0,0.287769784,,0.64164522,0.6,,,0.547272727,0.666666667,0.4772182255,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 171,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -6648,7 +6648,7 @@ No fractures noted.
 Fractures not identified in the orbits.
 
 IMPRESSION:
-• VP Shunt catheter position within ventricle is correct, and no acute complications detected.",0,0.584474886,,0.718140508,0.95,,,0.785714286,0.685094586,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• VP Shunt catheter position within ventricle is correct, and no acute complications detected.",0,0.584474886,,0.718140508,0.95,,,0.412587413,0.785714286,0.685094586,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 172,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -6758,7 +6758,7 @@ Bony calvarium is normal.
 
 IMPRESSION:
 • CHRONIC SUBDURAL HEMORRHAGE OVER LEFT FRONTOPARIETAL CONVEXITY, SUGGESTIVE OF.
-• MILD EFFACEMENT OF ADJACENT SULCI WITHOUT SIGNIFICANT MIDLINE SHIFT.",0,0.569892473,,0.759114782,0.8,,,0.777777778,0.6738351255,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• MILD EFFACEMENT OF ADJACENT SULCI WITHOUT SIGNIFICANT MIDLINE SHIFT.",0,0.569892473,,0.759114782,0.8,,,0.349206349,0.777777778,0.6738351255,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 173,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -6881,7 +6881,7 @@ IMPRESSION:
 • ASYMMETRIC CEREBRAL ATROPHY WITH RIGHT-SIDED PREVALENCE
 • NO INTRAPARENCHYMAL/ EXTRA AXIAL HEMORRHOGE OR HYDROCEPHALUS.
  
-• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.581632653,,0.691710966,0.45,,,0.555555556,0.5685941045,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.581632653,,0.691710966,0.45,,,0.257142857,0.555555556,0.5685941045,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 174,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -6981,7 +6981,7 @@ Peri ventricular white matter hypo density noted in the bilateral fronto-parieta
 Prominence of sulci, sylvian fissures, basal cisterns and cerebellar folia seen, suggestive of age-related cerebral and cerebellar atrophy.
 
 IMPRESSION:
-• Normal study.",0,0.536312849,,0.848484384,0.7,,,0.7,0.6181564245,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study.",0,0.536312849,,0.848484384,0.7,,,0.671052632,0.7,0.6181564245,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 175,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7091,7 +7091,7 @@ Fractures of the right nasal bone were identified, showing a displaced fracture 
 Scalp hematoma noted in the right frontal region.
 
 IMPRESSION:
-• NORMAL STUDY",0,0.811428571,,0.795583296,0.85,,,0.933333333,0.872380952,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• NORMAL STUDY",0,0.811428571,,0.795583296,0.85,,,0.660714286,0.933333333,0.872380952,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 176,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7194,7 +7194,7 @@ Intra conal/ extra conal fat appears normal.
 Bony calvarium is normal.
 
 IMPRESSION:
-• Normal study.",0,0.898550725,,0.999908837,1,,,1,0.9492753625,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study.",0,0.898550725,,0.999908837,1,,,1,1,0.9492753625,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 177,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7318,7 +7318,7 @@ IMPRESSION:
 • MUCOSAL THICKENING NOTED IN BILATERAL MAXILLARY AND ETHMOID SINUS.
 • MILD DEVIATED NASAL SEPTUM TO THE RIGHT NOTED.
 
-• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.805429864,,0.777747622,1,,,0.583333333,0.6943815985,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.805429864,,0.777747622,1,,,0.397727273,0.583333333,0.6943815985,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 178,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7425,7 +7425,7 @@ Intra conal/ extra conal fat appears normal.
 Bony calvarium is normal.
 
 IMPRESSION:
-• NORMAL STUDY",0,0.56626506,,0.636331496,0.94,,,0.636363636,0.601314348,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• NORMAL STUDY",0,0.56626506,,0.636331496,0.94,,,1,0.636363636,0.601314348,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 179,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7534,7 +7534,7 @@ IMPRESSION:
 • ARACHNOID CYST NOTED IN THE POSTERIOR FOSSA MEASURING 1X2CM
 • INTRAPARENCHYMAL HEMORRHAGE IN THE RIGHT OCCIPITAL AND POSTERIOR LOBES
 • FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS
-• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.427947598,,0.57131381,0.25,,,0.181818182,0.30488289,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.427947598,,0.57131381,0.25,,,0.111111111,0.181818182,0.30488289,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 180,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7649,7 +7649,7 @@ IMPRESSION:
 • MULTIPLE HEMORRHAGIC CONTUSIONS WITH AIR FOCI IN BILATERAL FRONTAL LOBE
 • GLIOTIC CHANGES CAUSING EX VACUO DILATATION OF FRONTAL HORN OF LEFT LATERAL VENTRICLE
 • AIR FOCI NOTED IN GENU OF RIGHT INTERNAL CAPSULE
-• FRACTURE LINES INVOLVING THE FRONTAL BONE EXTENDING THROUGH THE POSTERIOR TABLE OF THE FRONTAL SINUS BILATERALLY",0,0.447552448,,0.74595561,0.7,,,0.875,0.661276224,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• FRACTURE LINES INVOLVING THE FRONTAL BONE EXTENDING THROUGH THE POSTERIOR TABLE OF THE FRONTAL SINUS BILATERALLY",0,0.447552448,,0.74595561,0.7,,,0.802083333,0.875,0.661276224,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 181,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7758,7 +7758,7 @@ Intra conal/ extra conal fat appears normal.
 Bony calvarium is normal.
 
 IMPRESSION:
-• Normal study.",0,0.382608696,,0.703755112,0.72,,,0.375,0.378804348,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study.",0,0.382608696,,0.703755112,0.72,,,0.68627451,0.375,0.378804348,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 182,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7866,7 +7866,7 @@ Subacute extradural hemorrhage is present in the left parieto-occipetal convexit
 
 IMPRESSION:
 • SUBACUTE EXTRADURAL HEMORRHOGE IN THE LEFT PARIENTO-OCcipital CONVEXITY
-• FRACTURE OF THE LEFT OCCIPITAL BONE",0,0.35,,0.757175172,0.85,,,0.222222222,0.286111111,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• FRACTURE OF THE LEFT OCCIPITAL BONE",0,0.35,,0.757175172,0.85,,,0.650793651,0.222222222,0.286111111,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 183,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -7968,7 +7968,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • • PROMINENCE OF SULCI, SYLVIAN FISSURES, BASAL CISTERNS AND CEREBELLAR FOLIA SEEN, SUGGESTIVE OF CEREBRAL AND CEREBELLAR ATROPHY
 • • INTRAPARENCHYMAL HEMORRHAGE IN THE RIGHT OCCIPITAL LOBES MEASURING 3.4x4.5x4.4CM (APXMLXCC)
-• • SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.350515464,,0.689686879,0.85,,,0.272727273,0.3116213685,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• • SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.350515464,,0.689686879,0.85,,,0.210526316,0.272727273,0.3116213685,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 184,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8076,7 +8076,7 @@ IMPRESSION:
 • LARGE HYPODENSE AREA INVOLVING RIGHT PARIETO-TEMPORAL-OCcipital REGION, RIGHT GANGLIOCAPSULAR REGION AND RIGHT CENTRUM SEMIOVALE MEASURING 3.4x4.5x4.4CM (APXMLXCC) SURROUNDING EDEMA CAUSING MASS EFFECT IN THE FORM OF MIDLINE SHIFT OF 11MM TO THE RIGHT.
 • RIGHT MIDDLE CEREBRAL ARTERY INFARCT WITH DENSE MCA SIGN
 • FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS.
-• • SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.411764706,,0.63725827,0.55,,,0.333333333,0.37254901949999997,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• • SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.411764706,,0.63725827,0.55,,,0,0.333333333,0.37254901949999997,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 185,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8194,7 +8194,7 @@ IMPRESSION:
 • INTRAPARENCHYMAL HEMORRHAGE IN THE RIGHT FRONTAL REGION
 • MASS EFFECT WITH EFFACEMENT OF ADJACENT SULCI AND INTRAVENTRICULAR EXTENSION INTO LATERAL VENTRICLES, THIRD VENTRICLE AND FOURTH VENTRICLE
  
-• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.525547445,,0.745733441,0.7,,,0.428571429,0.477059437,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION",0,0.525547445,,0.745733441,0.7,,,0.584615385,0.428571429,0.477059437,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 186,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8314,7 +8314,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • CHRONIC LACUNAR INFARCT IN LEFT BASAL GANGLIA
 • AGE-RELATED NEUROPARENCHYMAL ATROPHY
-• FEW FOCI OF CALCIFICATION IN RIGHT BASAL GANGLIA",0,0.5,,0.757362237,0.94,,,0.636363636,0.568181818,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• FEW FOCI OF CALCIFICATION IN RIGHT BASAL GANGLIA",0,0.5,,0.757362237,0.94,,,0.528455285,0.636363636,0.568181818,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 187,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8438,7 +8438,7 @@ Inferior surface of left cerebellar hemisphere:
 IMPRESSION:
 • INTRAPARENCHYMAL HEMORRHAGE IN THE LEFT CEREBELLAR HEMISPHERE
 • FINDINGS SUGGESTIVE OF TUBERCULOMA 
-• • SUGGESTED: MRI BRAIN FOR FURTHER EVALUATION",0,0.353697749,,0.760269234,0.45,,,0.4,0.37684887450000004,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• • SUGGESTED: MRI BRAIN FOR FURTHER EVALUATION",0,0.353697749,,0.760269234,0.45,,,0.076923077,0.4,0.37684887450000004,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 188,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8549,7 +8549,7 @@ Fractures in the bony calvarium are absent, orbits appear normal.
 Intra conal/ extra conal fat appears normal.
 
 IMPRESSION:
-• NORMAL STUDY.",0,0.538116592,,0.727291077,0.55,,,0.272727273,0.40542193249999997,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• NORMAL STUDY.",0,0.538116592,,0.727291077,0.55,,,0.285714286,0.272727273,0.40542193249999997,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 189,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8668,7 +8668,7 @@ Bony calvarium is normal.
 • ARACHNOID CYST NOTED IN THE PRECENTRAL GYRUS MEASURING 2.1x3.5CM.
 • Ryle's tube noted in situ.
 • Mucosal thickening noted in bilateral maxillary sinus.
-• Findings suggestive of neurocysticercosis, suggested: MRI BRAIN FOR FURTHER EVALUATION.",0,0.412017167,,0.58867323,0.55,,,0.625,0.5185085835000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Findings suggestive of neurocysticercosis, suggested: MRI BRAIN FOR FURTHER EVALUATION.",0,0.412017167,,0.58867323,0.55,,,0.125,0.625,0.5185085835000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 190,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8778,7 +8778,7 @@ Bony calvarium is normal.
 Sulcal edema with effacement of sulcal spaces is present, measuring 1x2cm in the anterior frontal region. Sulci show significant widening and irregularity.
 
 IMPRESSION:
-• NORMAL STUDY",0,0.640522876,,0.66753058,0.6,,,0.625,0.632761438,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• NORMAL STUDY",0,0.640522876,,0.66753058,0.6,,,0.133333333,0.625,0.632761438,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 191,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -8895,7 +8895,7 @@ IMPRESSION:
 • CONTUSION IN RIGHT FRONTAL REGION
 • HEMORRHOGIC FOCI IN RIGHT HIGH FRONTAL REGION
 • FINDINGS SUGGESTIVE OF DIFFUSE AXONAL INJURY
-• MUCOSAL THICKENING NOTED IN BILATERAL MAXILLARY SINUSES",0,0.5,,0.725868762,0.7,,,0.454545455,0.4772727275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• MUCOSAL THICKENING NOTED IN BILATERAL MAXILLARY SINUSES",0,0.5,,0.725868762,0.7,,,0.355769231,0.454545455,0.4772727275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 192,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9013,7 +9013,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • • ARACHNOID CYST NOTED IN THE POSTERIOR FOSSA MEASURING 1X2CM
 • • INTRAPARENCHYMAL HEMORRHOUGH IN THE RIGHT OCCIPITAL AND POSTERIOR LOBES
-• • FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS",0,0.492492492,,0.619332413,0.45,,,0.222222222,0.357357357,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• • FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS",0,0.492492492,,0.619332413,0.45,,,0,0.222222222,0.357357357,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 193,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9134,7 +9134,7 @@ IMPRESSION:
 • FOCI OF PARENCHYMAL CALCIFICATION NOTED IN THE LEFT TEMPORAL LOBE.
 • SOFT TISSUE HEMATOMA NOTED ON OCCIPITAL REGION, SUSPITION OF ARTERIO-VENOUS MALFORMATION OR STURGE WEBER SYNDROME.
  
-• SUGGESTED : MRI BRAIN WITH CONTRAST FOR FURTHER EVALUATION.",0,0.476190476,,0.775048248,1,,,0.625,0.550595238,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN WITH CONTRAST FOR FURTHER EVALUATION.",0,0.476190476,,0.775048248,1,,,0.805668016,0.625,0.550595238,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 194,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9249,7 +9249,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • CRANIOTOMY DEFECT NOTED IN RIGHT PARIETAL BONE MEASURING 2X3CM.
 • DILATATION OF BILATERAL LATERAL VENTRICLES AND THIRD VENTRICLE NOTED WITH PERI-VENTRICULAR SEEPAGE OF CSF SUGGESTIVE OF HYDROCEPHALUS.
-• VP SHUNT NOTED IN SITU WITH THE TIP IN THE BODY OF LEFT LATERAL VENTRICLE.",0,0.373702422,,0.741101687,0.8,,,0.625,0.499351211,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• VP SHUNT NOTED IN SITU WITH THE TIP IN THE BODY OF LEFT LATERAL VENTRICLE.",0,0.373702422,,0.741101687,0.8,,,0.707692308,0.625,0.499351211,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 195,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9373,7 +9373,7 @@ Pneumocephalus noted, well-defined and hyperdense.
 
 IMPRESSION:
 • FINDINGS SUGGESTIVE OF CALCIFIED GRANULOMA AND PNEUMOCEPHALUS.
-• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION.",0,0.298507463,,0.699736641,0.5,,,0.71,0.5042537315,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION.",0,0.298507463,,0.699736641,0.5,,,0.45157,0.71,0.5042537315,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 196,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9495,7 +9495,7 @@ Fluid is noted in the mastoid air cells on the right side.
 IMPRESSION:
 • SUBDURAL HAEMORRHOGE IN THE RIGHT OCCIPITAL LOBE
 • SKULL BASE FRACTURE WITH HEMOSINUS IN THE SPHENOID SINUS
-• MULTIPLE COMMINUTED FRACTURES OF OCCIPITAL BONE FRACTURE LINE EXTENDING INTO THE OCCIPITO-MASTOID SUTURE",0,0.476712329,,0.783908351,0.55,,,0.833333333,0.655022831,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• MULTIPLE COMMINUTED FRACTURES OF OCCIPITAL BONE FRACTURE LINE EXTENDING INTO THE OCCIPITO-MASTOID SUTURE",0,0.476712329,,0.783908351,0.55,,,0.533333333,0.833333333,0.655022831,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 197,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9602,7 +9602,7 @@ Intra conal/extra conal fat appears normal.
 Bony calvarium is normal.
 
 IMPRESSION:
-• NORMAL STUDY.",0,0.447368421,,0.560522574,0.1,,,0.84,0.6436842105,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• NORMAL STUDY.",0,0.447368421,,0.560522574,0.1,,,0.3214,0.84,0.6436842105,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 198,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9709,7 +9709,7 @@ Bony calvarium is normal.
 
 IMPRESSION:
 • CRAFT FRATURES IN BOTH ORBITS
-• BULGING OF UNDERLYING PARENCHYMA DUE TO EXTRAXIAL COLLECTION",0,0.523809524,,0.684465471,0.45,,,0.428571429,0.4761904765,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• BULGING OF UNDERLYING PARENCHYMA DUE TO EXTRAXIAL COLLECTION",0,0.523809524,,0.684465471,0.45,,,0.500801282,0.428571429,0.4761904765,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 199,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9827,7 +9827,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • SUGGESTED : MRI BRAIN FOR FURTHER EVALUATION
 • CHRONIC ISCHEMIC CHANGE WITH BILATERAL DEEP WHITE MATTER HYPODENSITIES MEASURING 1.5x2.5CM 
-• SUSPICION OF CEREBRAL ATROPHY",0,0.535211268,,0.749000696,0.35,,,0.333333333,0.4342723005,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• SUSPICION OF CEREBRAL ATROPHY",0,0.535211268,,0.749000696,0.35,,,0.69,0.333333333,0.4342723005,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 200,CTH R4,"You are a seasoned radiology reporting assistant specializing in neuroimaging. Generate a clean MDCT Brain Plain Study radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""MDCT SCAN OF BRAIN - PLAIN STUDY
@@ -9938,7 +9938,7 @@ Bony calvarium is normal.
 IMPRESSION:
 • MASS EFFECT CAUSED BY RIGHT CEREBELLAR HEMISPHERE LESION MEASURING 3X4CM, COMpressing THE FOURTH VENTRICLE AND BRAINSTEM.
 • MODERATE INTRAVENTRICULAR HEMORRHAGE (IVH) NOTED.
-• FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS.",0,0.312267658,,0.60249841,0.3,,,0.222222222,0.26724494,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• FINDINGS SUGGESTIVE OF CHIARI MALFORMATION (LIKELY TYPE I) WITH EARLY HYDROCEPHALUS.",0,0.312267658,,0.60249841,0.3,,,0.08,0.222222222,0.26724494,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 221,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -9997,7 +9997,7 @@ Bilateral CP angles blunted with fluid tracking bilateral pleural effusion","**F
 **IMPRESSION:**
 
 • Normal study f/s/o fluid in pleural effusion 
-    • Further evaluation recommended using ECHO for cardiac involvement",0,0.772413793,0.724637681,0.634185331,0.75,0.65,0.5,0.625,0.6987068965000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+    • Further evaluation recommended using ECHO for cardiac involvement",0,0.772413793,0.724637681,0.634185331,0.75,0.65,0.5,,0.625,0.6987068965000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 222,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10055,7 +10055,7 @@ thin walled cavity in the upper zone of right lung with air fluid level likely a
 **IMPRESSION:**
 •	Normal study except for possible right upper zone fluid level?
  
-Note: Consider CT scan for further evaluation due to suspicious abscess?",0,0.683870968,0.675675676,0.79565022,0.55,0.2,0.25,0.714285714,0.699078341,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: Consider CT scan for further evaluation due to suspicious abscess?",0,0.683870968,0.675675676,0.79565022,0.55,0.2,0.25,,0.714285714,0.699078341,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 223,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10112,7 +10112,7 @@ well defined radiodensity with hilum overlaying it likely an anterior mediastina
 • Note is made of bilateral cervical ribs.
 
 **IMPRESSION:**
-• **Normal study**: Well-defined radiodensity with hilum overlaying it likely an anterior mediastinal mass; advice CT chest for further evaluation.",0,0.720496894,0.704225352,0.825174205,0.7,0.71,1,0.875,0.797748447,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study**: Well-defined radiodensity with hilum overlaying it likely an anterior mediastinal mass; advice CT chest for further evaluation.",0,0.720496894,0.704225352,0.825174205,0.7,0.71,1,,0.875,0.797748447,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 224,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10168,7 +10168,7 @@ Left lung fields thick fibrotic bands in the upper zone with cavitary changes su
 • Note is made of bilateral cervical ribs.
 
 **IMPRESSION:**
-• **Normal study**, f/s/o left lung fields showing possible infectious changes? ECHO for further evaluation recommended.",0,0.717647059,0.682926829,0.749131448,0.5,0.54,0.2857,0.5,0.6088235295,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study**, f/s/o left lung fields showing possible infectious changes? ECHO for further evaluation recommended.",0,0.717647059,0.682926829,0.749131448,0.5,0.54,0.2857,,0.5,0.6088235295,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 225,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10230,7 +10230,7 @@ cardiomegaly apex of heart shifted down and outside suggestive of left ventricle
  
 • No abnormalities or significant findings on this chest X-ray.
  
-• F/S/O",0,0.61971831,0.563380282,0.51010249,0.5,0.64,0,0.333333333,0.4765258215,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• F/S/O",0,0.61971831,0.563380282,0.51010249,0.5,0.64,0,,0.333333333,0.4765258215,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 226,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10290,7 +10290,7 @@ normal study","**Findings:**
 
 **IMPRESSION:**
 • Normal study
-• No further evaluation needed",0,0.944,0.90625,0.999999966,0.95,0.95,1,0.875,0.9095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• No further evaluation needed",0,0.944,0.90625,0.999999966,0.95,0.95,1,,0.875,0.9095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 227,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10352,7 +10352,7 @@ elevation of the left hemidiaphragm increased opacity over the left hemithorax, 
 
 • **Normal study, further evaluation with CT thorax correlation advised for suspected left lower lobe collapse**
  
-Note: The luftsichel sign is a classic finding in left lower lobe collapse, and while it was mentioned in the findings section, it's essential to advise additional imaging (CT thorax) to confirm this suspicion.",0,0.476683938,0.465116279,0.665568843,0.45,0.1,-0.2,0.428571429,0.4526276835,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: The luftsichel sign is a classic finding in left lower lobe collapse, and while it was mentioned in the findings section, it's essential to advise additional imaging (CT thorax) to confirm this suspicion.",0,0.476683938,0.465116279,0.665568843,0.45,0.1,-0.2,,0.428571429,0.4526276835,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 228,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10415,7 +10415,7 @@ Note: note is made of right sided pleural thickening.
 • Normal study
 • f/s/o incidental nodular opacities in right upper zone, likely fibrocalcific changes
 • ECHO recommended for further evaluation of cardiomegaly?
-• Suggest CT scan or FFP for detailed evaluation of lung collapse and old infective sequelae?",0,0.453781513,0.423728814,0.619607979,0.2,0,-0.2,0.285714286,0.3697478995,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggest CT scan or FFP for detailed evaluation of lung collapse and old infective sequelae?",0,0.453781513,0.423728814,0.619607979,0.2,0,-0.2,,0.285714286,0.3697478995,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 229,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10469,7 +10469,7 @@ reticulonodular opacities in bilateral lung fields predominantly in lower zones,
 
 **IMPRESSION:**
 • Normal study, but CT correlation recommended for further evaluation of bilateral lung opacities and suspected pleural effusion.
-• F/S/O bilateral interstitial lung disease, but definitive diagnosis requires additional imaging modality.",0,0.738095238,0.710526316,0.791248117,0.9,0.71,0.6667,0.5,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• F/S/O bilateral interstitial lung disease, but definitive diagnosis requires additional imaging modality.",0,0.738095238,0.710526316,0.791248117,0.9,0.71,0.6667,,0.5,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 230,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10530,7 +10530,7 @@ bilateral hila appear bulky, bilateral lungs show reticulonodular opacities, pos
 
 • Normal study
 • Further evaluation with CT correlation is recommended due to reticulonodular lung opacities, possibility of sarcoidosis
-• ECHO for cardiomegaly assessment may be considered if present",0,0.722580645,0.594594595,0.634990492,0.85,0.66,0.8,0.428571429,0.575576037,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• ECHO for cardiomegaly assessment may be considered if present",0,0.722580645,0.594594595,0.634990492,0.85,0.66,0.8,,0.428571429,0.575576037,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 231,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10590,7 +10590,7 @@ Note is made of **left apical pleural thickening.**
 IMPRESSION:
 • Normal study
 • F/S/O Active infective etiology likely tuberculosis, further evaluation required.
-• Advised CT correlation for precise diagnosis.",0,0.572864322,0.646464646,0.762136937,0.72,0.43,0.5556,0.5,0.536432161,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Advised CT correlation for precise diagnosis.",0,0.572864322,0.646464646,0.762136937,0.72,0.43,0.5556,,0.5,0.536432161,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 232,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10653,7 +10653,7 @@ Note is made of **bilateral apical pleural thickening.**
 **IMPRESSION:**
 
 • Normal study, f/s/o tubercular etiology
-• Advice CT correlation for further evaluation",0,0.74251497,0.641975309,0.754934947,0.7,0.65,0.6667,0.625,0.683757485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Advice CT correlation for further evaluation",0,0.74251497,0.641975309,0.754934947,0.7,0.65,0.6667,,0.625,0.683757485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 233,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10713,7 +10713,7 @@ bilateral cp angles obscured with fluid tracking along the chest wall suggestive
 **IMPRESSION:**
 
 • F/S/O Normal study
-• No evidence of significant pathology, further evaluation recommended for left lower zone opacity",0,0.554216867,0.530120482,0.515877705,0.3,0.15,0.3333,0.428571429,0.491394148,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• No evidence of significant pathology, further evaluation recommended for left lower zone opacity",0,0.554216867,0.530120482,0.515877705,0.3,0.15,0.3333,,0.428571429,0.491394148,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 234,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10773,7 +10773,7 @@ relatively well defined inhomogenous radioopacity seen in the right lower zone m
 • Normal study
 • Relatively well defined inhomogenous radioopacity seen in the right lower zone measuring approximately 2 x 1.5 cm
 • F/S/O Breast Lesion
-    • Advice CT for further evaluation",0,0.688172043,0.606741573,0.640896065,0.82,0.61,0.5,0.666666667,0.6774193550000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+    • Advice CT for further evaluation",0,0.688172043,0.606741573,0.640896065,0.82,0.61,0.5,,0.666666667,0.6774193550000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 235,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10833,7 +10833,7 @@ left cp angle appears blunted, there is paucity of bronchovascular markings and 
 • 
  Normal study
  
-Note: CT correlation is recommended for further evaluation of the left upper zone findings due to suspicion of massive hydropneumothorax.",0,0.522522523,0.547619048,0.655385109,0.79,0.74,0.52,0.555555556,0.5390390395,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: CT correlation is recommended for further evaluation of the left upper zone findings due to suspicion of massive hydropneumothorax.",0,0.522522523,0.547619048,0.655385109,0.79,0.74,0.52,,0.555555556,0.5390390395,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 236,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10894,7 +10894,7 @@ enlargement of the pulmonary trunk and the right and left main pulmonary arterie
 
 **IMPRESSION:**
 
-• **Normal study f/s/o**",0,0.486187845,0.795454545,0.811158802,0.65,0.61,0.5,0.833333333,0.659760589,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• **Normal study f/s/o**",0,0.486187845,0.795454545,0.811158802,0.65,0.61,0.5,,0.833333333,0.659760589,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 237,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -10950,7 +10950,7 @@ bilateral domes of the diaphragm appear normal however air shadow seen under the
 
 **IMPRESSION:**
 • Normal study
-• F/S/O Hollow viscus perforation under right hemidiaphragm",0,0.853503185,0.7,0.749619211,0.75,0.3,0.5,0.625,0.7392515925,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• F/S/O Hollow viscus perforation under right hemidiaphragm",0,0.853503185,0.7,0.749619211,0.75,0.3,0.5,,0.625,0.7392515925,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 238,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11012,7 +11012,7 @@ trachea deviated towards left, widening of the superior mediastinal contours, wh
 
 • **Normal study**
  
-**ADDITIONAL NOTES:**",0,0.744525547,0.611111111,0.542020713,0.68,0.71,0,0.5,0.6222627734999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+**ADDITIONAL NOTES:**",0,0.744525547,0.611111111,0.542020713,0.68,0.71,0,,0.5,0.6222627734999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 239,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11070,7 +11070,7 @@ trachea is deviated towards right side, air space opacity in right upper zone wi
 **IMPRESSION:**
 • Normal study f/s/o air space opacity in right upper zone with ipsilateral tracheal shift and superior deviation of the right hila?
     • Further evaluation recommended: CT chest to assess extent of collapse and air space opacity
-    • ECHO for further evaluation is needed for cardiac silhouette",0,0.552763819,0.703296703,0.656087646,0.4,0.45,0.4889,0.375,0.4638819095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+    • ECHO for further evaluation is needed for cardiac silhouette",0,0.552763819,0.703296703,0.656087646,0.4,0.45,0.4889,,0.375,0.4638819095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 240,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11130,7 +11130,7 @@ homogenous air space opacity noted in the left upper zone with calcific nodules 
 
 • **Normal study**
  
-• Homogenous air space opacity noted in the left upper zone with calcific nodules seen in left upper and mid zone likely old infective change, features suggestive of old infective changes in left lung",0,0.711111111,0.8,0.816855448,0.8,0.71,1,0.875,0.7930555555000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Homogenous air space opacity noted in the left upper zone with calcific nodules seen in left upper and mid zone likely old infective change, features suggestive of old infective changes in left lung",0,0.711111111,0.8,0.816855448,0.8,0.71,1,,0.875,0.7930555555000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 241,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11188,7 +11188,7 @@ right cp angle obscured, likely due to breast shadow fluffy air space opacity no
 
 **IMPRESSION:**
 
-• Normal study, further evaluation with CT chest or MRI for consolidation in the right upper zone and assessment of breast tissue is recommended.",0,0.639534884,0.631578947,0.673382446,0.5,0.35,0.5,0.5,0.5697674420000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study, further evaluation with CT chest or MRI for consolidation in the right upper zone and assessment of breast tissue is recommended.",0,0.639534884,0.631578947,0.673382446,0.5,0.35,0.5,,0.5,0.5697674420000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 242,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11247,7 +11247,7 @@ bilateral CP angles blunted with tracking of fluid along the lateral chest walls
 **IMPRESSION:**
 
 • Normal study
-• F/S/O no significant findings",0,0.723076923,0.698412698,0.616241311,0.7,0.15,0,0.857142857,0.7901098900000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• F/S/O no significant findings",0,0.723076923,0.698412698,0.616241311,0.7,0.15,0,,0.857142857,0.7901098900000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 243,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11305,7 +11305,7 @@ left lower lung field shows radio-opaque linear bands suggestive of left lung ba
 
 **IMPRESSION:**
  
-• Normal study, with notable finding in left lower lung field showing radio-opaque linear bands suggestive of left lung basal atelectasis?",0,0.662251656,0.564102564,0.765098107,0.82,0.54,0.5,0.625,0.643625828,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study, with notable finding in left lower lung field showing radio-opaque linear bands suggestive of left lung basal atelectasis?",0,0.662251656,0.564102564,0.765098107,0.82,0.54,0.5,,0.625,0.643625828,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 244,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11362,7 +11362,7 @@ a radiopacity is seen in the left lung field silhouetting the left heart border,
 
 **IMPRESSION:**
 • Normal study, f/s/o left lingular consolidation 
-• Further evaluation by CT scan or ultrasound may be needed to assess the nature of the radiopacity",0,0.5875,0.552631579,0.771949908,0.7,0.33,1,0.428571429,0.5080357145000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Further evaluation by CT scan or ultrasound may be needed to assess the nature of the radiopacity",0,0.5875,0.552631579,0.771949908,0.7,0.33,1,,0.428571429,0.5080357145000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 245,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11421,7 +11421,7 @@ a round radiopacity is seen in the right lung field, not silhouetting the heart 
 
 • Normal study
 • Incidental finding:
-    • A round radiopacity seen in the right lung field, not silhouetting the heart border, pulmonary vasculature seen overlying it, suggestive of a posterior mediastinal mass. Further evaluation (e.g., CT scan) recommended to assess its nature and potential impact on surrounding structures?",0,0.657276995,0.659574468,0.671160648,0.88,0.54,0.5,0.5,0.5786384975000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+    • A round radiopacity seen in the right lung field, not silhouetting the heart border, pulmonary vasculature seen overlying it, suggestive of a posterior mediastinal mass. Further evaluation (e.g., CT scan) recommended to assess its nature and potential impact on surrounding structures?",0,0.657276995,0.659574468,0.671160648,0.88,0.54,0.5,,0.5,0.5786384975000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 246,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11482,7 +11482,7 @@ left cp angle blunted with fluid tracking along the left lateral wall, left apic
 
 • Normal study f/s/o left apical lung lesion with cavitary changes, further evaluation recommended
  
-Note: The above report follows the given format and incorporates the keywords provided in the question while also following the rules provided.",0,0.552763819,0.608695652,0.661949311,0.5,0,0.375,0.375,0.4638819095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: The above report follows the given format and incorporates the keywords provided in the question while also following the rules provided.",0,0.552763819,0.608695652,0.661949311,0.5,0,0.375,,0.375,0.4638819095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 247,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11542,7 +11542,7 @@ cardiac silhouette appears enlarged, CTR>50 percent, apex of heart appears round
 
 **IMPRESSION:**
 • Normal study
-• F/S/O Cardiomegaly, likely left ventricular enlargement; ECHO for further evaluation is advised.",0,0.781065089,0.731707317,0.67633906,0.85,0.9,1,0.833333333,0.807199211,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• F/S/O Cardiomegaly, likely left ventricular enlargement; ECHO for further evaluation is advised.",0,0.781065089,0.731707317,0.67633906,0.85,0.9,1,,0.833333333,0.807199211,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 248,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11600,7 +11600,7 @@ right clavicle shows a cortical breach at the junction of middle and lateral thi
 **IMPRESSION:**
 
 • Normal study
-• Note: Cortical breach at the junction of middle and lateral third of right clavicle suggestive of right clavicle fracture, further evaluation recommended (CT or MRI)",0,0.732026144,0.804597701,0.901925469,0.75,0.64,0,0.714285714,0.723155929,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Note: Cortical breach at the junction of middle and lateral third of right clavicle suggestive of right clavicle fracture, further evaluation recommended (CT or MRI)",0,0.732026144,0.804597701,0.901925469,0.75,0.64,0,,0.714285714,0.723155929,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 249,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11661,7 +11661,7 @@ trachea deviated towards right, hyperlucency in left lung peripheral to lateral 
 
 • 
 • 
- Normal study",0,0.648275862,0.513513514,0.60258157,0.55,0.05,0.3333,0.6,0.6241379309999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+ Normal study",0,0.648275862,0.513513514,0.60258157,0.55,0.05,0.3333,,0.6,0.6241379309999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 250,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11721,7 +11721,7 @@ bilateral domes of the diaphragm appear flattened, bilateral visualised lung fie
 
 • **NORMAL STUDY F/S/O**
  
-Note: CT correlation recommended for further evaluation due to suspected emphysema.",0,0.75,0.735294118,0.770854719,0.75,0.61,1,0.833333333,0.7916666665000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: CT correlation recommended for further evaluation due to suspected emphysema.",0,0.75,0.735294118,0.770854719,0.75,0.61,1,,0.833333333,0.7916666665000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 271,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11791,7 +11791,7 @@ radio-dense opacity seen in the right upper zone with a bulky right hilum, golde
 •	Radio-dense opacity seen in the right upper zone with a bulky right hilum.
 •	Golden S sign suggestive of **right upper lobe collapse likely due to a lung tumor**.
 •	**Right lower zone and left upper lobe involvement?**
-Impression – **Right Upper Lobe Collapse/Lung Tumor F/S/O, Advice: HRCT and Clinical Correlation**",0,0.561403509,0.550724638,0.638244241,0.7,0.63,0.3333,0.857142857,0.7092731830000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Right Upper Lobe Collapse/Lung Tumor F/S/O, Advice: HRCT and Clinical Correlation**",0,0.561403509,0.550724638,0.638244241,0.7,0.63,0.3333,,0.857142857,0.7092731830000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 272,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11856,7 +11856,7 @@ widening of aortic shadow, ?aortic aneurysm, advice – CT angiography for furth
 • Bilateral domes of diaphragm appear normal.
 • Bilateral Costophrenic angles appear normal.
 • Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Normal Study, recommend CT angiography for further work-up F/S/O aortic aneurysm**",0,0.890510949,0.884615385,0.710168028,0.9,0.75,1,0.888888889,0.889699919,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Normal Study, recommend CT angiography for further work-up F/S/O aortic aneurysm**",0,0.890510949,0.884615385,0.710168028,0.9,0.75,1,,0.888888889,0.889699919,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 273,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11919,7 +11919,7 @@ Egg-shell calcification seen in the right upper zone, suggestive of silicosis","
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – Normal Study",0,0.890625,0.821428571,0.694463267,0.85,0.88,1,0.875,0.8828125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Normal Study",0,0.890625,0.821428571,0.694463267,0.85,0.88,1,,0.875,0.8828125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 274,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -11991,7 +11991,7 @@ right lung appears collapsed, with a hyper-translucent right lung field zones, a
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Hydropneumothorax Suggested**",0,0.741258741,0.620689655,0.727737399,0.98,0.7,1,0.875,0.8081293705,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Hydropneumothorax Suggested**",0,0.741258741,0.620689655,0.727737399,0.98,0.7,1,,0.875,0.8081293705,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 275,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12054,7 +12054,7 @@ Pulmonary artery shadow appears enlarged, ?pulmonary hypertension","# CXR-PA
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Possible Pulmonary Hypertension?**",0,0.822580645,0.836363636,0.704953763,0.9,0.88,0.5,0.875,0.8487903225,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Possible Pulmonary Hypertension?**",0,0.822580645,0.836363636,0.704953763,0.9,0.88,0.5,,0.875,0.8487903225,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 276,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12117,7 +12117,7 @@ bilateral hila appear bulky, advice CT chest for further evaluation","# CXR-PA
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Bulky Hila Suggestive of Pulmonary Pathology; Advised CT Chest for Further Evaluation**",0,0.845528455,0.666666667,0.659997958,0.85,0.95,1,0.875,0.8602642275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Bulky Hila Suggestive of Pulmonary Pathology; Advised CT Chest for Further Evaluation**",0,0.845528455,0.666666667,0.659997958,0.85,0.95,1,,0.875,0.8602642275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 277,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12179,7 +12179,7 @@ left middle zone and lower zones show multiple air space opacities likely infect
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
 •	Left Middle Zone and Left Lower Zones show **multiple air space opacities**, likely suggestive of infective etiology?
-Impression – Infective Process",0,0.753424658,0.782608696,0.631482645,0.9,0.5,1,0.875,0.8142123290000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Infective Process",0,0.753424658,0.782608696,0.631482645,0.9,0.5,1,,0.875,0.8142123290000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 278,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12241,7 +12241,7 @@ air is visualized tracking in the subcutaneous plane along the right sided chest
 • Bilateral domes of diaphragm appear normal.
 • Bilateral Costophrenic angles appear normal.
 • Rest of the visualized soft tissue structures and bones appear normal.
-Impression – Normal Study",0,0.777777778,0.666666667,0.608968677,0.85,0.75,0,0.857142857,0.8174603175,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Normal Study",0,0.777777778,0.666666667,0.608968677,0.85,0.75,0,,0.857142857,0.8174603175,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 279,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12304,7 +12304,7 @@ a radio-opacity is seen in the right upper zone extending above the clavicles su
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Posterior Mediastinal Mass, Advice CT for Further Evaluation**",0,0.971751412,0.75,0.733366931,1,1,1,1,0.9858757060000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Posterior Mediastinal Mass, Advice CT for Further Evaluation**",0,0.971751412,0.75,0.733366931,1,1,1,,1,0.9858757060000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 280,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12367,7 +12367,7 @@ a radio-opacity is seen in the right upper zone extending above the clavicle and
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Anterior Mediastinal Mass F/S/O**",0,0.871165644,0.771428571,0.713849165,0.9,0.71,1,0.875,0.873082822,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Anterior Mediastinal Mass F/S/O**",0,0.871165644,0.771428571,0.713849165,0.9,0.71,1,,0.875,0.873082822,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 281,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12430,7 +12430,7 @@ multiple cortical breeches seen along the 4[th] to 8[th] ribs suggestive of a fl
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
 •	**Multiple cortical breeches seen along the 4[th] to 8[th] ribs suggestive of a flail segment.**
-Impression – **Flail Segment Present?",0,0.71942446,0.779661017,0.750272611,0.9,0.5,1,0.875,0.79721223,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Flail Segment Present?",0,0.71942446,0.779661017,0.750272611,0.9,0.5,1,,0.875,0.79721223,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 282,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12493,7 +12493,7 @@ cardiac shadow appears enlarged, CTR > 50%, and boot-shaped with the cardiac ape
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Right ventricular hypertrophy and tetralogy of fallot, requires echocardiography and CT/MRI correlation for further evaluation.**",0,0.674698795,0.647058824,0.752625202,0.75,0.76,0.4,0.875,0.7748493974999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Right ventricular hypertrophy and tetralogy of fallot, requires echocardiography and CT/MRI correlation for further evaluation.**",0,0.674698795,0.647058824,0.752625202,0.75,0.76,0.4,,0.875,0.7748493974999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 283,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12556,7 +12556,7 @@ cardiac shadow appears enlarged, CTR > 50%, giving a figure of eight appearance 
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Cardiac Anomaly Suggestive of Supracardiac Total Anomalous Pulmonary Venous Connection, F/S/O Echocardiography and CT/MRI Correlation.**",0,0.923976608,0.765432099,0.74277934,1,1,1,0.875,0.899488304,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Cardiac Anomaly Suggestive of Supracardiac Total Anomalous Pulmonary Venous Connection, F/S/O Echocardiography and CT/MRI Correlation.**",0,0.923976608,0.765432099,0.74277934,1,1,1,,0.875,0.899488304,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 284,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12618,7 +12618,7 @@ cardiac shadow appears globular and enlarged, CTR > 50%, with decreased pulmonar
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Ebstein Anomaly Suggested**. Echocardiography and CT/MRI correlation advised.",0,0.755244755,0.71875,0.600388094,1,1,1,0.875,0.8151223775,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Ebstein Anomaly Suggested**. Echocardiography and CT/MRI correlation advised.",0,0.755244755,0.71875,0.600388094,1,1,1,,0.875,0.8151223775,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 285,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12683,7 +12683,7 @@ notching of the inferior borders of the posterior ribs is seen from the 4[th]-8[
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Coarctation of Aorta Suggestive, F/S/O Echocardiography and CT/MRI Correlation**",0,0.891566265,0.666666667,0.669846054,0.85,0.88,0.6667,0.888888889,0.890227577,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Coarctation of Aorta Suggestive, F/S/O Echocardiography and CT/MRI Correlation**",0,0.891566265,0.666666667,0.669846054,0.85,0.88,0.6667,,0.888888889,0.890227577,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 286,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12745,7 +12745,7 @@ A well defined round radioopacity is seen in the middle zone of the right lung w
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Hamartoma in Right Middle Zone**",0,0.772413793,0.642857143,0.702647236,0.85,0.71,0.5,1,0.8862068965000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Hamartoma in Right Middle Zone**",0,0.772413793,0.642857143,0.702647236,0.85,0.71,0.5,,1,0.8862068965000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 287,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12808,7 +12808,7 @@ A cavitatory lesion is seen in the left upper zone with an opacity within and ai
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Left Upper Lobe Cavitary Lesion with Fungal Ball Suggestive of Aspergillosis?**",0,0.609929078,0.393939394,0.588887422,0.7,0.66,0.125,0.714285714,0.6621073959999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Left Upper Lobe Cavitary Lesion with Fungal Ball Suggestive of Aspergillosis?**",0,0.609929078,0.393939394,0.588887422,0.7,0.66,0.125,,0.714285714,0.6621073959999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 288,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12871,7 +12871,7 @@ multiple well defined rounded nodules seen scattered throughout bilateral lung f
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Metastatic Disease Present**",0,0.894308943,0.714285714,0.707909254,0.85,0.71,0.75,1,0.9471544715,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Metastatic Disease Present**",0,0.894308943,0.714285714,0.707909254,0.85,0.71,0.75,,1,0.9471544715,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 289,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12934,7 +12934,7 @@ air is seen along the mediastinal structure shadows and a continuous diaphragm i
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Pneumo-mediastinum** F/S/O Pulmonary Contusion",0,0.915492958,0.867924528,0.576752895,0.8,0.7,0.7222,0.875,0.895246479,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Pneumo-mediastinum** F/S/O Pulmonary Contusion",0,0.915492958,0.867924528,0.576752895,0.8,0.7,0.7222,,0.875,0.895246479,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 290,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -12995,7 +12995,7 @@ bilateral symmetrical perihilar alveolar opacities are seen extending towards th
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Cardiogenic Pulmonary Edema Suggestive**",0,0.677419355,0.596491228,0.629995951,0.8,0.75,0.6667,0.857142857,0.767281106,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Cardiogenic Pulmonary Edema Suggestive**",0,0.677419355,0.596491228,0.629995951,0.8,0.75,0.6667,,0.857142857,0.767281106,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 291,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13059,7 +13059,7 @@ radio-dense opacity seen in right lower zone with air bronchograms and demarcati
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Lobar Pneumonia Suspected**",0,0.916129032,0.6875,0.652586731,1,0.75,1,0.888888889,0.9025089605,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Lobar Pneumonia Suspected**",0,0.916129032,0.6875,0.652586731,1,0.75,1,,0.888888889,0.9025089605,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 292,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13122,7 +13122,7 @@ Patchy, bilateral opacities seen in lower and middle zones suggestive of broncho
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Bronchopneumonia Suspected**",0,0.809160305,0.692307692,0.727144398,0.97,0.7,1,1,0.9045801525,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Bronchopneumonia Suspected**",0,0.809160305,0.692307692,0.727144398,0.97,0.7,1,,1,0.9045801525,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 293,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13184,7 +13184,7 @@ multiple bilateral reticulonodular opacities are seen in bilateral lung fields s
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – Normal Study",0,0.728813559,0.76,0.609215496,0.5,0.5,0,0.857142857,0.7929782080000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Normal Study",0,0.728813559,0.76,0.609215496,0.5,0.5,0,,0.857142857,0.7929782080000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 294,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13249,7 +13249,7 @@ a wedge shaped opacity is seen in the right middle zone with decreased focal pul
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Pulmonary Embolism with CTPA Correlation**",0,0.88,0.8125,0.751417431,1,0.7,1,1,0.94,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Pulmonary Embolism with CTPA Correlation**",0,0.88,0.8125,0.751417431,1,0.7,1,,1,0.94,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 295,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13311,7 +13311,7 @@ Apical pleural thickening is seen suggestive of pleuritis likely a chronic etiol
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Pleuritis likely chronic? F/S/O pulmonary nodules/sarcoidosis**",0,0.768,0.678571429,0.595293369,0.55,0.76,-0.5556,0.625,0.6965,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Pleuritis likely chronic? F/S/O pulmonary nodules/sarcoidosis**",0,0.768,0.678571429,0.595293369,0.55,0.76,-0.5556,,0.625,0.6965,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 296,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13375,7 +13375,7 @@ a pleura based mass is seen along the right lateral chest wall compressing the a
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Suggestive of Pleural Mass?**",0,0.888888889,0.788732394,0.732911522,1,1,1,0.875,0.8819444445,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Suggestive of Pleural Mass?**",0,0.888888889,0.788732394,0.732911522,1,1,1,,0.875,0.8819444445,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 297,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13437,7 +13437,7 @@ multiple bilateral alveolar opacities are seen throughout the lung fields with a
 •	Rest of the visualized soft tissue structures and bones appear normal.
 •	Multiple bilateral alveolar opacities are seen throughout the lung fields, **suggestive of acute respiratory distress syndrome**, with air bronchograms.
 
-Impression – Acute Respiratory Distress Syndrome (ARDS)",0,0.656934307,0.805970149,0.763293968,0.8,0.65,1,0.857142857,0.7570385820000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Acute Respiratory Distress Syndrome (ARDS)",0,0.656934307,0.805970149,0.763293968,0.8,0.65,1,,0.857142857,0.7570385820000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 298,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13499,7 +13499,7 @@ bronchial walls in bilateral lower zones appear thickened giving a tram-track ap
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – Normal Study",0,0.907692308,0.603773585,0.708122924,0.7,0.76,1,0.875,0.8913461540000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Normal Study",0,0.907692308,0.603773585,0.708122924,0.7,0.76,1,,0.875,0.8913461540000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 299,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13560,7 +13560,7 @@ hyperinflation of the right lung field with mediastinal shift to the left and no
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear normal.
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – **Suggestive of foreign body aspiration, Normal Study**",0,0.65625,0.62295082,0.559710244,0.65,0.5,0.5833,0.5,0.578125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – **Suggestive of foreign body aspiration, Normal Study**",0,0.65625,0.62295082,0.559710244,0.65,0.5,0.5833,,0.5,0.578125,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 300,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
 Use the following as a format:
@@ -13622,7 +13622,7 @@ left costophrenic angle appears blunted without tracking of fluid along the ches
 •	Bilateral domes of diaphragm appear normal.
 •	Bilateral Costophrenic angles appear **blunted without tracking of fluid along the chest wall**, suggestive of minimal pleural effusion?
 •	Rest of the visualized soft tissue structures and bones appear normal.
-Impression – Normal Study with mild pleural effusion F/S/O.",0,0.624113475,0.745762712,0.66491972,0.8,0.76,0.3333,0.875,0.7495567375000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression – Normal Study with mild pleural effusion F/S/O.",0,0.624113475,0.745762712,0.66491972,0.8,0.76,0.3333,,0.875,0.7495567375000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 321,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13677,7 +13677,7 @@ Trachea appears centrally placed.
 Hila appear normal.
 No evidence of pleural effusion/pneumothorax.
 Impression : Normal study.
-Normal cardiac silhouette.",0,0.467532468,0.461538462,0.658472173,0.85,1,1,0.8,0.633766234,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Normal cardiac silhouette.",0,0.467532468,0.461538462,0.658472173,0.85,1,1,,0.8,0.633766234,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 322,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13733,7 +13733,7 @@ Both lungs appear normal but bilaterally show few small rounded opacities sugges
 Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Hila appear right and left hilum normal.
-Impression : Further evaluation required with CT pulmonary angiography due to likely TAPVC.",0,0.631578947,0.368421053,0.655544649,0.85,0.7,0.5,0.714285714,0.6729323304999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Further evaluation required with CT pulmonary angiography due to likely TAPVC.",0,0.631578947,0.368421053,0.655544649,0.85,0.7,0.5,,0.714285714,0.6729323304999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 323,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13788,7 +13788,7 @@ Left hemithorax appears normal.
 No evidence of pleural effusion/pneumothorax.
 Trachea appears to be centrally placed.
 11th thoracic vertebral body shows thickened vertical trabeculae, corduroy appearance,vertebral hemangioma.
-Impression : Normal study.",0,0.461538462,0.392156863,0.824711259,0.45,0.59,0,0.6,0.530769231,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.461538462,0.392156863,0.824711259,0.45,0.59,0,,0.6,0.530769231,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 324,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13842,7 +13842,7 @@ Trachea appears to be centrally placed.
 Hila appear normal.
 No evidence of pleural effusion/pneumothorax.
 Right hilum fused with adjacent vertebrae.
-Impression : Normal study.",0,0.486486486,0.4,0.652334659,0.4,0.4,0,0.5,0.493243243,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.486486486,0.4,0.652334659,0.4,0.4,0,,0.5,0.493243243,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 325,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13900,7 +13900,7 @@ Right hilum appears normal.
 Left hemithorax appears normal.
 11th thoracic vertebral body appears normal.
 Right clavicle fracture at the junction of medial and lateral halves.
-Impression : Normal study, HRCT thorax advised, X-ray right shoulder to evaluate for associated injury.",0,0.690265487,0.595744681,0.735263553,0.85,0.75,1,0.833333333,0.7617994100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study, HRCT thorax advised, X-ray right shoulder to evaluate for associated injury.",0,0.690265487,0.595744681,0.735263553,0.85,0.75,1,,0.833333333,0.7617994100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 326,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -13956,7 +13956,7 @@ Left pneumothorax.
 
 Impression : Collapsed Lung with Left Pneumothorax.
 
-Normal study.",0,0.684931507,0.580645161,0.89024661,0.85,0.45,1,0.666666667,0.675799087,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Normal study.",0,0.684931507,0.580645161,0.89024661,0.85,0.45,1,,0.666666667,0.675799087,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 327,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14008,7 +14008,7 @@ Left hemithorax appears almost completely white out.
 Trachea appears to be placed slightly towards the right.
 No evidence of pneumothorax.
 Hila appears normal.
-Impression : Left pleural effusion suspected. HRCT thorax advised.",0,0.742857143,0.428571429,0.842557317,0.95,0.88,1,0.5,0.6214285715000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Left pleural effusion suspected. HRCT thorax advised.",0,0.742857143,0.428571429,0.842557317,0.95,0.88,1,,0.5,0.6214285715000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 328,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14062,7 +14062,7 @@ Trachea appears centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Hila appear normal.
 Impression : Right middle lobe pneumonia.
-Normal tracheal alignment.",0,0.833333333,0.75,0.85112897,0.9,1,1,0.666666667,0.75,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Normal tracheal alignment.",0,0.833333333,0.75,0.85112897,0.9,1,1,,0.666666667,0.75,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 329,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14116,7 +14116,7 @@ Right upper lobe shows a relatively well-defined nodule without any calcific foc
 Trachea appears centrally placed. 
 Hila appear normal. 
 Pleural effusion/pneumothorax not evident.
-Impression: Solitary Pulmonary Nodule; HRCT chest advised.",0,0.765957447,0.585365854,0.683994435,0.99,0.85,1,0.8,0.7829787235000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Solitary Pulmonary Nodule; HRCT chest advised.",0,0.765957447,0.585365854,0.683994435,0.99,0.85,1,,0.8,0.7829787235000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 330,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14169,7 +14169,7 @@ No evidence of pleural effusion/pneumothorax.
 Hila appear normal on both sides.
 Normal cardiac silhouette.
 Impression : Cardiogenic pulmonary edema.
-Additional evaluation recommended: HRCT thorax advised.",0,0.53164557,0.571428571,0.713720903,0.95,0.83,1,0.5,0.515822785,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Additional evaluation recommended: HRCT thorax advised.",0,0.53164557,0.571428571,0.713720903,0.95,0.83,1,,0.5,0.515822785,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 331,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14217,7 +14217,7 @@ Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.  
 hila appears normal.
 
-Impression : Normal study.",normal study,This is an erect PA chest radiograph. Both lungs appear normal. Trachea appears to be centrally placed. No evidence of pleural effusion/pneumothorax. Hila appear normal. Impression : Normal study.,0,0.983050847,0.923076923,0.860944201,1,1,1,1,0.9915254235,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",normal study,This is an erect PA chest radiograph. Both lungs appear normal. Trachea appears to be centrally placed. No evidence of pleural effusion/pneumothorax. Hila appear normal. Impression : Normal study.,0,0.983050847,0.923076923,0.860944201,1,1,1,,1,0.9915254235,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 332,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14278,7 +14278,7 @@ HRCT thorax advised.
 
 Normal cardiac silhouette.
 Left hemithorax appears unremarkable at the 11th thoracic vertebral body level.
-No pleural effusion or pneumothorax is identified.""",0,0.430769231,0.419354839,0.793020626,0.75,0.71,0.875,0.5,0.4653846155,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+No pleural effusion or pneumothorax is identified.""",0,0.430769231,0.419354839,0.793020626,0.75,0.71,0.875,,0.5,0.4653846155,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 333,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14333,7 +14333,7 @@ No evidence of pleural effusion/pneumothorax.
 Right hilum appears normal.
 Left hemithorax appears normal.
 Round radio opacity over the lower part of mediastinum, approximately 2cm in diameter, causing minor displacement of the trachea towards the left.
-Impression : Foreign body present, require further evaluation.",0,0.587155963,0.52173913,0.732567891,0.75,0.73,0.1111,0.6,0.5935779815,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Foreign body present, require further evaluation.",0,0.587155963,0.52173913,0.732567891,0.75,0.73,0.1111,,0.6,0.5935779815,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 334,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14393,7 +14393,7 @@ Right pleural space contains fluid, obscuring the costophrenic angle.
 Right side presents with multiple fractures of ribs 4,5,6.
 Impression : Homogeneous opacification of right lung lower zones, right pleural effusion, and multiple rib fractures on the right side.
 Additional findings: 
-Normal heart silhouette.",0,0.515151515,0.492753623,0.794217612,0.75,0.5,1,0.6,0.5575757575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Normal heart silhouette.",0,0.515151515,0.492753623,0.794217612,0.75,0.5,1,,0.6,0.5575757575,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 335,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14449,7 +14449,7 @@ Hila appear normal.
 Right hilum enlarged.
 Left hemithorax appears normal.
 Lymph nodes in the right hilar region are mildly enlarged.
-Impression : Sarcoidosis, HRCT chest advised.",0,0.610526316,0.425531915,0.758111236,0.5,0.52,0.3889,0.6,0.605263158,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Sarcoidosis, HRCT chest advised.",0,0.610526316,0.425531915,0.758111236,0.5,0.52,0.3889,,0.6,0.605263158,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 336,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14501,7 +14501,7 @@ Both lungs appear normal.
 Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Hila appear normal and at their respective midlines.
-Impression : Normal study with bilateral upper lobe multiple discrete small nodules likely miliary tuberculosis in progress.""",0,0.595238095,0.714285714,0.644302207,0.85,0.5,1,0.4,0.4976190475,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study with bilateral upper lobe multiple discrete small nodules likely miliary tuberculosis in progress.""",0,0.595238095,0.714285714,0.644302207,0.85,0.5,1,,0.4,0.4976190475,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 337,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14555,7 +14555,7 @@ Left upper lobe cavity appears to be a possible prior infection site.
 Trachea appears to be centrally placed. 
 No evidence of pleural effusion/pneumothorax. 
 Hila appear normal. 
-Impression : Likely tuberculosis. HRCT thorax advised.",0,0.513274336,0.425531915,0.813266726,0.95,0.7,0.4444,0.625,0.569137168,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Likely tuberculosis. HRCT thorax advised.",0,0.513274336,0.425531915,0.813266726,0.95,0.7,0.4444,,0.625,0.569137168,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 338,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14609,7 +14609,7 @@ Trachea appears centrally placed.
 Cardiac silhouette appears to be rotated with apex on the right, likely Dextrocardia.
 Hila appear normal.
 No evidence of pleural effusion/pneumothorax.
-Impression : Normal study.",0,0.613636364,0.606060606,0.922048471,0.85,0.88,1,0.833333333,0.7234848485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.613636364,0.606060606,0.922048471,0.85,0.88,1,,0.833333333,0.7234848485,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 339,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14663,7 +14663,7 @@ Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Left upper lobe cavity is present, appearing post-tubercular in nature.
 Hila appears normal.
-Impression: Normal study with left upper lobe post-tubercular cavity.",0,0.629213483,0.628571429,0.831610194,0.9,0.88,1,0.8,0.7146067415,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression: Normal study with left upper lobe post-tubercular cavity.",0,0.629213483,0.628571429,0.831610194,0.9,0.88,1,,0.8,0.7146067415,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 340,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14717,7 +14717,7 @@ The right hemithorax appears more radiolucent compared to the left, likely indic
 Trachea appears centrally placed.
 No evidence of pleural effusion.
 Hila appear normal.
-Impression : Tension right pneumothorax; HRCT thorax advised.",0,0.69047619,0.457142857,0.886816388,0.7,0,0.5,0.75,0.720238095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Tension right pneumothorax; HRCT thorax advised.",0,0.69047619,0.457142857,0.886816388,0.7,0,0.5,,0.75,0.720238095,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 341,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14773,7 +14773,7 @@ No evidence of pleural effusion/pneumothorax.
 Right hilum appears slightly smaller than left.
 Impression : Normal study.
 Additional findings: 
-Left 3rd and 4th ribs show bifid appearance.",0,0.696629213,0.421052632,0.845554631,0.95,0.9,-0.2,0.75,0.7233146065,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Left 3rd and 4th ribs show bifid appearance.",0,0.696629213,0.421052632,0.845554631,0.95,0.9,-0.2,,0.75,0.7233146065,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 342,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14827,7 +14827,7 @@ Right-sided air fluid level is present.
 Ipsilateral costophrenic angle obliteration is noted.
 Right hydropneumothorax is seen.
 
-Impression : Air fluid level and hydropneumothorax, possible complications of pneumothorax; further evaluation advised.",0,0.681818182,0.722222222,0.897763499,0.9,0.75,0.75,1,0.840909091,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Air fluid level and hydropneumothorax, possible complications of pneumothorax; further evaluation advised.",0,0.681818182,0.722222222,0.897763499,0.9,0.75,0.75,,1,0.840909091,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 343,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14882,7 +14882,7 @@ Right hilum appears normal.
 Left hemithorax appears normal.
 No osseous abnormalities noted.
 
-Impression : Bilateral diffuse reticular opacities likely fibrosis. HRCT thorax advised.",0,0.666666667,0.564102564,0.83076096,1,1,0.75,0.571428571,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Bilateral diffuse reticular opacities likely fibrosis. HRCT thorax advised.",0,0.666666667,0.564102564,0.83076096,1,1,0.75,,0.571428571,0.619047619,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 344,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14938,7 +14938,7 @@ No evidence of pleural effusion/pneumothorax.
 Right hilum appears normal.
 Cavity with air-fluid level noted in the right lower lobe, likely abscess.
 Impression : Likely right lower lobe abscess.
- Normal tracheal alignment without significant deviation.",0,0.52,0.523809524,0.848295716,0.9,0.75,0.5,0.666666667,0.5933333335,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+ Normal tracheal alignment without significant deviation.",0,0.52,0.523809524,0.848295716,0.9,0.75,0.5,,0.666666667,0.5933333335,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 345,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -14993,7 +14993,7 @@ No evidence of hollow viscus organ perforation.
 Trachea appears to be centrally placed.
 Hila appear normal.
 Impression : Pneumoperitoneum present, further evaluation advised.
-Normal study.",0,0.404494382,0.41025641,0.79795786,0.7,0.1,0.6667,1,0.702247191,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Normal study.",0,0.404494382,0.41025641,0.79795786,0.7,0.1,0.6667,,1,0.702247191,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 346,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -15049,7 +15049,7 @@ Trachea appears to be centrally placed.
 No evidence of left hemithorax or pleural effusion/pneumothorax.
 Right costophrenic angle is blunted, indicating likely right pleural effusion.
 Hila appear normal.
-Impression : Normal study.",0,0.602150538,0.52,0.854451315,0.65,0.5,1,0.6,0.601075269,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.602150538,0.52,0.854451315,0.65,0.5,1,,0.6,0.601075269,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 347,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -15104,7 +15104,7 @@ Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Hila appear normal.
 Air tracking down mediastinum noted bilaterally likely Pneumomediastinum.
-Impression : Normal study.",0,0.722222222,0.787878788,0.842909978,0.8,0.7,1,0.833333333,0.7777777775,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.722222222,0.787878788,0.842909978,0.8,0.7,1,,0.833333333,0.7777777775,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 348,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -15158,7 +15158,7 @@ Both lungs appear normal.
 Trachea appears to be centrally placed.
 No evidence of pleural effusion/pneumothorax.
 Right hilum appears normal.
-Impression : Normal study with potential for Cardiac silhouette enlargement suggesting Cardiomegaly.",0,0.739726027,0.588235294,0.828680631,0.75,0.83,0.6667,1,0.8698630135000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study with potential for Cardiac silhouette enlargement suggesting Cardiomegaly.",0,0.739726027,0.588235294,0.828680631,0.75,0.83,0.6667,,1,0.8698630135000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 349,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -15214,7 +15214,7 @@ No evidence of pleural effusion/pneumothorax.
 Hila appears normal.
 Mediastinal shift towards the right is present.
 Osseous abnormalities: 11th thoracic vertebral body shows degenerative change.
-Impression : Normal study with mediastinal shift noted.",0,0.516129032,0.444444444,0.69306749,0.5,0.15,-0.5,0.375,0.445564516,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study with mediastinal shift noted.",0,0.516129032,0.444444444,0.69306749,0.5,0.15,-0.5,,0.375,0.445564516,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 350,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""This is an erect PA chest radiograph.
@@ -15271,7 +15271,7 @@ No evidence of pleural effusion/pneumothorax.
 Hila appears normal.
 Trachea appears to be centrally placed.
 Right hilum appears slightly decreased in size.
-Impression : Normal study.",0,0.54,0.666666667,0.779993974,0.75,0.45,0.6,0.666666667,0.6033333335,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Impression : Normal study.",0,0.54,0.666666667,0.779993974,0.75,0.45,0.6,,0.666666667,0.6033333335,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 371,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15352,7 +15352,7 @@ IMPRESSION:-
 • _Bilateral reticulonodular opacities in lower lobes_ 
 • Calcified pleural plaques along lateral and basal chest wall
 • Asbestosis 
-• Suggested: HRCT thorax for further evaluation.",0,0.637168142,0.852459016,0.833131016,0.9,0.88,1,0.714285714,0.675726928,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: HRCT thorax for further evaluation.",0,0.637168142,0.852459016,0.833131016,0.9,0.88,1,,0.714285714,0.675726928,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 372,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15426,7 +15426,7 @@ IMPRESSION:
 • Depressed right diaphragm.
 • Features suggestive of *_Tension Pneumothorax_* on the right side.
 
-Suggested: CT thorax for further evaluation.",0,0.379562044,0.621621622,0.721416637,0.75,0.2,0.8889,0.428571429,0.4040667365,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Suggested: CT thorax for further evaluation.",0,0.379562044,0.621621622,0.721416637,0.75,0.2,0.8889,,0.428571429,0.4040667365,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 373,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15499,7 +15499,7 @@ IMPRESSION:
 • Widened superior mediastinum
 • Increased pulmonary vascular markings
 • Features suggestive of TAPVR, supracardiac type
-Suggested: CT thorax for further evaluation.",0,0.494845361,0.678571429,0.771489972,0.9,0.88,1,0.375,0.4349226805,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Suggested: CT thorax for further evaluation.",0,0.494845361,0.678571429,0.771489972,0.9,0.88,1,,0.375,0.4349226805,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 374,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15575,7 +15575,7 @@ _*Rib anomalies are noted, with a rib arising from the transverse process of C7 
 IMPRESSION:-
 • _Normal study_
  
-Suggested: CT thorax for further evaluation to assess the ribs in more detail.",0,0.547008547,0.771929825,0.853714614,0.85,0.95,1,0.833333333,0.69017094,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Suggested: CT thorax for further evaluation to assess the ribs in more detail.",0,0.547008547,0.771929825,0.853714614,0.85,0.95,1,,0.833333333,0.69017094,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 375,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15651,7 +15651,7 @@ IMPRESSION:-
 • Suggested: CT thorax for further evaluation.
 • _Right sided loculated pleural effusion_.
  
-Note: I have followed all the rules provided while generating the report.",0,0.571428571,0.642857143,0.73341812,1,1,1,1,0.7857142855,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Note: I have followed all the rules provided while generating the report.",0,0.571428571,0.642857143,0.73341812,1,1,1,,1,0.7857142855,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 376,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15721,7 +15721,7 @@ Both diaphragms appear normal.
 Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
-• Normal study",0,0.921052632,0.904761905,0.885039023,1,1,1,1,0.9605263159999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.921052632,0.904761905,0.885039023,1,1,1,,1,0.9605263159999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 377,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15791,7 +15791,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:
 • Normal study
-Suggested: CT thorax for further evaluation.",0,0.5,0.612244898,0.775627004,0.7,0.64,1,0.714285714,0.6071428569999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Suggested: CT thorax for further evaluation.",0,0.5,0.612244898,0.775627004,0.7,0.64,1,,0.714285714,0.6071428569999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 378,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15866,7 +15866,7 @@ Visualized soft tissues and bones appear normal.
 IMPRESSION:
 • _Thin visceral pleural line_
 • Absence of lung markings on left side consistent with left-sided pneumothorax
-• Normal study",0,0.528301887,0.56,0.671100977,0.85,0.7,0.7083,0.833333333,0.6808176100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.528301887,0.56,0.671100977,0.85,0.7,0.7083,,0.833333333,0.6808176100000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 379,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -15939,7 +15939,7 @@ Visualized soft tissues and bones appear normal.
 IMPRESSION:-
 • _Increased cardiothoracic ratio_
 • Cardiomegaly
-• Normally positioned prosthetic valve",0,0.736842105,0.736842105,0.698317968,0.9,0.83,0.8571,0.833333333,0.7850877190000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normally positioned prosthetic valve",0,0.736842105,0.736842105,0.698317968,0.9,0.83,0.8571,,0.833333333,0.7850877190000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 380,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16014,7 +16014,7 @@ IMPRESSION:-
 
 
 • _Crescent of air under the right dome of diaphragm suggestive of pneumoperitoneum_
-• Normal study",0,0.948453608,0.912280702,0.784965285,0.9,0.6,1,1,0.974226804,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.948453608,0.912280702,0.784965285,0.9,0.6,1,,1,0.974226804,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 381,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16085,7 +16085,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:
 • Patchy opacification in middle and lower lung zones consistent with bilateral middle and lower lobar pneumonia.
-• Suggested: CT thorax for further evaluation.",0,0.537037037,0.633333333,0.639802352,0.85,0.76,0.8,0.625,0.5810185185000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: CT thorax for further evaluation.",0,0.537037037,0.633333333,0.639802352,0.85,0.76,0.8,,0.625,0.5810185185000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 382,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16158,7 +16158,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:
 • _Features suggestive of_ *Left-sided 7th rib fracture* with discontinuity of the cortex consistent with a 7th posterior rib fracture.
-• Normal study",0,0.76635514,0.830188679,0.699142876,0.8,0.76,1,0.833333333,0.7998442365,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.76635514,0.830188679,0.699142876,0.8,0.76,1,,0.833333333,0.7998442365,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 383,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16238,7 +16238,7 @@ with increased bronchovascular markings.
 
 
 IMPRESSION:-
-• *_Suggested: CT thorax for further evaluation._*",0,0.581818182,0.610169492,0.717025823,0.95,0.75,0.75,0.625,0.6034090910000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• *_Suggested: CT thorax for further evaluation._*",0,0.581818182,0.610169492,0.717025823,0.95,0.75,0.75,,0.625,0.6034090910000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 384,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16309,7 +16309,7 @@ Costophrenic and cardiophrenic angles appear normal.
 Both diaphragms appear normal.
 
 IMPRESSION:- 
-• _Lytic lesions in the medial and distal ends of the left clavicle_ are likely metastases.",0,0.788461538,0.705882353,0.686530594,0.85,0.71,1,0.833333333,0.8108974355,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• _Lytic lesions in the medial and distal ends of the left clavicle_ are likely metastases.",0,0.788461538,0.705882353,0.686530594,0.85,0.71,1,,0.833333333,0.8108974355,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 385,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16386,7 +16386,7 @@ Visualized soft tissues and bones appear normal.
 IMPRESSION:-
 • Features suggestive of emphysematous changes in both lung fields.
  
-Suggested: CT thorax for further evaluation.",0,0.747474747,0.730769231,0.855118574,0.85,0.78,1,0.833333333,0.7904040400000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+Suggested: CT thorax for further evaluation.",0,0.747474747,0.730769231,0.855118574,0.85,0.78,1,,0.833333333,0.7904040400000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 386,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16458,7 +16458,7 @@ Both diaphragms appear *shifted to the right* due to *complete opacification of 
 Visualized soft tissues and bones appear normal.
 IMPRESSION:-
 • Normal study
-• Suggested: CT thorax for further evaluation.",0,0.461538462,0.4,0.747351243,0.15,0,-0.7143,0.5,0.480769231,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: CT thorax for further evaluation.",0,0.461538462,0.4,0.747351243,0.15,0,-0.7143,,0.5,0.480769231,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 387,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16532,7 +16532,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
 • *_Features suggestive of_*, ill-defined nodular and patchy opacities with subtle cavitary changes in left upper lobe, potentially consistent with pulmonary tuberculosis.
-• *Suggested*: HRCT thorax for further evaluation.",0,0.632352941,0.774193548,0.841682037,0.9,0.63,1,0.714285714,0.6733193275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• *Suggested*: HRCT thorax for further evaluation.",0,0.632352941,0.774193548,0.841682037,0.9,0.63,1,,0.714285714,0.6733193275,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 388,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16605,7 +16605,7 @@ Visualized soft tissues and bones appear normal.
 IMPRESSION:-
 
 • _Diffuse bilateral reticulonodular pattern_ distributed throughout the lung fields, features suggestive of miliary tuberculosis;
-• Suggested: HRCT thorax for further evaluation.",0,0.776699029,0.816326531,0.846619563,1,1,1,0.833333333,0.805016181,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: HRCT thorax for further evaluation.",0,0.776699029,0.816326531,0.846619563,1,1,1,,0.833333333,0.805016181,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 389,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16675,7 +16675,7 @@ Both lung fields appear *reticulonodular*, with bilateral hilar lymphadenopathy.
 IMPRESSION:-
 
 • Normal study except for *reticulonodular pattern* in lung fields suggestive of sarcoidosis
-• Suggested: HRCT thorax for further evaluation",0,0.68907563,0.754716981,0.749544765,0.95,0.95,1,0.857142857,0.7731092435,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: HRCT thorax for further evaluation",0,0.68907563,0.754716981,0.749544765,0.95,0.95,1,,0.857142857,0.7731092435,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 390,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16747,7 +16747,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
 • *Solitary Lung Nodule*: A well-defined rounded opacity measuring approximately 1 cm is seen in the upper lobe of the left lung.
-• Suggested: HRCT thorax for further evaluation.",0,0.64516129,0.793103448,0.721845866,0.9,0.88,1,0.833333333,0.7392473115,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: HRCT thorax for further evaluation.",0,0.64516129,0.793103448,0.721845866,0.9,0.88,1,,0.833333333,0.7392473115,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 391,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16814,7 +16814,7 @@ Both diaphragms appear normal.
 Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
-• _Diffuse reticulogranular opacities_ are present in both lung fields, more prominent in the lower zones, consistent with neonatal respiratory distress syndrome.",0,0.672727273,0.696969697,0.941518084,0.8,0.75,1,0.833333333,0.7530303030000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• _Diffuse reticulogranular opacities_ are present in both lung fields, more prominent in the lower zones, consistent with neonatal respiratory distress syndrome.",0,0.672727273,0.696969697,0.941518084,0.8,0.75,1,,0.833333333,0.7530303030000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 392,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16888,7 +16888,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:- 
 • Normal study
-• Suggested: CT chest for further evaluation.",0,0.503816794,0.555555556,0.686670215,0.5,0.71,0,0.833333333,0.6685750635000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: CT chest for further evaluation.",0,0.503816794,0.555555556,0.686670215,0.5,0.71,0,,0.833333333,0.6685750635000001,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 393,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -16968,7 +16968,7 @@ IMPRESSION:-
 • Features suggestive of congestive heart failure
 • Patchy hilar opacities with interstitial edema seen in lower lung fields
 • Bilateral increased bronchovascular markings suggestive of pulmonary venous congestion
-• Cardiothoracic ratio more than 50% suggestive of cardiomegaly",0,0.526315789,0.666666667,0.815203601,0.95,0.95,0.8182,0.714285714,0.6203007515,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Cardiothoracic ratio more than 50% suggestive of cardiomegaly",0,0.526315789,0.666666667,0.815203601,0.95,0.95,0.8182,,0.714285714,0.6203007515,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 394,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17042,7 +17042,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
 • *Non-cardiogenic pulmonary edema*
-• Suggested: CT thorax for further evaluation.",0,0.757575758,0.776119403,0.852997691,1,1,1,0.875,0.816287879,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: CT thorax for further evaluation.",0,0.757575758,0.776119403,0.852997691,1,1,1,,0.875,0.816287879,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 395,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17113,7 +17113,7 @@ Visualized soft tissues and bones appear normal.
 IMPRESSION:- 
 • Normal study
 • Multiple well-defined rounded opacities of varying sizes are seen throughout both lung fields, features suggestive of hematogenous pulmonary metastases.
-• Cannonball metastases.",0,0.738738739,0.806451613,0.774601586,0.8,0.76,1,0.714285714,0.7265122264999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Cannonball metastases.",0,0.738738739,0.806451613,0.774601586,0.8,0.76,1,,0.714285714,0.7265122264999999,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 396,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17189,7 +17189,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:- 
 • Normal study
-• _Suggested: CT thorax for further evaluation to evaluate coarctation of aorta._",0,0.561403509,0.566037736,0.622019201,0.55,0.51,0.375,0.833333333,0.697368421,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• _Suggested: CT thorax for further evaluation to evaluate coarctation of aorta._",0,0.561403509,0.566037736,0.622019201,0.55,0.51,0.375,,0.833333333,0.697368421,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 397,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17258,7 +17258,7 @@ Both diaphragms appear normal.
 Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
-• Thick-walled cavity with air-fluid level in left upper lobe, consistent with abscess.",0,0.715789474,0.678571429,0.957268975,0.9,0.75,1,0.833333333,0.7745614035,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Thick-walled cavity with air-fluid level in left upper lobe, consistent with abscess.",0,0.715789474,0.678571429,0.957268975,0.9,0.75,1,,0.833333333,0.7745614035,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 398,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17335,7 +17335,7 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:-
 • *_Mediastinal abnormality requiring further investigation_* 
-• Suggested: CT angiography to evaluate the aortic contour and assess for *aortic dissection* or *mediastinal mass*.",0,0.610687023,0.823529412,0.666063634,0.9,0.2,0.9048,0.857142857,0.73391494,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Suggested: CT angiography to evaluate the aortic contour and assess for *aortic dissection* or *mediastinal mass*.",0,0.610687023,0.823529412,0.666063634,0.9,0.2,0.9048,,0.857142857,0.73391494,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 399,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17409,7 +17409,7 @@ Both diaphragms appear normal.
 IMPRESSION:
 • _Elevation of the right hemidiaphragm with no discontinuity_ 
 • Diaphragmatic eventration is not present.
-• Normal study.",0,0.519230769,0.615384615,0.697903348,0.65,0.9,0.5,0.833333333,0.676282051,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study.",0,0.519230769,0.615384615,0.697903348,0.65,0.9,0.5,,0.833333333,0.676282051,outputs/Clinician Outputs/llama_scores_clinician_green.csv
 400,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging. Generate a clean Chest X-Ray radiology report using the provided keywords. Return only the final report.
 Use the following as a format:
 ""CHEST X-RAY PA VIEW
@@ -17485,4 +17485,4 @@ Visualized soft tissues and bones appear normal.
 
 IMPRESSION:
 • _Haustral mark_ features are seen within lucency beneath the right hemidiaphragm.
-• Normal study",0,0.787878788,0.884615385,0.670483716,0.85,0.9,1,0.857142857,0.8225108225,outputs/Clinician Outputs/llama_scores_clinician_green.csv
+• Normal study",0,0.787878788,0.884615385,0.670483716,0.85,0.9,1,,0.857142857,0.8225108225,outputs/Clinician Outputs/llama_scores_clinician_green.csv

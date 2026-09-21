@@ -1,4 +1,4 @@
-S.No,subcategory,Prompt,Ground truth,Keywords,report,exact_match,rougeL,radgraph_f1,ratescore,vert,fineradscore,crimson,green,composite,source_file
+S.No,subcategory,Prompt,Ground truth,Keywords,report,exact_match,rougeL,radgraph_f1,ratescore,vert,fineradscore,crimson,headct_one_score,green,composite,source_file
 21,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -43,7 +43,7 @@ Soft Tissue/Cortical Involvement:
 
 ---
 **Final Observation:** Complex lesions with osseous involvement and cystic elements suggestive of a neoplastic/inflammatory process.
-**Next Steps:** Referral to oncologic/neurosurgical evaluation pending further clinical correlation.",0,0.267716535,,0.448587933,0.55,,,0,0.1338582675,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Next Steps:** Referral to oncologic/neurosurgical evaluation pending further clinical correlation.",0,0.267716535,,0.448587933,0.55,,,0.1,0,0.1338582675,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 22,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -89,7 +89,7 @@ Consider correlation with neuroimaging history, clinical symptoms (e.g., headach
 **End of Report**
 
 ---
-*Note: Adherence to institutional protocols for further evaluation is recommended.*",0,0.177083333,,0.424988908,1,,,0,0.0885416665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Adherence to institutional protocols for further evaluation is recommended.*",0,0.177083333,,0.424988908,1,,,0.613636364,0,0.0885416665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 23,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -130,7 +130,7 @@ Bony calvaria is intact.
 **Final Note:**
 Follow-up recommended in 6–12 months if clinical suspicion for hypothyroidism/hyperpituitarism remains. Referral to endocrinology or neuroendocrinologist for further evaluation if indicated.
 
-*(End of Report)*",0,0.102040816,,0.425049336,0.7,,,0.142857143,0.1224489795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(End of Report)*",0,0.102040816,,0.425049336,0.7,,,0.377777778,0.142857143,0.1224489795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 24,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -176,7 +176,7 @@ The findings are consistent with **bilateral physiological calcification of the 
 **Report Prepared for:** [Patient Name, Date]
 ---
 *End Report*
-*(Modality-Specific Notes: Standard 3T MRI protocol applied; findings correlate with routine adult neuroanatomy.)*",0,0.158730159,,0.496871248,0.95,,,0,0.0793650795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Modality-Specific Notes: Standard 3T MRI protocol applied; findings correlate with routine adult neuroanatomy.)*",0,0.158730159,,0.496871248,0.95,,,0.166666667,0,0.0793650795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 25,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -213,7 +213,7 @@ Bony calvaria is intact.
 
 **Conclusion:** Chronic ischemic changes with mild generalized brain volume loss.
 
-**Final Disposition:** No acute pathology detected; follow-up recommended if clinically indicated.",0,0.261363636,,0.470779892,0.9,,,0.4,0.330681818,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Disposition:** No acute pathology detected; follow-up recommended if clinically indicated.",0,0.261363636,,0.470779892,0.9,,,0.413793103,0.4,0.330681818,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 26,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -270,7 +270,7 @@ The left inferior frontal region demonstrates a clinically significant **subdura
 
 ---
 **[End of Report]**
-*[Radiologist Name/Date]*",0,0.237547893,,0.47655276,1,,,0.166666667,0.20210728,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[Radiologist Name/Date]*",0,0.237547893,,0.47655276,1,,,0,0.166666667,0.20210728,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 27,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -323,7 +323,7 @@ The patient's brain CT scan demonstrates an incidental ill-defined hypodense are
 
 ---
 *End of Report*
-*(Modality-Specific Observations: No other abnormalities detected within noted limits.)*",0,0.247787611,,0.472583796,0.9,,,0.2,0.2238938055,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Modality-Specific Observations: No other abnormalities detected within noted limits.)*",0,0.247787611,,0.472583796,0.9,,,0.2,0.2,0.2238938055,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 28,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -369,7 +369,7 @@ Bony calvaria is intact.
 - Less likely: acute demyelination, infection, or neoplastic process.
 
 ---
-*Report prepared for medical evaluation. Additional imaging or clinical correlation warranted.*",0,0.272727273,,0.486551564,0.85,,,0.428571429,0.350649351,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report prepared for medical evaluation. Additional imaging or clinical correlation warranted.*",0,0.272727273,,0.486551564,0.85,,,0.2125,0.428571429,0.350649351,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 29,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -416,7 +416,7 @@ No prior studies for comparison available. Findings noted as above.
 The lateral lumbar spine X-ray demonstrates findings expected in an older adult with age-related cortical atrophic changes without immediate acute pathology. Further clinical correlation recommended.
 
 ---
-**End of Report.**",0,0.169154229,,0.365895421,0,,,0,0.0845771145,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report.**",0,0.169154229,,0.365895421,0,,,0.15,0,0.0845771145,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 30,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -459,7 +459,7 @@ The study reveals a **nasal bone fracture with minimal displacement toward the l
 The patient's **nasal bone fracture** demonstrates minimal displacement toward the left nasal periphery. Further clinical correlation recommended for functional assessment and management.
 
 **Report Authorized by:** [Name/Institution]
-**Date:** 2026-08-01",0,0.191919192,,0.401568793,0.85,,,0.166666667,0.17929292949999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.191919192,,0.401568793,0.85,,,0,0.166666667,0.17929292949999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 31,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -529,7 +529,7 @@ There is evidence of **communicating hydrocephalus**, characterized by:
 
 ---
 *Report Generated by Le Chat – Radiology Reporting Assistant | [Mistral AI]*
-*Confidence Level: High*",0,0.223564955,,0.634342309,0.82,,,0.6,0.41178247749999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Confidence Level: High*",0,0.223564955,,0.634342309,0.82,,,0.20855615,0.6,0.41178247749999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 32,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -576,7 +576,7 @@ Bony calvaria is intact.
 The MRI demonstrates chronic lacunar infarct in the left basal ganglia along with age-related cortical atrophic changes. Further clinical correlation recommended for management.
 
 ---
-*Note: Detailed evaluation and differential diagnosis should be directed by the attending physician.*",0,0.313131313,,0.585555136,0.8,,,1,0.6565656565,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Detailed evaluation and differential diagnosis should be directed by the attending physician.*",0,0.313131313,,0.585555136,0.8,,,0.328333333,1,0.6565656565,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 33,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -617,7 +617,7 @@ The imaging characteristics are suggestive of a **subdural hematoma**, though ac
 **Recommendations:**
 - Follow-up imaging to monitor evolution.
 - Clinical assessment for potential signs/symptoms (e.g., headache, focal deficits).
-- Consider MRI if additional tissue characterization is required.",0,0.1875,,0.430556499,0.95,,,0.166666667,0.1770833335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+- Consider MRI if additional tissue characterization is required.",0,0.1875,,0.430556499,0.95,,,0.166666667,0.166666667,0.1770833335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 34,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -672,7 +672,7 @@ Monitor for improvement with **serial imaging evaluation**, consider **ventricul
 
 ---
 *Prepared by: [Your Name/Designation – Placeholder]*
-**Date:** 2026-08-01",0,0.228070175,,0.590496265,0.8,,,0.4,0.31403508750000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.228070175,,0.590496265,0.8,,,0.310869565,0.4,0.31403508750000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 35,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -718,7 +718,7 @@ Bony calvaria: **Mildly displaced linear fracture of left parietal bone.**
 The head CT demonstrates a **mildly displaced linear fracture of the left parietal bone** and a **left parieto-occipital scalp hematoma with maximal thickness of 10 mm**. No other acute abnormalities are identified on this study. Consider clinical correlation for management planning, including consideration of surgical intervention if required.
 
 ---
-*Note: Full imaging review by a board-certified radiologist recommended.*",0,0.244725738,,0.558160572,1,,,0.166666667,0.20569620249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Full imaging review by a board-certified radiologist recommended.*",0,0.244725738,,0.558160572,1,,,0.590643275,0.166666667,0.20569620249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 36,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -766,7 +766,7 @@ The scan reveals an acute **left frontal scalp hematoma**, demonstrating a maxim
 Monitor closely for signs of clinical deterioration. Further evaluation if neurological deficits or worsening symptoms manifest.
 
 ---
-*Reported by Assistant Radiology Reporting System*",0,0.106951872,,0.422438038,0.88,,,0.2,0.153475936,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Reported by Assistant Radiology Reporting System*",0,0.106951872,,0.422438038,0.88,,,0,0.2,0.153475936,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 37,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -815,7 +815,7 @@ Bony calvaria is intact.
 **Final Interpretation:**
 Acute ischemic changes in the territory of the **left MCA**, with loss of grey-white differentiation involving the **left lentiform/caudate nuclei**, consistent with an evolving infarct. No active intracranial hemorrhage is identified on this scan.
 
-**Imaging Follow-Up:** Recommend repeat imaging if clinically indicated (e.g., within 24–72 hours for assessment of progression or therapeutic response).",0,0.243727599,,0.470523968,0.94,,,0.6,0.42186379949999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Imaging Follow-Up:** Recommend repeat imaging if clinically indicated (e.g., within 24–72 hours for assessment of progression or therapeutic response).",0,0.243727599,,0.470523968,0.94,,,0.136363636,0.6,0.42186379949999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 38,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -869,7 +869,7 @@ Bony calvaria is intact.
 
 ---
 **Report Prepared by:** [Your Name/Division]
-**Reviewed By:** [Radiology Department Head/Neurology Consult]",0,0.194945848,,0.495908,0.84,,,0,0.097472924,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Reviewed By:** [Radiology Department Head/Neurology Consult]",0,0.194945848,,0.495908,0.84,,,0.340909091,0,0.097472924,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 39,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -911,7 +911,7 @@ No clinical evidence of mass effect or significant surrounding edema is detected
 [Radiologist Name]
 [Institution Name]
 
----",0,0.313513514,,0.576181887,0.92,,,0.5,0.406756757,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+---",0,0.313513514,,0.576181887,0.92,,,0.45,0.5,0.406756757,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 40,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -967,7 +967,7 @@ The patient exhibits an acute hemorrhagic stroke in the left basal ganglia with 
 
 ---
 **End of Report**
-*(Follow up as clinically indicated.)*",0,0.291390728,,0.63108015,0.85,,,0.5,0.395695364,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Follow up as clinically indicated.)*",0,0.291390728,,0.63108015,0.85,,,0.433712121,0.5,0.395695364,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 41,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1006,7 +1006,7 @@ Bony calvaria: **Linear undisplaced fracture of the right parietal bone with ove
 The CT scan demonstrates a linear, undisplaced fracture of the right parietal bone with an overlying scalp hematoma measuring up to 7 mm in thickness. Further clinical correlation and management are recommended as indicated by acute findings.
 
 ---
-*End of Report.*",0,0.297142857,,0.507954599,1,,,0.166666667,0.231904762,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report.*",0,0.297142857,,0.507954599,1,,,0.6,0.166666667,0.231904762,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 42,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1054,7 +1054,7 @@ The findings are **suggestive of an acute-on-chronic subdural hematoma (SDH)** u
 
 ---
 *End Report*
-*(No additional imaging studies required at this time.)*",0,0.416666667,,0.485740837,0.9,,,0.4,0.4083333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(No additional imaging studies required at this time.)*",0,0.416666667,,0.485740837,0.9,,,0.166666667,0.4,0.4083333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 43,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1116,7 +1116,7 @@ Bony calvaria is intact.
 - No direct visualization of clot components; grading based on signal dynamics and mass effect.
 
 ---
-**End of Report.**",0,0.257425743,,0.603435069,0.5,,,0.2,0.2287128715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report.**",0,0.257425743,,0.603435069,0.5,,,0.193167702,0.2,0.2287128715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 44,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1162,7 +1162,7 @@ No other abnormal findings are detected within the visualized brain parenchyma o
 
 ---
 **Conclusion:**
-The findings are consistent with a well-defined, non-enhancing **calcified granuloma in the left occipital lobe**, without associated complications. Further clinical correlation and follow-up recommended as appropriate.",0,0.252427184,,0.477003602,0.9,,,0.2,0.22621359200000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+The findings are consistent with a well-defined, non-enhancing **calcified granuloma in the left occipital lobe**, without associated complications. Further clinical correlation and follow-up recommended as appropriate.",0,0.252427184,,0.477003602,0.9,,,0.266666667,0.2,0.22621359200000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 45,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1206,7 +1206,7 @@ No prior imaging available for comparison.
 
 ---
 **Interpretation:** Acute intracranial hemorrhage in left parietal white matter with adjacent edematous changes; no secondary effects on brain anatomy.
-**Follow-up suggested if clinically indicated.** [End of report.]",0,0.330645161,,0.599115551,0.98,,,0.166666667,0.248655914,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up suggested if clinically indicated.** [End of report.]",0,0.330645161,,0.599115551,0.98,,,0.602941176,0.166666667,0.248655914,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 46,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1262,7 +1262,7 @@ The findings are consistent with a late sub-acute to chronic infarct in the left
 
 ---
 *Reported by: [Assisting Radiologist]*
-*Date: 2026-08-01*",0,0.232727273,,0.429644721,0.92,,,0.428571429,0.33064935100000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Date: 2026-08-01*",0,0.232727273,,0.429644721,0.92,,,0.3495671,0.428571429,0.33064935100000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 47,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1315,7 +1315,7 @@ An ill-defined hypodensity measuring approximately **3.2 cm × 3.6 cm** is ident
 **Follow-Up Request:** [As needed by referring physician]
 
 ---
-*End of Report.*",0,0.269565217,,0.663980967,0.94,,,0.25,0.2597826085,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report.*",0,0.269565217,,0.663980967,0.94,,,0.267399267,0.25,0.2597826085,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 48,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1363,7 +1363,7 @@ A large hyperdense intraparenchymal hematoma is identified in the **right fronta
 - Obtain patient history for potential risk factors (trauma, medications, coagulation disorders).
 - Monitor for evolving signs of raised intracranial pressure.
 ---
-**Final Classification:** *Surgical/Interventional Consideration Pending* (for acute bleed with midline shift and ventricular involvement).",0,0.202380952,,0.571325085,0.9,,,0.571428571,0.38690476149999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Classification:** *Surgical/Interventional Consideration Pending* (for acute bleed with midline shift and ventricular involvement).",0,0.202380952,,0.571325085,0.9,,,0.333333333,0.571428571,0.38690476149999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 49,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1409,7 +1409,7 @@ These findings are most consistent with **chronic small vessel ischemic disease*
 ---
 **Date:** 2026-08-01
 **Provider:** [To Be Specified]
-**Department:** Radiology, Imaging Services",0,0.331950207,,0.533756173,0.85,,,0.285714286,0.30883224649999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** Radiology, Imaging Services",0,0.331950207,,0.533756173,0.85,,,0.541666667,0.285714286,0.30883224649999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 50,CTH R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1446,7 +1446,7 @@ Bony calvaria is intact.
 **Conclusion:** Further clinical correlation and additional diagnostic evaluation recommended to determine underlying pathology.
 
 ---
-*End of Report.*",0,0.201438849,,0.540613133,0.95,,,0.2,0.20071942450000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report.*",0,0.201438849,,0.540613133,0.95,,,0,0.2,0.20071942450000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 71,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1493,7 +1493,7 @@ Requires **immediate neurosurgical consultation** for evaluation and potential e
 
 ---
 **[Radiologist's Signature]**
-**[Institution Stamp]**",0,0.339130435,,0.556115296,0.82,,,0.375,0.3570652175,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[Institution Stamp]**",0,0.339130435,,0.556115296,0.82,,,0.3003003,0.375,0.3570652175,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 72,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1532,7 +1532,7 @@ Study Reveals:
 **Recommendation:**
 Further clinical correlation recommended. Follow-up imaging may be considered to assess for progression or complications (e.g., expansion, recurrence).
 
-**Final Impression:** *Hemorrhagic cavernoma in the left thalamus*.",0,0.225,,0.486558738,0.88,,,0.166666667,0.19583333349999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Impression:** *Hemorrhagic cavernoma in the left thalamus*.",0,0.225,,0.486558738,0.88,,,0.516483516,0.166666667,0.19583333349999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 73,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1591,7 +1591,7 @@ No prior imaging available for direct comparison.
 
 ---
 **Radiologist Name:** [Your Name]
-**Date of Report:** 2026-08-01",0,0.196226415,,0.552022521,0.88,,,0.166666667,0.181446541,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Report:** 2026-08-01",0,0.196226415,,0.552022521,0.88,,,0.377192982,0.166666667,0.181446541,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 74,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1641,7 +1641,7 @@ Study Reveals:
 **Interpretation:** Findings are consistent with cerebral ischemic changes, requiring clinical correlation for further management.
 
 *Reported by: [Your Name/Dating System]*
-*Department of Radiology*",0,0.288288288,,0.510098451,0.9,,,0.1,0.19414414400000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Department of Radiology*",0,0.288288288,,0.510098451,0.9,,,0.323333333,0.1,0.19414414400000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 75,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1684,7 +1684,7 @@ The imaging findings suggest an acute to subacute **right parietal skull fractur
 ---
 **Report Generated by Minstrial-3-3B-Instruct**
 *Confidence Level: High*
-**Note:** Further evaluation (e.g., MRI, clinical assessment) recommended to rule out additional sequelae.",0,0.282608696,,0.579547938,0.65,,,0.1,0.191304348,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Note:** Further evaluation (e.g., MRI, clinical assessment) recommended to rule out additional sequelae.",0,0.282608696,,0.579547938,0.65,,,0.137931034,0.1,0.191304348,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 76,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1715,7 +1715,7 @@ There is **hypoplasia of the cerebellar vermis**, accompanied by **cystic dilata
 The MRI demonstrates structural abnormalities consistent with a congenital anomaly affecting cerebellar development and fourth ventricular anatomy. Further clinical correlation and genetic evaluation are recommended.
 
 ---
-*Note: Additional imaging or expertise may be required for definitive diagnosis.*",0,0.242038217,,0.577401112,0.95,,,0.25,0.2460191085,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Additional imaging or expertise may be required for definitive diagnosis.*",0,0.242038217,,0.577401112,0.95,,,0,0.25,0.2460191085,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 77,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1752,7 +1752,7 @@ There is **herniation of the cerebellar tonsils by 7 mm below the level of the f
 This imaging demonstrates findings consistent with a **Chiari Malformation Type I**, requiring further clinical correlation and possibly surgical evaluation if symptomatic. A follow-up MRI may be warranted to monitor progression or complications.
 
 ---
-*Prepared in compliance with standard radiologic reporting protocols.*",0,0.231075697,,0.401609629,0.95,,,0.25,0.24053784849999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Prepared in compliance with standard radiologic reporting protocols.*",0,0.231075697,,0.401609629,0.95,,,0.153846154,0.25,0.24053784849999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 78,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1789,7 +1789,7 @@ Study Reveals:
 The imaging demonstrates features suggestive of **corpus callosal agenesis**, correlating with dilated lateral ventricles and potential secondary cortical compression. Further clinical correlation required for management planning.
 
 ---
-*Final disposition: Referred to pediatric neurologist/geneticist for further evaluation.*",0,0.28,,0.681896956,0.95,,,0.2,0.24000000000000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Final disposition: Referred to pediatric neurologist/geneticist for further evaluation.*",0,0.28,,0.681896956,0.95,,,0.55,0.2,0.24000000000000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 79,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1835,7 +1835,7 @@ Further evaluation may include clinical assessment of symptoms (e.g., headache, 
 **Interpreted by:** [Pseudonymized Reporting Assistant]
 **Radiology Department:** [Local Institution Name] – [Specialty Section]
 
-*This report is intended for medical use only.*",0,0.181818182,,0.551737183,0.8,,,0,0.090909091,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*This report is intended for medical use only.*",0,0.181818182,,0.551737183,0.8,,,0.228927203,0,0.090909091,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 80,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1870,7 +1870,7 @@ A non-contrast CT scan of the head was performed to evaluate for trauma. There i
 **Conclusion:**
 The findings are consistent with a possible traumatic injury to the skull, including fractures and associated scalp hemorrhage.
 
-**Follow-up:** Clinical correlation with patient symptoms/history recommended. Neurological evaluation advised if indicated by findings or patient presentation.",0,0.257425743,,0.506465221,0.9,,,0.285714286,0.27157001449999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Clinical correlation with patient symptoms/history recommended. Neurological evaluation advised if indicated by findings or patient presentation.",0,0.257425743,,0.506465221,0.9,,,0.348214286,0.285714286,0.27157001449999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 81,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1905,7 +1905,7 @@ The scan reveals **hypodense areas** bilaterally in the fronto-parietal region, 
 **Conclusion:**
 The imaging suggests an acute ischemic event involving watershed distribution, warranting prompt clinical evaluation for potential management strategies.
 
----",0,0.302325581,,0.496352531,0.92,,,0.333333333,0.317829457,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+---",0,0.302325581,,0.496352531,0.92,,,0,0.333333333,0.317829457,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 82,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1947,7 +1947,7 @@ There are bilateral hypodense areas observed in the parieto-occipital region, sp
 **Interpretation:** The findings are concerning for **acute bilateral watershed ischemia**, primarily involving MCA/PCA distributions.
 Further clinical correlation and/or diagnostic testing recommended as appropriate.
 
-**[End of Report]**",0,0.273170732,,0.391554228,0.88,,,0.285714286,0.279442509,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[End of Report]**",0,0.273170732,,0.391554228,0.88,,,0.045454545,0.285714286,0.279442509,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 83,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -1994,7 +1994,7 @@ No significant signs of hemorrhage or mass effect are noted. No other acute abno
 **Final Diagnosis:**
 Acute ischemic stroke affecting the right MCA territory, consistent with left-sided clinical deficit (pending correlation with clinical findings).
 
-**Follow-up:** Consider MRI diffusion-weighted imaging for further characterization and assessment of residual ischemia/infarction.",0,0.242424242,,0.502507262,0.95,,,0.333333333,0.2878787875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Consider MRI diffusion-weighted imaging for further characterization and assessment of residual ischemia/infarction.",0,0.242424242,,0.502507262,0.95,,,0.142857143,0.333333333,0.2878787875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 84,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2033,7 +2033,7 @@ Study Reveals:
 The study demonstrates a **likely acute infarct** in the left occipital region, consistent with territory involvement of the **posterior cerebral artery (PCA)**. Further evaluation with **clinical correlation and MRI/angio studies** is recommended for definitive assessment.
 
 ---
-*Note: Repeat imaging may be necessary to monitor progression or resolution.*",0,0.25,,0.556550946,0.95,,,0.166666667,0.2083333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Repeat imaging may be necessary to monitor progression or resolution.*",0,0.25,,0.556550946,0.95,,,0.314285714,0.166666667,0.2083333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 85,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2069,7 +2069,7 @@ The examination reveals a well-defined hyperintense lesion in the **left frontal
 No other significant focal abnormalities, such as mass effect, midline shift, or acute hemorrhage, are observed on this sequence.
 
 ---
-*Note: Further imaging with MRI sequences including apparent diffusion coefficient (ADC) mapping and contrast-enhanced imaging should be performed for comprehensive characterization.*",0,0.339622642,,0.539857651,0.95,,,0.714285714,0.526954178,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further imaging with MRI sequences including apparent diffusion coefficient (ADC) mapping and contrast-enhanced imaging should be performed for comprehensive characterization.*",0,0.339622642,,0.539857651,0.95,,,0.267379679,0.714285714,0.526954178,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 86,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2099,7 +2099,7 @@ Study Reveals:
 **Impression:** The radiologic features are suggestive of a **suprasellar craniopharyngioma** with associated calcification, mass effect, and potential cystic degeneration. Further evaluation with contrast-enhanced imaging and clinical follow-up recommended.
 
 ---
-*Note: Confirmation with other modalities (e.g., CT for calcifications) or surgical guidance may be indicated.*",0,0.202247191,,0.587620877,0.9,,,0.111111111,0.156679151,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Confirmation with other modalities (e.g., CT for calcifications) or surgical guidance may be indicated.*",0,0.202247191,,0.587620877,0.9,,,0.15,0.111111111,0.156679151,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 87,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2135,7 +2135,7 @@ An MRI of the brain reveals **a large, single ventricular cavity**, exhibiting *
 The imaging findings are highly suggestive of **holoprosencephaly** due to a single large ventricular space, absence of an interhemispheric fissure/falx cerebri, and bilateral fusion of thalami/basal ganglia with absent corpus callosum and septum pellucidum. Further clinical correlation and genetic evaluation are recommended.
 
 ---
-*[End Report]*",0,0.237837838,,0.642582897,0.96,,,0.666666667,0.4522522525,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[End Report]*",0,0.237837838,,0.642582897,0.96,,,0.157894737,0.666666667,0.4522522525,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 88,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2175,7 +2175,7 @@ The brain parenchyma demonstrates few well-defined, round hypodense lesions bila
 Follow-up MRI with contrast-enhanced sequences to assess lesion evolution and edema resolution. Additional investigations, including serology or imaging of the CNS or GI tract, may be warranted.
 
 ---
-**Report End.**",0,0.204081633,,0.50834557,0.88,,,0.5,0.3520408165,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Report End.**",0,0.204081633,,0.50834557,0.88,,,0.431855501,0.5,0.3520408165,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 89,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2208,7 +2208,7 @@ The scan demonstrates multiple well-defined, oval-shaped lesions distributed bil
 **Impression:** Suggestive of inactive neurocysticercosis.
 
 ---
-*No urgent clinical action required unless additional follow-up is warranted.*",0,0.28,,0.553104437,0.95,,,0.25,0.265,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*No urgent clinical action required unless additional follow-up is warranted.*",0,0.28,,0.553104437,0.95,,,0.413105413,0.25,0.265,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 90,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2248,7 +2248,7 @@ Suggestive of acute ischemic stroke affecting the left hemisphere, pending furth
 **Reviewed by:** Neurology/Medical Team
 
 ---
-*Note: Confirmatory evaluation with MRI (DWI/ADC sequences) or perfusion studies recommended for definitive characterization.*",0,0.2,,0.62920982,0.85,,,0.111111111,0.1555555555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Confirmatory evaluation with MRI (DWI/ADC sequences) or perfusion studies recommended for definitive characterization.*",0,0.2,,0.62920982,0.85,,,0.323333333,0.111111111,0.1555555555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 91,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2287,7 +2287,7 @@ Study Reveals:
    - There is a subtle but measurable midline shift of approximately 2 mm toward the contralateral side, consistent with mass effect due to the EDH in the right hemisphere.
 
 **Conclusion:**
-The imaging findings are consistent with an acute right-sided extradural hemorrhage with associated mild mass effect and a midline shift. Further clinical correlation and urgent evaluation warranted.",0,0.318181818,,0.609056265,0.95,,,0.333333333,0.3257575755,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+The imaging findings are consistent with an acute right-sided extradural hemorrhage with associated mild mass effect and a midline shift. Further clinical correlation and urgent evaluation warranted.",0,0.318181818,,0.609056265,0.95,,,0.474358974,0.333333333,0.3257575755,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 92,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2324,7 +2324,7 @@ A **crescent-shaped hyperdense area** of blood attenuation measuring up to 5 mm 
 - Metabolic or hemorrhagic causes (if underlying pathology is suspected)
 
 ---
-*Note:* Further clinical correlation with symptoms/neurological examination and consideration for additional imaging or investigations as indicated by the referring clinician.",0,0.222222222,,0.555679827,0.9,,,0.142857143,0.1825396825,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note:* Further clinical correlation with symptoms/neurological examination and consideration for additional imaging or investigations as indicated by the referring clinician.",0,0.222222222,,0.555679827,0.9,,,0.166666667,0.142857143,0.1825396825,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 93,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2375,7 +2375,7 @@ The findings are consistent with an acute left parietal extradural hematoma with
 ---
 **Provider Name:** [Your Name]
 **Department:** Radiology / Emergency Imaging
-**Date of Report:** 2026-08-01",0,0.309859155,,0.657949688,0.95,,,0.375,0.3424295775,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Report:** 2026-08-01",0,0.309859155,,0.657949688,0.95,,,0.227777778,0.375,0.3424295775,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 94,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2423,7 +2423,7 @@ On [MRI modality, e.g., T2-weighted/FLAIR/contrast-enhanced T1] brain imaging:
 **Final Note:** Follow up with the treating physician for correlation with clinical findings and management planning.
 
 ---
-*Note: Patient-specific identifiers removed as per HIPAA/privacy guidelines.*",0,0.212765957,,0.549538476,0.9,,,0.25,0.2313829785,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Patient-specific identifiers removed as per HIPAA/privacy guidelines.*",0,0.212765957,,0.549538476,0.9,,,0.230769231,0.25,0.2313829785,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 95,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2456,7 +2456,7 @@ Study Reveals:
 The imaging findings are concerning for **right orbital cellulitis**. Further clinical correlation and management by an ophthalmologist or infectious disease specialist is recommended.
 
 ---
-*Note: Differential considerations include orbital abscess, foreign body, or other inflammatory/infectious etiologies.*",0,0.248803828,,0.600526767,0.98,,,0.222222222,0.235513025,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Differential considerations include orbital abscess, foreign body, or other inflammatory/infectious etiologies.*",0,0.248803828,,0.600526767,0.98,,,0.15,0.222222222,0.235513025,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 96,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2487,7 +2487,7 @@ Bilateral mucosal thickening and opacification are identified in the ethmoid sin
 **Conclusion:** Bilateral ethmoidal sinusitis is suspected based on mucosal changes within both ethmoid sinuses. Further clinical correlation and follow-up recommended if symptomatic or persistent.
 
 **[Technician Name]**
-*[Radiology Department]*",0,0.173410405,,0.543487478,1,,,0.125,0.1492052025,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[Radiology Department]*",0,0.173410405,,0.543487478,1,,,0.111111111,0.125,0.1492052025,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 97,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2533,7 +2533,7 @@ No prior studies available for direct comparison. Findings are noted at initial 
 Bilateral basal ganglia calcifications are identified on head MRI, consistent with a physiologic distribution. No other significant acute pathology detected at this time. Follow-up recommended if clinical concerns persist.
 
 **Reporting Radiologist:** [Your Name]
-**Date of Study:** 2026-08-01",0,0.141732283,,0.583854154,0.95,,,0.25,0.19586614149999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Study:** 2026-08-01",0,0.141732283,,0.583854154,0.95,,,0.25297619,0.25,0.19586614149999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 98,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2574,7 +2574,7 @@ This finding is most consistent with an **arachnoid cyst**.
 **Conclusion:**
 The left middle cranial fossa exhibits a well-circumscribed cystic lesion, likely representing an **arachnoid cyst**, without associated complications.
 
-**Follow-up:** Routine imaging surveillance recommended for longitudinal assessment. Consider further evaluation if clinical or radiological progression is observed.",0,0.283105023,,0.435368494,0.92,,,0.142857143,0.21298108300000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Routine imaging surveillance recommended for longitudinal assessment. Consider further evaluation if clinical or radiological progression is observed.",0,0.283105023,,0.435368494,0.92,,,0.166666667,0.142857143,0.21298108300000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 99,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2632,7 +2632,7 @@ Study Reveals:
 The findings are most consistent with **multiple bilateral cerebral lesions with peri-lesional vasogenic edema**, raising suspicion for **brain metastatic disease**. Further clinical correlation, neuroimaging follow-up, and diagnostic workup (e.g., PET-CT, tissue biopsy) recommended.
 
 **Final Assessment:**
-[Insert Final Assessment e.g., ""Suspicious for metastatic disease—consider further evaluation""]",0,0.144578313,,0.450326591,0.9,,,0.166666667,0.15562249,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Insert Final Assessment e.g., ""Suspicious for metastatic disease—consider further evaluation""]",0,0.144578313,,0.450326591,0.9,,,0.333333333,0.166666667,0.15562249,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 100,CTH R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2663,7 +2663,7 @@ Bilateral cerebellar atrophy is demonstrated on this MRI scan without acute path
 
 ---
 *End Report*
-*(No additional images or contrast studies included in this summary.)*",0,0.214285714,,0.635738134,0.88,,,0.25,0.23214285699999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(No additional images or contrast studies included in this summary.)*",0,0.214285714,,0.635738134,0.88,,,0.322510823,0.25,0.23214285699999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 121,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2691,7 +2691,7 @@ Left DNS appears within expected range. Further MRI slices may be required for c
 ---
 **Provider:** [Your Name]
 **Date of Exam:** 2026-08-01
-**Study Reference:** [If applicable]",0,0.115384615,,0.323834204,0.25,,,1,0.5576923075,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Study Reference:** [If applicable]",0,0.115384615,,0.323834204,0.25,,,1,1,0.5576923075,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 122,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2710,7 +2710,7 @@ Impression: Metallic foreign body noted in left EAC. Dedicated temporal bone stu
 - **Dedicated Temporal Bone Study Advised:** Due to the identified foreign body, a more comprehensive temporal bone evaluation is recommended for further characterization and assessment.
 
 **Conclusion:**
-The presence of metallic foreign body in the left EAC warrants a focused temporal bone study to evaluate associated abnormalities and guide appropriate clinical management. Follow-up with ENT consultation advised.",0,0.208333333,,0.584022908,0.78,,,0.166666667,0.1875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+The presence of metallic foreign body in the left EAC warrants a focused temporal bone study to evaluate associated abnormalities and guide appropriate clinical management. Follow-up with ENT consultation advised.",0,0.208333333,,0.584022908,0.78,,,0.066666667,0.166666667,0.1875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 123,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2742,7 +2742,7 @@ Impression: Soft tissue opacification noted in right mastoid sinus suggestive of
 
 ---
 **Radiologist:** [Insert Name]
-**Facility Name:** [Insert Facility]",0,0.263565891,,0.657966854,0.75,,,1,0.6317829455,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Facility Name:** [Insert Facility]",0,0.263565891,,0.657966854,0.75,,,0,1,0.6317829455,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 124,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2782,7 +2782,7 @@ Re-evaluate for resolution of mass effect, signs of infection, or recurrent hemo
 ---
 **[Provider Name]**
 [Date: 2026-08-01]
-[Department: Radiology]",0,0.158590308,,0.572980237,0.57,,,0.2,0.179295154,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Department: Radiology]",0,0.158590308,,0.572980237,0.57,,,0.192307692,0.2,0.179295154,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 125,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2810,7 +2810,7 @@ Demonstrating a **metallic foreign body** within the orbital cavity on the patie
 **Note:** Further clinical correlation recommended to assess symptoms and potential intervention. Follow-up imaging if indicated by clinical course.
 
 *[Radiologist Signature/ID, Institution Name]*
-**[Date: 2026-08-01]**",0,0.233766234,,0.533354489,0.97,,,0.5,0.366883117,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[Date: 2026-08-01]**",0,0.233766234,,0.533354489,0.97,,,0.3,0.5,0.366883117,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 126,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2838,7 +2838,7 @@ A crescentic, extra-axial hyperdense lesion is noted in the left parieto-occipit
 - Further clinical correlation and emergency evaluation recommended to assess progression or complications.
 
 ---
-**End of Report.**",0,0.223529412,,0.550919976,0.7,,,0,0.111764706,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report.**",0,0.223529412,,0.550919976,0.7,,,0.270750988,0,0.111764706,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 127,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2860,7 +2860,7 @@ There is a **lenticular extra-axial hyperdense collection** in the left temporal
 
 **Clinical Implications:** Consider traumatic or spontaneous etiologies. Prompt medical management is advised given potential herniation risk.
 
-**[End of Report]**",0,0.2375,,0.542144397,0.9,,,0.6,0.41874999999999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[End of Report]**",0,0.2375,,0.542144397,0.9,,,0.360784314,0.6,0.41874999999999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 128,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2894,7 +2894,7 @@ Follow-up CT with contrast if further characterization of mass effect, midline s
 *Report generated by [Ministral-3-3B-Instruct-2512]*
 
 ---
-*Note: This report summarizes findings based on provided keywords; clinical correlation and further assessment warranted.*",0,0.152173913,,0.475789694,0.7,,,0.2,0.1760869565,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: This report summarizes findings based on provided keywords; clinical correlation and further assessment warranted.*",0,0.152173913,,0.475789694,0.7,,,0.071428571,0.2,0.1760869565,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 129,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2926,7 +2926,7 @@ Acute **right frontal hemorrhagic contusion** with associated bone fracture. No 
 
 ---
 **Radiologist Name:** [If applicable]
-**Date Reviewed:** [2026-08-01]",0,0.282352941,,0.680403354,0.98,,,0.5,0.39117647050000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date Reviewed:** [2026-08-01]",0,0.282352941,,0.680403354,0.98,,,0.230769231,0.5,0.39117647050000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 130,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2965,7 +2965,7 @@ Comparable to prior imaging studies if available. Changes noted are consistent w
 
 ---
 **Reporting Physician:** [Name]
-**Department:** Radiology",0,0.209876543,,0.608407483,0.95,,,0.4,0.3049382715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** Radiology",0,0.209876543,,0.608407483,0.95,,,0.166666667,0.4,0.3049382715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 131,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -2987,7 +2987,7 @@ Impression: anterior interhemispheric fissure old healed granuloma.",Calcified i
 On this MRI examination, there is an apparent **calcified or hyperdense lesion measuring approximately 5–6 mm** along the **anterior interhemispheric fissure**, consistent with a previously healed granuloma.
 
 ---
-*End of Report.*",0,0.230769231,,0.526554337,0.8,,,0.25,0.2403846155,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report.*",0,0.230769231,,0.526554337,0.8,,,0.125,0.25,0.2403846155,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 132,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3024,7 +3024,7 @@ Due to the **focal hypodensity and blurring of gray-white differentiation**, a f
 
 ---
 **End of Report**
-*No further action required unless clinical correlation guides additional imaging.*",0,0.159090909,,0.40204883,0.93,,,0.333333333,0.246212121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*No further action required unless clinical correlation guides additional imaging.*",0,0.159090909,,0.40204883,0.93,,,0.133333333,0.333333333,0.246212121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 133,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3056,7 +3056,7 @@ This **[modality] study shows no clinically significant abnormalities**. All exa
 
 ---
 **Reported by:** [Your Name/Department]
-**Approved for Distribution:** [Date]",0,0.097560976,,0.271770059,1,,,0,0.048780488,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Approved for Distribution:** [Date]",0,0.097560976,,0.271770059,1,,,1,0,0.048780488,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 134,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3088,7 +3088,7 @@ No evidence of secondary features (e.g., mass effect, midline shift, intraparenc
 **Limitations:** Non-contrast CT scan; no contrast study performed for further localization if present.
 ---
 **Radiologist Signature:** [REDACTED]
-**Institution:** [REDACTED]",0,0.198830409,,0.58094715,0.95,,,0.25,0.22441520450000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Institution:** [REDACTED]",0,0.198830409,,0.58094715,0.95,,,0.229102167,0.25,0.22441520450000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 135,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3121,7 +3121,7 @@ Impression: Right sided intracranial and intraventricular haemorrhage as describ
 - Urgent evaluation for **hypertensive intracranial hemorrhage**.
 - Consider emergent neuroradiological assessment for surgical decompression or drainage as indicated by findings.
 
-**Final Note:** Follow-up imaging and clinical monitoring advised based on patient's neurological status.",0,0.269767442,,0.521544571,0.88,,,0.666666667,0.4682170545,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Note:** Follow-up imaging and clinical monitoring advised based on patient's neurological status.",0,0.269767442,,0.521544571,0.88,,,0.130434783,0.666666667,0.4682170545,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 136,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3155,7 +3155,7 @@ Left cerebral hemisphere: Multiple tiny hemorrhagic contusions, predominantly in
 
 ---
 *Report generated with focus on the provided keywords.*
-*(Patient-specific details, including age/gender, were intentionally omitted for confidentiality.)*",0,0.211009174,,0.518150677,0.94,,,0.666666667,0.4388379205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Patient-specific details, including age/gender, were intentionally omitted for confidentiality.)*",0,0.211009174,,0.518150677,0.94,,,0.259139785,0.666666667,0.4388379205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 137,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3205,7 +3205,7 @@ Impression: Hyperdensity in superior sagittal sinus suggestive of thrombosis. MR
 
 ---
 ### **Summary**
-Hyperdense lesion within the superior sagittal sinus on CT imaging, consistent with **sin",0,0.1179941,,0.611853499,0.78,,,0.25,0.18399705,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Hyperdense lesion within the superior sagittal sinus on CT imaging, consistent with **sin",0,0.1179941,,0.611853499,0.78,,,0,0.25,0.18399705,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 138,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3234,7 +3234,7 @@ Diffuse cerebral edema with effacement of sulci and ventricles. Further evaluati
 [To be provided by ordering physician based on clinical context]
 
 ---
-*Note:* If additional images or sequences are available for review, they should be reviewed systematically to evaluate the etiology (e.g., ischemic, hemorrhagic, metabolic).",0,0.12,,0.614924157,0.98,,,0.25,0.185,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note:* If additional images or sequences are available for review, they should be reviewed systematically to evaluate the etiology (e.g., ischemic, hemorrhagic, metabolic).",0,0.12,,0.614924157,0.98,,,0.403361345,0.25,0.185,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 139,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3265,7 +3265,7 @@ Adjacent to this lesion, there is evidence of surrounding hypodensity, which is 
 
 ---
 **Radiologist Name:** [Pseudonymized as per protocol]
-**Department:** Radiology, Division: Neurology Imaging",0,0.278481013,,0.559856292,0.8,,,0.333333333,0.30590717300000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** Radiology, Division: Neurology Imaging",0,0.278481013,,0.559856292,0.8,,,0.585227273,0.333333333,0.30590717300000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 140,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3293,7 +3293,7 @@ Well-defined, **round hyperdense growth** is noted arising from the left frontal
 
 **[Initials]**
 [Last Name]
-Radiology Reporting Assistant",0,0.201257862,,0.408125237,0.7,,,0.125,0.163128931,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Radiology Reporting Assistant",0,0.201257862,,0.408125237,0.7,,,0.25,0.125,0.163128931,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 141,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3336,7 +3336,7 @@ The imaging findings are significant for **bilateral pansinusitis**. Further cor
 [Medical License/Department]
 
 ---
-*Disclaimer: No endoscopic evaluation performed.*",0,0.129032258,,0.526604784,0.9,,,1,0.564516129,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Disclaimer: No endoscopic evaluation performed.*",0,0.129032258,,0.526604784,0.9,,,0.320833333,1,0.564516129,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 142,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3357,7 +3357,7 @@ There is **evidence of dilated bilateral lateral ventricles**, suggestive of **h
 
 Further assessment recommended to evaluate causation and extent of ventricular dilation.
 
-**Report Status:** Initial Observation – Requires Clinical Correlation",0,0.239316239,,0.69118479,0.9,,,0.4,0.3196581195,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Report Status:** Initial Observation – Requires Clinical Correlation",0,0.239316239,,0.69118479,0.9,,,0.2,0.4,0.3196581195,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 143,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3404,7 +3404,7 @@ Obtain urgent non-contrast CT head and CT angiography for further characterizati
 
 **Follow-up:** Serial imaging to monitor progression/response to intervention as clinically indicated.
 ---
-*Report generated by [Your Name], Radiology Reporting Assistant.*",0,0.206349206,,0.493875771,0.7,,,0.25,0.228174603,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report generated by [Your Name], Radiology Reporting Assistant.*",0,0.206349206,,0.493875771,0.7,,,0.115384615,0.25,0.228174603,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 144,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3428,7 +3428,7 @@ Impression: Left cerebellar hemorrhage with ventricular extension as described a
 The findings are suggestive of a **hemorrhage involving the left cerebellum with significant ventricular involvement**. Further clinical correlation and additional imaging or diagnostic work-up is recommended to elucidate etiology, extent, and appropriate management.
 
 ---
-*Note: Differential diagnosis includes spontaneous cerebellar hemorrhage, iatrogenic or traumatic etiology.*",0,0.235294118,,0.516047436,0.8,,,0.333333333,0.2843137255,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Differential diagnosis includes spontaneous cerebellar hemorrhage, iatrogenic or traumatic etiology.*",0,0.235294118,,0.516047436,0.8,,,0.285714286,0.333333333,0.2843137255,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 145,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3454,7 +3454,7 @@ The study shows no acute abnormality in this region, though chronic structural c
 
 ---
 *[Note: Review for any additional pathology, e.g., mass effect, midline shift, or acute hemorrhage.]*
-[End of Report]",0,0.236024845,,0.595385414,0.9,,,0.166666667,0.201345756,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[End of Report]",0,0.236024845,,0.595385414,0.9,,,0.333333333,0.166666667,0.201345756,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 146,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3486,7 +3486,7 @@ No significant surrounding edema or mass effect is apparent on available imaging
 
 ---
 *Radiology Assistant*
-*(End of report)*",0,0.142857143,,0.296031104,0.8,,,0.25,0.19642857149999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(End of report)*",0,0.142857143,,0.296031104,0.8,,,0.288888889,0.25,0.19642857149999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 147,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3548,7 +3548,7 @@ The presence of dilated lateral ventricles and a visible left frontal horn VP sh
 **Patient Counseling:** Instruct caregiver/family on signs of shunt dysfunction (e.g., pain at insertion site, altered mental status).
 
 ---
-*[End with standard disclaimer: ""Report generated for clinical use. Confirm findings with attending physician.""]*",0,0.134228188,,0.583067441,0.72,,,0.4,0.267114094,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[End with standard disclaimer: ""Report generated for clinical use. Confirm findings with attending physician.""]*",0,0.134228188,,0.583067441,0.72,,,0.230769231,0.4,0.267114094,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 148,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3586,7 +3586,7 @@ Impression: Round hypoechoic lesion as described above with smooth enhancing rim
 **Final Impression:** *Round hypoechoic lesion with smooth enhancing rim, consistent with a **small localized abscess** in the left upper quadrant; further evaluation recommended.*
 
 ---
-*Report generated by expert radiology reporting assistant.*",0,0.161538462,,0.489927204,0.1,,,0.2,0.180769231,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report generated by expert radiology reporting assistant.*",0,0.161538462,,0.489927204,0.1,,,0.166666667,0.2,0.180769231,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 149,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3622,7 +3622,7 @@ Impression: right parieto-occipital region cyst communicating with the occipital
 The imaging reveals a large right parieto-occipital porencephalic cyst with ventricular communication. Follow-up evaluation recommended to assess for clinical impact and management planning.
 
 **Technologist:** [Name]
-**Department:** Neuroimaging",0,0.293478261,,0.60970157,0.75,,,0.5,0.3967391305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** Neuroimaging",0,0.293478261,,0.60970157,0.75,,,0.246031746,0.5,0.3967391305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 150,CTH R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3645,7 +3645,7 @@ Surrounding areas exhibit **hypodensity**, suggestive of **perilesional edema**.
 
 ---
 
-*Note: Final clinical correlation and interpretation by a board-certified radiologist or neurologist recommended.*",0,0.24,,0.47635108,0.9,,,0.333333333,0.2866666665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Final clinical correlation and interpretation by a board-certified radiologist or neurologist recommended.*",0,0.24,,0.47635108,0.9,,,0.508547009,0.333333333,0.2866666665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 171,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3710,7 +3710,7 @@ The patient is currently in a stable condition following VP shunt placement. No 
 [Modality-specific technical details may be added here]
 
 **[Signature of Reporting Radiologist]**
-[Institutional Seal if applicable]",0,0.297101449,,0.630191701,0.9,,,0.5,0.3985507245,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Institutional Seal if applicable]",0,0.297101449,,0.630191701,0.9,,,0.166666667,0.5,0.3985507245,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 172,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3754,7 +3754,7 @@ Intra conal/extra conal fat appears normal
 
 ---
 **Summary:**
-The non-contrast CT demonstrates a left-sided, chronic subdural hematoma measuring ~6 mm, with otherwise normal brain parenchyma and no mass effect. Follow-up if clinically indicated.",0,0.344086022,,0.675120391,0.95,,,0.6,0.472043011,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+The non-contrast CT demonstrates a left-sided, chronic subdural hematoma measuring ~6 mm, with otherwise normal brain parenchyma and no mass effect. Follow-up if clinically indicated.",0,0.344086022,,0.675120391,0.95,,,0.487179487,0.6,0.472043011,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 173,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3804,7 +3804,7 @@ No focal lesions, hydrocephalus, or significant white matter changes are identif
 **Impression:**
 Non-specific finding of **right-sided greater cerebral atrophy** concerning for possible genetic/neurodegenerative etiology. Further clinical correlation recommended to evaluate functional impact and guide long-term management.
 
----",0,0.198019802,,0.535994189,0.84,,,0.428571429,0.3132956155,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+---",0,0.198019802,,0.535994189,0.84,,,0.0625,0.428571429,0.3132956155,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 174,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3871,7 +3871,7 @@ Repeat imaging in 6-12 months if clinical progression is suspected. Further neur
 
 ---
 **Reported by:** [Radiology Department Name]
-**[Signature/Date]** – *August 1, 2026*",0,0.224299065,,0.562429888,0.85,,,0.285714286,0.2550066755,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[Signature/Date]** – *August 1, 2026*",0,0.224299065,,0.562429888,0.85,,,0.288998358,0.285714286,0.2550066755,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 175,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3929,7 +3929,7 @@ Consider evaluation for associated nasal trauma, potential loss of consciousness
 
 ---
 **End of Report – [Radiologist's Signature]**
-*(Documentation prepared with current institutional protocols.)*",0,0.186770428,,0.571902315,0.88,,,0.25,0.218385214,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Documentation prepared with current institutional protocols.)*",0,0.186770428,,0.571902315,0.88,,,0.111111111,0.25,0.218385214,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 176,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -3977,7 +3977,7 @@ The study is **unremarkable**. Findings are consistent with a normal examination
 ---
 *[Note: If additional context (e.g., contrast use) was provided, clarify accordingly.]*
 
-Would you like any adjustments based on a specific modality or clinical scenario?",0,0.121827411,,0.355961803,0.9,,,0.875,0.49841370549999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Would you like any adjustments based on a specific modality or clinical scenario?",0,0.121827411,,0.355961803,0.9,,,1,0.875,0.49841370549999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 177,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4036,7 +4036,7 @@ _Mild deviated nasal septum to the right noted._
 
 **[End of Report]**
 
-*(Note: If additional imaging sequences were evaluated, details may be appended to this summary.)*",0,0.180257511,,0.330427151,0.88,,,0,0.0901287555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Note: If additional imaging sequences were evaluated, details may be appended to this summary.)*",0,0.180257511,,0.330427151,0.88,,,0.1625,0,0.0901287555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 178,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4081,7 +4081,7 @@ The non-contrast CT scan of the brain demonstrates normal soft-tissue density an
 ---
 *Reported by:* [Your Name/Designation]
 *Department of Radiology*
-[Clinic/Hospital Affiliation]",0,0.2,,0.564517323,0.92,,,0.25,0.225,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Clinic/Hospital Affiliation]",0,0.2,,0.564517323,0.92,,,1,0.25,0.225,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 179,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4121,7 +4121,7 @@ A well-defined, **acute crescent-shaped extra-axial hyperdensity** is identified
 Acute **right-sided subdural hemorrhage (SDH)** is present, characterized by its crescentic pattern and hyperdense appearance.
 
 **Follow-Up Recommendations:**
-Monitor for progression in case of clinical suspicion of increased intracranial pressure. Further imaging if there is evidence of expansion, herniation, or associated symptoms. Consider neurosurgical consultation as needed.",0,0.242424242,,0.444192407,1,,,0.5,0.371212121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Monitor for progression in case of clinical suspicion of increased intracranial pressure. Further imaging if there is evidence of expansion, herniation, or associated symptoms. Consider neurosurgical consultation as needed.",0,0.242424242,,0.444192407,1,,,0.153846154,0.5,0.371212121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 180,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4180,7 +4180,7 @@ Frontal bone fracture lines are present, extending through the posterior table o
 The findings are concerning for significant bilateral frontotemporal intracranial hemorrhage with associated edema, gliosis, and resultant ventricular enlargement. The presence of bilateral frontal sinus fractures suggests possible high-energy trauma or penetrating injury contributing to these findings. Further clinical correlation is recommended to guide management.
 
 ---
-**Final Disposition:** [To be determined by treating physician based on clinical context.]",0,0.321917808,,0.616096233,0.65,,,0.375,0.348458904,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Disposition:** [To be determined by treating physician based on clinical context.]",0,0.321917808,,0.616096233,0.65,,,0.493548387,0.375,0.348458904,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 181,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4231,7 +4231,7 @@ No evidence of intraaxial or extraaxial hematoma.
 ### **Impression:**
 Traumatic bilateral paranasal sinus and facial bone fractures without acute intracranial hemorrhage.
 
-**Follow-up:** Consider evaluation for possible orbital displacement, otorhinolaryngologic assessment for temporal bone pathology, and orthopedic consultation if clinically indicated.",0,0.341666667,,0.560862642,0.85,,,0.2,0.2708333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Consider evaluation for possible orbital displacement, otorhinolaryngologic assessment for temporal bone pathology, and orthopedic consultation if clinically indicated.",0,0.341666667,,0.560862642,0.85,,,0.111111111,0.2,0.2708333335,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 182,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4286,7 +4286,7 @@ Subacute extradural hemorrhage with mass effect, associated with a linear fractu
 
 **[End of Report]**
 ---
-*Report generated as per standard radiology format.*",0,0.264150943,,0.642169091,1,,,0.153846154,0.20899854850000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report generated as per standard radiology format.*",0,0.264150943,,0.642169091,1,,,0.380869565,0.153846154,0.20899854850000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 183,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4346,7 +4346,7 @@ Re-evaluate progression with serial studies to monitor any changes. Further clin
 
 ---
 *End of Report*
-[Signature: [Radiologist Name]] / [Institution Seal, if applicable]",0,0.1640625,,0.585558821,0.78,,,0.5,0.33203125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Signature: [Radiologist Name]] / [Institution Seal, if applicable]",0,0.1640625,,0.585558821,0.78,,,0.142857143,0.5,0.33203125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 184,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4392,7 +4392,7 @@ Calvarium is normal.
 ### **Summary:**
 Acute right-sided large infarction in the territory of the right MCA, associated with extensive perilesional edema and resultant left-to-right midline shift. Imaging findings are consistent with a high-grade ischemic stroke.
 
-**Follow-up:** Urgent consideration for acute vascular intervention or thrombolysis pending clinical assessment.",0,0.296875,,0.495227927,0.9,,,0.333333333,0.3151041665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Urgent consideration for acute vascular intervention or thrombolysis pending clinical assessment.",0,0.296875,,0.495227927,0.9,,,0.484126984,0.333333333,0.3151041665,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 185,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4433,7 +4433,7 @@ There is a **large acute/subacute intraparenchymal hemorrhage in the right front
 
 ---
 **Reporting Physician Signature (if applicable):** [Intended by request]
-**Date:** 2026-08-01",0,0.275510204,,0.687487005,0.7,,,0.142857143,0.2091836735,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.275510204,,0.687487005,0.7,,,0.333333333,0.142857143,0.2091836735,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 186,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4489,7 +4489,7 @@ _Deviated nasal septum to right side with bony spur._
 
 ---
 **Final Summary:**
-The imaging demonstrates mild age-related neuroparenchymal changes in the brain, including lacunar infarcts and calcification. A right-sided maxillary sinus polyp and deviated septum with bony irregularity are also observed. Further clinical correlation recommended as needed.",0,0.415686275,,0.694300234,0.96,,,0.142857143,0.279271709,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+The imaging demonstrates mild age-related neuroparenchymal changes in the brain, including lacunar infarcts and calcification. A right-sided maxillary sinus polyp and deviated septum with bony irregularity are also observed. Further clinical correlation recommended as needed.",0,0.415686275,,0.694300234,0.96,,,0.266488414,0.142857143,0.279271709,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 187,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4544,7 +4544,7 @@ Calvarium is normal.
 **Conclusion:**
 The study demonstrates concerning findings in the left cerebellar hemisphere, requiring clinical follow-up to guide management.
 
-**Follow-Up Recommendation:** Neurology consultation or specialist review advised.",0,0.277777778,,0.619844598,0.75,,,0.6,0.438888889,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-Up Recommendation:** Neurology consultation or specialist review advised.",0,0.277777778,,0.619844598,0.75,,,0.462184874,0.6,0.438888889,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 188,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4610,7 +4610,7 @@ Considerable in **non-communicating hydrocephalus (e.g., aqueductal stenosis)**,
 #### **IMPRESSION:** *Benign-appearing age-related changes with mild ventricular dilation. No acute abnormality detected.*
 
 ---
-**Follow-up recommended if clinical worsening persists.** [End of report.]",0,0.308823529,,0.545851196,0.55,,,0.5,0.4044117645,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up recommended if clinical worsening persists.** [End of report.]",0,0.308823529,,0.545851196,0.55,,,0.130434783,0.5,0.4044117645,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 189,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4676,7 +4676,7 @@ No other significant acute findings noted in this limited study.
 
 ---
 *Reported by: [Your Name/Department]*
-*Date: 2026-08-01*",0,0.197183099,,0.481409273,0.8,,,0,0.0985915495,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Date: 2026-08-01*",0,0.197183099,,0.481409273,0.8,,,0.25,0,0.0985915495,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 190,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4730,7 +4730,7 @@ Bony calvarium is normal.
 **Date:** 2026-08-01
 
 ---
-*Note: Additional sequences (e.g., DWI for ischemia, contrast-enhanced T1 for tumor/mass) may be needed to refine etiology.*",0,0.136363636,,0.485154813,0.65,,,0,0.068181818,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Additional sequences (e.g., DWI for ischemia, contrast-enhanced T1 for tumor/mass) may be needed to refine etiology.*",0,0.136363636,,0.485154813,0.65,,,0.21978022,0,0.068181818,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 191,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4783,7 +4783,7 @@ _Mucosal thickening noted in bilateral maxillary sinuses._
 
 ---
 *Report prepared for further clinical correlation.*
-**End of Report.**",0,0.201680672,,0.57340026,0.75,,,0.6,0.400840336,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report.**",0,0.201680672,,0.57340026,0.75,,,0.228937729,0.6,0.400840336,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 192,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4842,7 +4842,7 @@ The findings suggest a complex intracranial pathology involving acute subdural h
 - Evaluation of drain tube patency and intracranial pressure if applicable.
 
 ---
-### **Status:** Acute emergency care indicated. Final diagnosis pending medical evaluation.",0,0.337209302,,0.763597178,0.85,,,0.333333333,0.3352713175,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+### **Status:** Acute emergency care indicated. Final diagnosis pending medical evaluation.",0,0.337209302,,0.763597178,0.85,,,0.356382979,0.333333333,0.3352713175,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 193,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4896,7 +4896,7 @@ Modality: **MRI (Brain – T1-weighted post-contrast)**
 - **Sturge-Weber syndrome**
 
 #### Recommendation:
-**MRI with contrast** for further evaluation to assess vascular dynamics and rule out/confirm pathology.",0,0.242105263,,0.686620272,1,,,0.181818182,0.2119617225,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**MRI with contrast** for further evaluation to assess vascular dynamics and rule out/confirm pathology.",0,0.242105263,,0.686620272,1,,,0.266666667,0.181818182,0.2119617225,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 194,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -4964,7 +4964,7 @@ Sex: [Insert]
 Moderate to severe hydrocephalus, likely exacerbated by the presence of a craniotomy defect and ongoing CSF drainage via VP shunting. Follow-up recommended for clinical correlation and assessment of shunt patency/function.
 
 ---
-**[End of Report]**",0,0.285714286,,0.682569128,0.65,,,0.25,0.26785714299999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[End of Report]**",0,0.285714286,,0.682569128,0.65,,,0.529644269,0.25,0.26785714299999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 195,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5033,7 +5033,7 @@ Both orbits are normal.
 Detailed imaging is recommended for further characterization of lesions and evaluation of potential complications. Consultation with a neuroradiologist advised.
 
 ---
-*End of Report – [Signature placeholder]*",0,0.282131661,,0.566202061,0.65,,,0.2,0.2410658305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report – [Signature placeholder]*",0,0.282131661,,0.566202061,0.65,,,0.274876847,0.2,0.2410658305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 196,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5105,7 +5105,7 @@ The CT scan demonstrates evidence of significant head trauma involving the occip
 
 ---
 **Report Prepared By:** [To be inserted]
-**Modality Specialist:** [To be inserted]",0,0.311345646,,0.604031697,0.85,,,0.75,0.530672823,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Modality Specialist:** [To be inserted]",0,0.311345646,,0.604031697,0.85,,,0.398221344,0.75,0.530672823,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 197,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5148,7 +5148,7 @@ A large (≈ **5.0 x 4.0 cm**), ill-defined heterodense lesion is identified in 
 Features are most likely indicative of **glioblastoma multiforme**.
 
 ---
-*Note: Further MRI contrast imaging and clinical correlation recommended for definitive diagnosis.*",0,0.484126984,,0.691736296,0.93,,,0.714285714,0.5992063489999999,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further MRI contrast imaging and clinical correlation recommended for definitive diagnosis.*",0,0.484126984,,0.691736296,0.93,,,0.704318937,0.714285714,0.5992063489999999,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 198,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5198,7 +5198,7 @@ The study demonstrates **craniofacial fractures**, including a linear undisplace
 ---
 **Modality:** CT Head with Contrast
 **Radiologist's Name/Department:** [Not Provided]
-**Disposition (if applicable):** Referral for further orthopedic and neurosurgical evaluation recommended.",0,0.377358491,,0.69308211,0.9,,,0.5,0.43867924550000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Disposition (if applicable):** Referral for further orthopedic and neurosurgical evaluation recommended.",0,0.377358491,,0.69308211,0.9,,,0.606821107,0.5,0.43867924550000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 199,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5253,7 +5253,7 @@ Sequence utilized: [T1/FLAIR/T2]
 **Follow-up Recommendation (if needed):** Varies based on clinical context; consider additional evaluation if symptomatic progression is suspected.
 
 ---
-*[End of Report]*",0,0.264840183,,0.734131443,0.95,,,0.444444444,0.3546423135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[End of Report]*",0,0.264840183,,0.734131443,0.95,,,0.331550802,0.444444444,0.3546423135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 200,CTH R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Convert the keywords into a structured CT Head radiology report.
 
@@ -5301,7 +5301,7 @@ Additionally, there is evidence of **moderate intraventricular hemorrhage (IVH)*
 The findings may indicate a high-grade cerebral lesion with associated hemorrhage and obstructive hydrocephalus, warranting further clinical correlation and management consideration.
 
 **Radiologist Signature:** [Insert Name]
-**Facility:** [Insert Facility]",0,0.394160584,,0.701763484,0.86,,,0.571428571,0.4827945775,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Facility:** [Insert Facility]",0,0.394160584,,0.701763484,0.86,,,0.643274854,0.571428571,0.4827945775,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 221,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5332,7 +5332,7 @@ Bilateral CP angles blunted with fluid tracking bilateral pleural effusion","**F
 Bilateral costophrenic angle blunting with **bilateral pleural effusion**. Further clinical correlation recommended for etiologic evaluation.
 
 ---
-*Note: This concise summary captures the primary findings. For comprehensive assessment, consider additional imaging or diagnostic testing.*",0,0.15483871,0.144927536,0.546847666,1,1,1,0.2,0.177419355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: This concise summary captures the primary findings. For comprehensive assessment, consider additional imaging or diagnostic testing.*",0,0.15483871,0.144927536,0.546847666,1,1,1,,0.2,0.177419355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 222,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5366,7 +5366,7 @@ The chest radiograph demonstrates a **thin-walled cavity in the upper zone of th
 Posterior-anterior view obtained; no additional views performed at this time.
 
 ---
-*Note: Further imaging (CT/MRI) or clinical follow-up warranted for comprehensive assessment.*",0,0.189944134,0.109090909,0.42317915,0.92,0.75,1,0.4,0.294972067,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further imaging (CT/MRI) or clinical follow-up warranted for comprehensive assessment.*",0,0.189944134,0.109090909,0.42317915,0.92,0.75,1,,0.4,0.294972067,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 223,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5418,7 +5418,7 @@ Multiphase contrast-enhanced CT chest (axial, coronal reconstructions).
 
 ---
 **Radiologist Signature:** [Printed]
-**Date of Report:** 2026-08-01",0,0.136546185,0,0.304108818,0.88,0.2,1,0,0.0682730925,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Report:** 2026-08-01",0,0.136546185,0,0.304108818,0.88,0.2,1,,0,0.0682730925,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 224,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5468,7 +5468,7 @@ Left lung fields thick fibrotic bands in the upper zone with cavitary changes su
 ---
 **Final Interpretation:** High probability of **left upper lobe infiltrative/granulomatous disease**, consistent with chronic TB or related infective changes. Additional infectious workup recommended.
 
-**Follow-Up:** Repeat imaging in 3–6 months if clinical progression warranted.",0,0.164794007,0.112359551,0.463681534,0.82,0.66,0.5714,0.4,0.2823970035,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-Up:** Repeat imaging in 3–6 months if clinical progression warranted.",0,0.164794007,0.112359551,0.463681534,0.82,0.66,0.5714,,0.4,0.2823970035,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 225,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5503,7 +5503,7 @@ cardiomegaly apex of heart shifted down and outside suggestive of left ventricle
 2. **Clinical Follow-Up**: Correlate with patient history, symptoms, and laboratory findings to guide management.
 
 ---
-*End of Report*",0,0.18705036,0.06779661,0.551634565,0.84,0.88,0.8,0.142857143,0.1649537515,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report*",0,0.18705036,0.06779661,0.551634565,0.84,0.88,0.8,,0.142857143,0.1649537515,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 226,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5547,7 +5547,7 @@ The examination is **unremarkable**. No clinically significant abnormalities are
 **Final Review:** For clinical correlation with patient history/symptoms, consider follow-up if indicated by clinical context.
 
 ---
-*Prepared by Radiologic Assistant – Follow institutional reporting protocols.*",0,0.084848485,0,0.377135673,0.95,0.95,1,0.142857143,0.113852814,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Prepared by Radiologic Assistant – Follow institutional reporting protocols.*",0,0.084848485,0,0.377135673,0.95,0.95,1,,0.142857143,0.113852814,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 227,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5590,7 +5590,7 @@ elevation of the left hemidiaphragm increased opacity over the left hemithorax, 
 
 ---
 **Reporting Radiologist:** [Your Name]
-*Date:* **2026-08-01**",0,0.224299065,0.170212766,0.466192978,0.7,0.76,0.4074,0.166666667,0.19548286599999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Date:* **2026-08-01**",0,0.224299065,0.170212766,0.466192978,0.7,0.76,0.4074,,0.166666667,0.19548286599999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 228,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5648,7 +5648,7 @@ Note: note is made of right sided pleural thickening.
 
 ---
 **End of Report**
-(For completeness, correlate with clinical findings and patient history.)",0,0.229299363,0.162962963,0.618444617,0.75,0.71,0.6667,0.2,0.21464968150000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+(For completeness, correlate with clinical findings and patient history.)",0,0.229299363,0.162962963,0.618444617,0.75,0.71,0.6667,,0.2,0.21464968150000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 229,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5700,7 +5700,7 @@ reticulonodular opacities in bilateral lung fields predominantly in lower zones,
 
 ---
 **Reporting Radiologist:** [Name/Designation]
-**Date Generated:** 2026-08-01",0,0.170731707,0.158415842,0.479520829,0.9,1,0.8571,0,0.0853658535,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date Generated:** 2026-08-01",0,0.170731707,0.158415842,0.479520829,0.9,1,0.8571,,0,0.0853658535,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 230,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5729,7 +5729,7 @@ The chest radiograph demonstrates notable findings including **bulky hila bilate
 A follow-up with a **CT chest correlation** is advised to better evaluate the extent and nature of the observed abnormalities.
 
 **Impression:**
-Suggestive of an ongoing systemic process involving the lungs and hilar lymph nodes, warranting further evaluation with imaging studies such as a CT scan.",0,0.186335404,0.076923077,0.454073773,0.95,1,0.5,0.4,0.29316770200000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Suggestive of an ongoing systemic process involving the lungs and hilar lymph nodes, warranting further evaluation with imaging studies such as a CT scan.",0,0.186335404,0.076923077,0.454073773,0.95,1,0.5,,0.4,0.29316770200000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 231,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5773,7 +5773,7 @@ Note is made of **left apical pleural thickening.**
 2. **Sputum AFB/Potassium Citrate staining** for mycobacterial confirmation if infectious etiology suspected.
 
 ---
-*Final note: Additional clinical correlation and laboratory studies recommended.*",0,0.217573222,0.134615385,0.572784245,0.9,0.8,0.8889,0.375,0.296286611,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Final note: Additional clinical correlation and laboratory studies recommended.*",0,0.217573222,0.134615385,0.572784245,0.9,0.8,0.8889,,0.375,0.296286611,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 232,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5829,7 +5829,7 @@ Bilateral apical pleural thickening is observed, likely **tubercular** in etiolo
 **Radiologist's Signature:**
 [Name/ID]
 
-**End of Report.**",0,0.184738956,0.179487179,0.606368663,0.9,0.63,1,0.166666667,0.1757028115,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report.**",0,0.184738956,0.179487179,0.606368663,0.9,0.63,1,,0.166666667,0.1757028115,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 233,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5880,7 +5880,7 @@ Further clinical correlation advised pending investigations. Return for follow-u
 [Signature]
 [Institution Name]
 ---
-*Note: Medical interpretation is based on provided keywords; additional imaging/clinical data may alter findings.*",0,0.215277778,0.172043011,0.605261102,1,1,1,0.2,0.207638889,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Medical interpretation is based on provided keywords; additional imaging/clinical data may alter findings.*",0,0.215277778,0.172043011,0.605261102,1,1,1,,0.2,0.207638889,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 234,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5918,7 +5918,7 @@ Given the imaging findings, a follow-up with **computed tomography (CT)** is war
 **Follow-Up:** Review with referring clinician to discuss next steps.
 
 ---
-**[End of Report]**",0,0.219298246,0.052631579,0.486502852,0.92,0.88,1,0.125,0.17214912300000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[End of Report]**",0,0.219298246,0.052631579,0.486502852,0.92,0.88,1,,0.125,0.17214912300000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 235,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -5953,7 +5953,7 @@ Potentially indicative of a **massive hydropneumothorax**, characterized by the 
 **Recommendation:** Recommend correlation with computed tomography (CT) imaging for further characterization and clarification.
 
 **Final Assessment:**
-Pending additional imaging studies.",0,0.286885246,0.098765432,0.517811661,1,1,0.9375,0.428571429,0.3577283375,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Pending additional imaging studies.",0,0.286885246,0.098765432,0.517811661,1,1,0.9375,,0.428571429,0.3577283375,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 236,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6008,7 +6008,7 @@ The imaging findings are consistent with **enlargement of the pulmonary trunk an
 ---
 **Follow-Up:**
 - Clinical correlation with symptoms/functional status.
-- Consider stress testing or advanced imaging to assess downstream vessels if indicated.",0,0.228782288,0.164383562,0.56839741,0.9,0.11,0.6667,1,0.6143911440000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+- Consider stress testing or advanced imaging to assess downstream vessels if indicated.",0,0.228782288,0.164383562,0.56839741,0.9,0.11,0.6667,,1,0.6143911440000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 237,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6037,7 +6037,7 @@ The bilateral domes of the diaphragm appear normal. However, there is an air sha
 
 ---
 **Conclusion:**
-Hollow viscus perforation suspected on the right side with air under the hemidiaphragm. Further clinical correlation and imaging evaluation recommended.",0,0.285714286,0.4,0.556737487,0.93,1,1,0.285714286,0.285714286,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Hollow viscus perforation suspected on the right side with air under the hemidiaphragm. Further clinical correlation and imaging evaluation recommended.",0,0.285714286,0.4,0.556737487,0.93,1,1,,0.285714286,0.285714286,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 238,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6078,7 +6078,7 @@ Standard frontal chest radiograph performed in upright position. Appropriate pos
 The study demonstrates findings suggestive of a left-sided mediastinal mass effect, warranting further cross-sectional imaging (CT correlation).
 
 ---
-*Note: Findings may require correlation with clinical presentation.*",0,0.155844156,0.076923077,0.541567267,0.88,0.71,0.3667,0.2,0.177922078,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Findings may require correlation with clinical presentation.*",0,0.155844156,0.076923077,0.541567267,0.88,0.71,0.3667,,0.2,0.177922078,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 239,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6132,7 +6132,7 @@ trachea is deviated towards right side, air space opacity in right upper zone wi
 Further evaluation with CT angiography or bronchoscopy may be required to determine etiology.
 
 **Reported by:** [Your Name]
-**Department of Radiology**",0,0.285714286,0.155555556,0.584983739,0.88,0.75,0.8333,0.333333333,0.3095238095,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department of Radiology**",0,0.285714286,0.155555556,0.584983739,0.88,0.75,0.8333,,0.333333333,0.3095238095,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 240,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6174,7 +6174,7 @@ The chest radiograph reveals **homogenous air space opacity in the left upper zo
 
 ---
 *Report prepared by [Radiology Assistant].*
-[Signature placeholder]",0,0.225108225,0.054054054,0.528623536,0.93,1,1,0.25,0.2375541125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Signature placeholder]",0,0.225108225,0.054054054,0.528623536,0.93,1,1,,0.25,0.2375541125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 241,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6237,7 +6237,7 @@ right cp angle obscured, likely due to breast shadow fluffy air space opacity no
 [Date: 2026-08-**XX**]
 
 ---
-*Note: This report reflects initial observations. Detailed interpretation requires correlation with patient history and investigations.*",0,0.160305344,0.162790698,0.517975479,0.9,0,1,0.142857143,0.1515812435,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: This report reflects initial observations. Detailed interpretation requires correlation with patient history and investigations.*",0,0.160305344,0.162790698,0.517975479,0.9,0,1,,0.142857143,0.1515812435,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 242,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6286,7 +6286,7 @@ Pleural effusions are present bilaterally, warranting appropriate management as 
 [Institution Name]
 
 ---
-*Note: Any deviations from typical anatomy or pathology should be confirmed with further imaging studies.*",0,0.162162162,0.188679245,0.439698392,0.95,1,1,0.285714286,0.223938224,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Any deviations from typical anatomy or pathology should be confirmed with further imaging studies.*",0,0.162162162,0.188679245,0.439698392,0.95,1,1,,0.285714286,0.223938224,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 243,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6324,7 +6324,7 @@ left lower lung field shows radio-opaque linear bands suggestive of left lung ba
 ---
 **Interpretation:** Left lower lobe atelectasis is consistent with acute airway obstruction, post-surgical alteration, or congenital lobar emphysema. Further clinical correlation and imaging follow-up recommended to determine etiology.
 
-**Endorsement/Verification:** [Radiologist Signature]",0,0.210526316,0.119402985,0.287290823,0.85,0.88,0.6667,0.125,0.167763158,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Endorsement/Verification:** [Radiologist Signature]",0,0.210526316,0.119402985,0.287290823,0.85,0.88,0.6667,,0.125,0.167763158,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 244,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6373,7 +6373,7 @@ The left lung field demonstrates a notable radiopacity that obscures the normal 
 Left lingular consolidation is noted on the CXR. Further clinical correlation and additional imaging studies are recommended for definitive diagnosis.
 
 **Radiologist:** [Your Name]
-**Facility:** [Location]",0,0.165048544,0.231884058,0.340335644,0.9,0.73,0.6667,0.125,0.145024272,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Facility:** [Location]",0,0.165048544,0.231884058,0.340335644,0.9,0.73,0.6667,,0.125,0.145024272,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 245,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6409,7 +6409,7 @@ Likely represents a **posterior mediastinal mass** in the right lung region. Fur
 
 ---
 **Reporting Physician:** [Insert Name]
-**Service:** [Insert Department]",0,0.258064516,0.216216216,0.539273654,0.9,0.88,1,0.142857143,0.2004608295,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Service:** [Insert Department]",0,0.258064516,0.216216216,0.539273654,0.9,0.88,1,,0.142857143,0.2004608295,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 246,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6461,7 +6461,7 @@ left cp angle blunted with fluid tracking along the left lateral wall, left apic
 [Institution Name] | [Date: 2026-08-01]
 
 ---
-*End of report.*",0,0.194945848,0.168224299,0.451732444,0.7,0.63,0.3333,0.111111111,0.1530284795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of report.*",0,0.194945848,0.168224299,0.451732444,0.7,0.63,0.3333,,0.111111111,0.1530284795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 247,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6488,7 +6488,7 @@ The cardiac silhouette exhibits notable enlargement, with a **cardiac troponin r
 **Recommendations:**
 Immediate correlation with an **echocardiogram (ECHO)** is advised for detailed assessment of cardiac function and structural abnormalities.
 
-**End Report.**",0,0.285714286,0.169491525,0.656463684,0.92,0.95,1,0.333333333,0.3095238095,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End Report.**",0,0.285714286,0.169491525,0.656463684,0.92,0.95,1,,0.333333333,0.3095238095,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 248,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6528,7 +6528,7 @@ The right clavicle demonstrates a cortical breach at the junction of its middle 
 **Notes:**
 No additional findings were identified within the scope of this examination.
 *Report prepared by [Assistant] Radiology Reporting Platform*
-[Date: 2026-08-01]",0,0.172972973,0.140350877,0.362043898,1,0.88,1,0.142857143,0.157915058,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Date: 2026-08-01]",0,0.172972973,0.140350877,0.362043898,1,0.88,1,,0.142857143,0.157915058,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 249,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6583,7 +6583,7 @@ Repeat chest X-ray or CT scan if clinical status changes.
 [Date: 2026-08-01]
 
 ---
-*Note: Further evaluation recommended by attending physician.*",0,0.169491525,0.125,0.416172279,0.9,0,0.3333,0.2,0.18474576250000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further evaluation recommended by attending physician.*",0,0.169491525,0.125,0.416172279,0.9,0,0.3333,,0.2,0.18474576250000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 250,CXR R1,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6615,7 +6615,7 @@ bilateral domes of the diaphragm appear flattened, bilateral visualised lung fie
 Diffuse bilateral lung fields consistent with chronic obstructive pulmonary disease (COPD), emphysema, and hyperinflation. Recommend further evaluation with CT imaging to quantify volume loss, assess for bullae/cystic lesions, and evaluate for complications.
 
 ---
-**End of Report**",0,0.202898551,0.031746032,0.554381861,0.72,0.71,0.2778,0.428571429,0.31573499,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**End of Report**",0,0.202898551,0.031746032,0.554381861,0.72,0.71,0.2778,,0.428571429,0.31573499,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 271,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6671,7 +6671,7 @@ radio-dense opacity seen in the right upper zone with a bulky right hilum, golde
 Upper lobe collapse in the right upper zone with a bulky hilar mass is highly suggestive of a neoplastic process. Confirmatory imaging and biopsy are advised.
 
 **Reviewed by:** [Your Name/Department]
-**Date:** [Insert Date]",0,0.195488722,0.252873563,0.616242975,0.85,0.7,0.4444,0.375,0.285244361,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** [Insert Date]",0,0.195488722,0.252873563,0.616242975,0.85,0.7,0.4444,,0.375,0.285244361,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 272,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6698,7 +6698,7 @@ The chest radiograph demonstrates **widening of the aortic contour**, raising su
 **Differential Considerations:** Other causes of aortic silhouette widening (e.g., severe atherosclerosis) are considered but require advanced imaging for confirmation.
 
 **Recommendation:**
-Referral for **CT angiography** for definitive work-up, pending patient eligibility and clearance. Follow-up radiologic evaluation recommended to monitor for progression or development of complications.",0,0.15483871,0.121212121,0.512567295,1,0.9,0.6667,1,0.577419355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Referral for **CT angiography** for definitive work-up, pending patient eligibility and clearance. Follow-up radiologic evaluation recommended to monitor for progression or development of complications.",0,0.15483871,0.121212121,0.512567295,1,0.9,0.6667,,1,0.577419355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 273,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6730,7 +6730,7 @@ Egg-shell calcification seen in the right upper zone, suggestive of silicosis","
 Calcified parenchymal changes consistent with **silicosis**, likely secondary to occupational or environmental silica exposure.
 
 ---
-*Note: Further clinical correlation recommended with patient history and pulmonary function evaluation.*",0,0.161073826,0.036363636,0.520152329,0.8,0.8,0.6667,1,0.580536913,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further clinical correlation recommended with patient history and pulmonary function evaluation.*",0,0.161073826,0.036363636,0.520152329,0.8,0.8,0.6667,,1,0.580536913,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 274,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6782,7 +6782,7 @@ right lung appears collapsed, with a hyper-translucent right lung field zones, a
 [Clinical assessment: Consider monitoring respiratory status, review history for trauma/surgical intervention.]
 
 ---
-*Note: Confirm with patient history/relevant clinical context.*",0,0.162895928,0.092307692,0.562419492,0.88,0.95,0.875,0.333333333,0.2481146305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Confirm with patient history/relevant clinical context.*",0,0.162895928,0.092307692,0.562419492,0.88,0.95,0.875,,0.333333333,0.2481146305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 275,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6822,7 +6822,7 @@ Consider additional studies such as echocardiography to evaluate right ventricul
 Patient to be monitored closely for clinical signs of worsening respiratory or cardiac status. Further diagnostic evaluation warranted per referring physician's recommendations.
 
 ---
-*Report prepared by a seasoned radiology reporting assistant.*",0,0.087719298,0.025641026,0.463309033,0.85,0.14,1,0,0.043859649,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report prepared by a seasoned radiology reporting assistant.*",0,0.087719298,0.025641026,0.463309033,0.85,0.14,1,,0,0.043859649,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 276,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6863,7 +6863,7 @@ Bilateral hila appear bulky on the current chest radiographs.
 **Technical Note:**
 [Modality/Viewer Details]: [Insert, e.g., PACS/Fluoroscopic]
 **Reporting Physician:** [Name], MD
-**Radiology Department:** [Location]",0,0.120300752,0.171428571,0.419759124,0.95,1,1,0.142857143,0.1315789475,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Radiology Department:** [Location]",0,0.120300752,0.171428571,0.419759124,0.95,1,1,,0.142857143,0.1315789475,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 277,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6910,7 +6910,7 @@ left middle zone and lower zones show multiple air space opacities likely infect
 Diffuse air-space opacities in left middle and lower zones, suggestive of an infective/inflammatory process. Further workup recommended (e.g., clinical correlation, sputum/PCR testing). Follow-up imaging suggested if progression/decompensation occurs.
 
 **Provider:** [Your Name], RAdT
-*Department:* Diagnostic Radiology – Chest Section",0,0.179775281,0.265060241,0.414428773,0.85,0.45,0.5,0.142857143,0.16131621200000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Department:* Diagnostic Radiology – Chest Section",0,0.179775281,0.265060241,0.414428773,0.85,0.45,0.5,,0.142857143,0.16131621200000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 278,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6947,7 +6947,7 @@ Presence of subcutaneous emphysema on the right thorax, warranting clinical corr
 
 *[Provider signature/date]*
 [Specialty Radiologist Name]
-[Institution]",0,0.226804124,0.301369863,0.543036326,0.98,1,1,0.125,0.175902062,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Institution]",0,0.226804124,0.301369863,0.543036326,0.98,1,1,,0.125,0.175902062,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 279,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -6980,7 +6980,7 @@ A well-defined radio-opacity is visible in the **right upper zone**, extending b
 **Recommendations:**
 For further characterization and localization, **contrast-enhanced CT of the chest is advised**.
 
-**Follow-up:** Routine review pending additional imaging studies.",0,0.285714286,0.129032258,0.533385616,0.9,0.8,1,0.142857143,0.2142857145,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Routine review pending additional imaging studies.",0,0.285714286,0.129032258,0.533385616,0.9,0.8,1,,0.142857143,0.2142857145,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 280,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7015,7 +7015,7 @@ Given these findings, further evaluation with a **contrast-enhanced computed tom
 
 ---
 **Final Endorsement:** [Radiologist's Signature/Name]
-**Department:** [Radiology Department]",0,0.259067358,0.177777778,0.637265336,0.94,1,0.75,0.142857143,0.2009622505,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** [Radiology Department]",0,0.259067358,0.177777778,0.637265336,0.94,1,0.75,,0.142857143,0.2009622505,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 281,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7046,7 +7046,7 @@ Multiple cortical breeches are identified along the **4th through 8th ribs**, ra
 - Traumatic flail chest
 
 ---
-**Conclusion:** Further clinical correlation and advanced imaging recommended as needed.",0,0.195488722,0.127659574,0.507532721,0.92,0.78,1,0.142857143,0.16917293249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Conclusion:** Further clinical correlation and advanced imaging recommended as needed.",0,0.195488722,0.127659574,0.507532721,0.92,0.78,1,,0.142857143,0.16917293249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 282,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7105,7 +7105,7 @@ The findings are **suggestive** of:
 **Date:** 2026-08-01
 
 ---
-*Disclaimer: This report provides preliminary findings which require clinical correlation.*",0,0.223048327,0.166666667,0.584852918,0.9,0.78,0.6667,0.25,0.2365241635,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Disclaimer: This report provides preliminary findings which require clinical correlation.*",0,0.223048327,0.166666667,0.584852918,0.9,0.78,0.6667,,0.25,0.2365241635,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 283,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7140,7 +7140,7 @@ cardiac shadow appears enlarged, CTR > 50%, giving a figure of eight appearance 
 2. **Multimodal Imaging Correlation (CT/MR):** Further anatomical detail with contrast-enhanced CT or cardiac MRI for precise assessment of pulmonary venous return and associated abnormalities.
 
 **Final Impression:**
-Evidence suggestive of a congenital cardiac anomaly requiring further diagnostic evaluation. Patient should promptly undergo echocardiographic and cross-sectional imaging correlation.",0,0.2265625,0.23255814,0.443512059,0.85,0.88,0.7222,1,0.61328125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Evidence suggestive of a congenital cardiac anomaly requiring further diagnostic evaluation. Patient should promptly undergo echocardiographic and cross-sectional imaging correlation.",0,0.2265625,0.23255814,0.443512059,0.85,0.88,0.7222,,1,0.61328125,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 284,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7173,7 +7173,7 @@ The combination of a globular cardiac shape and abnormal position with reduced p
 - **Correlation with transthoracic echocardiography (TTE)** to provide functional assessment.
 - **Advanced imaging (CT or MRI)** if further anatomical detail is needed.
 
-**Additional Notes:** No immediate acute abnormalities. Monitor as clinically indicated.",0,0.165680473,0.125,0.547434766,0.75,0.95,0.2083,0.285714286,0.2256973795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Additional Notes:** No immediate acute abnormalities. Monitor as clinically indicated.",0,0.165680473,0.125,0.547434766,0.75,0.95,0.2083,,0.285714286,0.2256973795,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 285,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7216,7 +7216,7 @@ The chest radiograph demonstrates symmetrical **notching along the inferior bord
 Clinical suspicion of coarctation of the aorta exists based on radiologic findings. Recommend further diagnostic investigation as outlined above. Follow-up with a pediatric cardiologist if applicable.
 
 ---
-*End Report.*",0,0.200873362,0.06779661,0.562825697,0.94,0.83,0.875,0.3,0.250436681,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End Report.*",0,0.200873362,0.06779661,0.562825697,0.94,0.83,0.875,,0.3,0.250436681,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 286,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7253,7 +7253,7 @@ Right lung field demonstrates a well-defined, round radiopacity in the mid to lo
 A well-defined round lung lesion with characteristic calcifications in the right middle zone consistent with a **hamartoma**. Further evaluation, including CT or MRI if indicated, recommended for definitive characterization.
 
 **[Reporting Radiologist]**
-[Specialty/Date: 2026-08-01]",0,0.186813187,0.115384615,0.621590953,0.94,0.78,1,0.666666667,0.42673992699999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Specialty/Date: 2026-08-01]",0,0.186813187,0.115384615,0.621590953,0.94,0.78,1,,0.666666667,0.42673992699999996,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 287,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7293,7 +7293,7 @@ The combination of cavitary changes with these imaging characteristics may be su
 Moderate concern for **left upper lobe fungal ball** with cavitatory lesion and air crescent sign, requiring clinical correlation and further evaluation.
 
 **Radiologist:** [Insert Name]
-**Location:** [Insert Clinic/Hospital]",0,0.189655172,0.105263158,0.544837444,0.94,0.65,0.7083,1,0.594827586,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Location:** [Insert Clinic/Hospital]",0,0.189655172,0.105263158,0.544837444,0.94,0.65,0.7083,,1,0.594827586,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 288,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7329,7 +7329,7 @@ Multiple well-defined, rounded nodules are present in both lung fields, distribu
 
 **Final Classification:** Findings indeterminate for primary diagnosis; repeat evaluation pending clinical context.
 ---
-*Note: Additional details such as size (e.g., 5–8 mm), location, or enhancement characteristics may inform further investigation.*",0,0.12195122,0.145454545,0.474277174,0.85,0.49,0,0.125,0.12347561,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Additional details such as size (e.g., 5–8 mm), location, or enhancement characteristics may inform further investigation.*",0,0.12195122,0.145454545,0.474277174,0.85,0.49,0,,0.125,0.12347561,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 289,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7387,7 +7387,7 @@ The chest X-ray reveals **pneumo-mediastinum**, evidenced by air density in medi
 
 ---
 **Report Prepared By:** [Your Name/Department]
-**Date of Finalization:** 2026-08-01",0,0.152091255,0.086021505,0.502853359,0.94,0.6,1,0.166666667,0.15937896099999999,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Finalization:** 2026-08-01",0,0.152091255,0.086021505,0.502853359,0.94,0.6,1,,0.166666667,0.15937896099999999,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 290,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7424,7 +7424,7 @@ The presence of bilateral perihilar alveolar opacities, along with an enlarged c
 **Additional Notes:** [If applicable—e.g., clinical context for further assessment.]
 
 **Reporting Radiologist:** [Your Name/Designation]
-**Date of Finalization:** [Insert Date]",0,0.284023669,0.258064516,0.527006854,0.95,1,1,0.5,0.3920118345,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date of Finalization:** [Insert Date]",0,0.284023669,0.258064516,0.527006854,0.95,1,1,,0.5,0.3920118345,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 291,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7457,7 +7457,7 @@ The findings are concerning for infectious etiologies such as bacterial pneumoni
 **Follow-up:** Consider repeat imaging if clinical progression is noted.
 
 ---
-*End of report.*",0,0.266666667,0.040816327,0.588520044,0.9,0.65,0.875,0.333333333,0.30000000000000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of report.*",0,0.266666667,0.040816327,0.588520044,0.9,0.65,0.875,,0.333333333,0.30000000000000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 292,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7494,7 +7494,7 @@ Patchy, bilateral opacities are observed in the lower and middle zones of both l
 **Final Recommendation:** Administer empiric antimicrobials based on clinical assessment pending microbiological confirmation.
 
 ---
-[End of Report]",0,0.182857143,0.177777778,0.569240053,0.92,1,1,0.125,0.1539285715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[End of Report]",0,0.182857143,0.177777778,0.569240053,0.92,1,1,,0.125,0.1539285715,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 293,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7544,7 +7544,7 @@ No overt signs of pneumothorax, massive pleural effusion, or large mass lesions 
 The imaging findings of **bilateral reticulonodular opacities** raise concern for an interstitial pneumonia process. Further clinical correlation and diagnostic workup are recommended. Follow-up studies may include high-resolution CT chest or lung function tests as needed.
 
 [Imaging Institution Name]
-[Signature]",0,0.19895288,0.111111111,0.524232015,0.9,0.95,1,0.166666667,0.1828097735,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Signature]",0,0.19895288,0.111111111,0.524232015,0.9,0.95,1,,0.166666667,0.1828097735,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 294,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7579,7 +7579,7 @@ Correlation with **Computed Tomography Pulmonary Angiography (CTPA)** is advised
 **Reporting Radiologist:** [Name]
 **Department of Radiology**
 *[Institution Name]*
-**[Signature if applicable]**",0,0.269230769,0.095238095,0.521441604,0.9,1,1,0.25,0.2596153845,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[Signature if applicable]**",0,0.269230769,0.095238095,0.521441604,0.9,1,1,,0.25,0.2596153845,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 295,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7618,7 +7618,7 @@ Apical pleural thickening is seen suggestive of **chronic pleuritis**. While fin
 **Final Assessment:** Chronic pleuritic changes, otherwise stable.
 
 ---
-*Report prepared at [current date/time]. Reviewed by: [Primary Radiologist Name]*",0,0.099099099,0.1875,0.534275406,0.8,0.65,1,0.142857143,0.120978121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report prepared at [current date/time]. Reviewed by: [Primary Radiologist Name]*",0,0.099099099,0.1875,0.534275406,0.8,0.65,1,,0.142857143,0.120978121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 296,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7661,7 +7661,7 @@ a pleura based mass is seen along the right lateral chest wall compressing the a
 The imaging suggests a right-sided pleural-based mass requiring targeted assessment to evaluate for malignancy, infection, or other pathology. Immediate correlation with advanced cross-sectional imaging is advised.
 
 *Prepared by: [Your Radiology Reporting Assistant System]*
-*Date: 2026-08-01*",0,0.216216216,0.3,0.457119831,0.88,0.76,0,0.125,0.17060810799999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Date: 2026-08-01*",0,0.216216216,0.3,0.457119831,0.88,0.76,0,,0.125,0.17060810799999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 297,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7719,7 +7719,7 @@ Review by a senior radiologist or thoracic specialist recommended for further ev
 **Authorized by:** [Radiology Department/Service]
 
 ---
-*[End of Report]*",0,0.222222222,0.257142857,0.594194521,0.9,0.95,0.8333,0.25,0.23611111099999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[End of Report]*",0,0.222222222,0.257142857,0.594194521,0.9,0.95,0.8333,,0.25,0.23611111099999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 298,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7762,7 +7762,7 @@ bronchial walls in bilateral lower zones appear thickened giving a tram-track ap
 ---
 **Report Generated by:**
 [Your Name/Designation]
-[Facility Name]",0,0.14507772,0.098360656,0.546366286,0.9,0.95,1,0.285714286,0.215396003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Facility Name]",0,0.14507772,0.098360656,0.546366286,0.9,0.95,1,,0.285714286,0.215396003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 299,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7795,7 +7795,7 @@ Suggestive findings of **air trapping**, potentially due to **foreign body aspir
 
 ---
 **Interpreted by:** [Your Name/Designation]
-**Date:** 2026-08-01",0,0.291139241,0.125,0.477948951,0.7,0.88,0.8333,0.5,0.3955696205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.291139241,0.125,0.477948951,0.7,0.88,0.8333,,0.5,0.3955696205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 300,CXR R2,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7829,7 +7829,7 @@ Benign appearance without evidence of significant pleural effusion on this exami
 
 ---
 **Reported by:** [Your Name/Designation]
-[Date: 2026-08-01]",0,0.215189873,0.113207547,0.346345806,1,0.76,1,0.142857143,0.179023508,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Date: 2026-08-01]",0,0.215189873,0.113207547,0.346345806,1,0.76,1,,0.142857143,0.179023508,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 321,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7865,7 +7865,7 @@ No previous studies available for direct comparison; bifid right 6th rib noted i
 Incidental bony variant: Right 6th rib bifid. No evidence of pathology related to this finding.
 
 ---
-*Note: For further evaluation, consider correlation with clinical findings and/or additional imaging if clinically indicated.*",0,0.155844156,0.186046512,0.392200629,0.95,0.9,1,1,0.5779220780000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: For further evaluation, consider correlation with clinical findings and/or additional imaging if clinically indicated.*",0,0.155844156,0.186046512,0.392200629,0.95,0.9,1,,1,0.5779220780000001,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 322,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7902,7 +7902,7 @@ advised.","snowman appearance noted in mediastinum likely TAPVC, bilateral lungs
 
 ---
 **Interpreted by [Your Institution's Radiology Name]**
-*End of Report*",0,0.172661871,0.242424242,0.55653432,0.9,0.71,1,0.6,0.3863309355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report*",0,0.172661871,0.242424242,0.55653432,0.9,0.71,1,,0.6,0.3863309355,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 323,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7938,7 +7938,7 @@ Impression : corduroy appearance of 4th thoracic vertebra, likely vertebral hema
 
 ---
 *End of Report*
-*(Note: Any clinical correlation should follow with a specialist in musculoskeletal radiology.)*",0,0.145251397,0.166666667,0.497851349,0.8,0.7,0,0.166666667,0.155959032,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Note: Any clinical correlation should follow with a specialist in musculoskeletal radiology.)*",0,0.145251397,0.166666667,0.497851349,0.8,0.7,0,,0.166666667,0.155959032,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 324,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7968,7 +7968,7 @@ The AP/lateral view demonstrates a congenital or post-surgical fusion at T4-T5 w
 
 ---
 **Prepared by:** Radiology Assistant
-*Next Follow-Up Indicated as Needed.*",0,0.145985401,0.052631579,0.526264132,0.7,0.5,0.1111,1,0.5729927005,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Next Follow-Up Indicated as Needed.*",0,0.145985401,0.052631579,0.526264132,0.7,0.5,0.1111,,1,0.5729927005,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 325,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -7997,7 +7997,7 @@ Further evaluation recommended as indicated by the clinical presentation and ima
 **Follow-up:** Repeat X-ray advised if clinically indicated for assessment of fracture alignment and healing progression.
 
 ---
-*End of Report*",0,0.225806452,0.357142857,0.512775923,0.95,0.95,1,0.166666667,0.1962365595,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report*",0,0.225806452,0.357142857,0.512775923,0.95,0.95,1,,0.166666667,0.1962365595,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 326,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8037,7 +8037,7 @@ Impression : left pneumothorax.","the left hemithorax appears more radiolucent c
 **Impression:** Left-sided pneumothorax with associated left hemithoracic radiolucency and underlying **left lung collapse**. Further clinical correlation and diagnostic evaluation recommended.
 
 ---
-**Follow-Up:** Consider chest CT for volumetric assessment of residual air, pleural fluid status, and exclusion of underlying pathology. Monitor patient for respiratory distress or signs of tension pneumothorax.",0,0.176470588,0.109589041,0.642516727,0.6,0.65,-0.5556,0.5,0.338235294,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-Up:** Consider chest CT for volumetric assessment of residual air, pleural fluid status, and exclusion of underlying pathology. Monitor patient for respiratory distress or signs of tension pneumothorax.",0,0.176470588,0.109589041,0.642516727,0.6,0.65,-0.5556,,0.5,0.338235294,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 327,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8075,7 +8075,7 @@ The findings are consistent with **left-sided volume loss** (likely due to pleur
 **Radiologist Name:** [Insert]
 **Final Interpretation:** [Insert if applicable]
 
-*Note: Further imaging studies warranted.*",0,0.159090909,0.272727273,0.661286359,0.9,0,0.8,0.5,0.3295454545,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further imaging studies warranted.*",0,0.159090909,0.272727273,0.661286359,0.9,0,0.8,,0.5,0.3295454545,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 328,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8126,7 +8126,7 @@ Homogeneous consolidation in the **right middle lobe** is noted on examination. 
 **[Signature/Initials]**
 [Your Name]
 Radiology Reporting Assistant
-[Institution Name]",0,0.156521739,0.339622642,0.649813565,0.9,0.95,1,0.666666667,0.411594203,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Institution Name]",0,0.156521739,0.339622642,0.649813565,0.9,0.95,1,,0.666666667,0.411594203,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 329,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8170,7 +8170,7 @@ Follow-up evaluation with serial HRCT and clinical correlation to determine etio
 
 ---
 **Final Note:** No additional abnormalities identified at this time. Document changes as noted on subsequent scans.
-**[End of Report]**",0,0.227272727,0.363636364,0.401001871,0.92,0.49,1,0.25,0.2386363635,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[End of Report]**",0,0.227272727,0.363636364,0.401001871,0.92,0.49,1,,0.25,0.2386363635,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 330,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8222,7 +8222,7 @@ Imaging follow-up suggested if clinical status worsens or alternative etiologies
 **Date of Issue:** 2026-08-01
 
 ---
-*[End of Report]*",0,0.127853881,0.246153846,0.602486947,0.9,0.76,0.5,0.25,0.1889269405,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[End of Report]*",0,0.127853881,0.246153846,0.602486947,0.9,0.76,0.5,,0.25,0.1889269405,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 331,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8249,7 +8249,7 @@ The radiologic examination of the requested area(s) demonstrates a **normal stud
 ---
 **Final Endorsement:**
 **Reported by:** [Your Name/Department]
-**Date:** 2026-08-01",0,0.073170732,0,0.068636177,1,1,1,0.25,0.161585366,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.073170732,0,0.068636177,1,1,1,,0.25,0.161585366,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 332,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8310,7 +8310,7 @@ Impression : Right lung mass with multiple left pulmonary nodules with hilar   e
 1. **PET-CT** to confirm malignant potential and distant metastasis staging.
 2. **Endobronchial Ultrasound/Transbronchial Biopsy** of the right hilar region (for lesion or nodal biopsy).
 3. **Follow-up Imaging:** Repeat HRCT in 6 weeks if clinically stable, or earlier with progression.
-4. **Consult Onc",0,0.126888218,0.14953271,0.527008302,0.7,0,0.3,0,0.063444109,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+4. **Consult Onc",0,0.126888218,0.14953271,0.527008302,0.7,0,0.3,,0,0.063444109,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 333,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8349,7 +8349,7 @@ No previous studies available for comparison. No acute pneumothorax or significa
 ---
 **Report Prepared By:**
 *Radiology Reporting Assistant*
-*(Date: 2026-08-01)*",0,0.215568862,0.2,0.524216836,0.9,0.9,1,0.25,0.232784431,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Date: 2026-08-01)*",0,0.215568862,0.2,0.524216836,0.9,0.9,1,,0.25,0.232784431,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 334,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8397,7 +8397,7 @@ Impression : Right pleural effusion with rib fracture .","homogeneous opacificat
 Right-sided pleural effusion with superimposed lower zone lung opacity. Evidence of right-side rib fractures.
 
 ---
-*End of report.*",0,0.299465241,0.337349398,0.68348589,0.86,0.88,0.6667,0.25,0.2747326205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of report.*",0,0.299465241,0.337349398,0.68348589,0.86,0.88,0.6667,,0.25,0.2747326205,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 335,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8445,7 +8445,7 @@ Impression : Bilateral lobulated hilar enlargement, likely lymphadenopathy. Sarc
 Radiology Assistant
 
 ---
-**Note:** Detailed follow-up and correlation with clinical findings are advised.",0,0.111111111,0.151515152,0.594892783,0.7,0.05,0.6111,1,0.5555555555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Note:** Detailed follow-up and correlation with clinical findings are advised.",0,0.111111111,0.151515152,0.594892783,0.7,0.05,0.6111,,1,0.5555555555,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 336,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8513,7 +8513,7 @@ No artifacts or motion blurring noted. Images acquired with optimized centering 
 ---
 **Final Classification:**
 - **A08.40x – Miliary tuberculosis** *(likely, pending microbiological confirmation)*
-- **Other:** Metast",0,0.103225806,0.252631579,0.585248562,0.85,0.29,1,1,0.551612903,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+- **Other:** Metast",0,0.103225806,0.252631579,0.585248562,0.85,0.29,1,,1,0.551612903,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 337,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8556,7 +8556,7 @@ Impression : Bilateral patchy reticulo nodular opacities with a left upper lobe 
 - Consider sputum/AFB culture, PCR for *Mycobacterium tuberculosis*, and serology if needed.
 
 ---
-**Follow-up:** Repeat imaging and clinical evaluation as indicated. Counsel patient regarding differential diagnosis implications.",0,0.143589744,0.03125,0.530421193,0.9,0.9,0.8333,0.4,0.271794872,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** Repeat imaging and clinical evaluation as indicated. Counsel patient regarding differential diagnosis implications.",0,0.143589744,0.03125,0.530421193,0.9,0.9,0.8333,,0.4,0.271794872,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 338,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8618,7 +8618,7 @@ The chest X-ray demonstrates a significant dextrocardia with left-to-right rotat
 [Institution Affiliation]
 
 ---
-*Note: Further imaging studies (ECG, CT, MRI) may be required for comprehensive assessment.*",0,0.131868132,0.084507042,0.539140434,0.55,0.73,0,0.333333333,0.23260073250000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further imaging studies (ECG, CT, MRI) may be required for comprehensive assessment.*",0,0.131868132,0.084507042,0.539140434,0.55,0.73,0,,0.333333333,0.23260073250000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 339,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8658,7 +8658,7 @@ Referral for infectious disease evaluation if needed; consider repeat imaging or
 
 ---
 **Reported by:** [Assistant/Physician]
-**Date:** 2026-08-01",0,0.160427807,0.193548387,0.548412996,0.7,0.26,-0.2,0.25,0.20521390350000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.160427807,0.193548387,0.548412996,0.7,0.26,-0.2,,0.25,0.20521390350000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 340,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8694,7 +8694,7 @@ The right hemithorax demonstrates a markedly increased radiolucency relative to 
 Immediate referral to emergency department for **needle thoracotomy decompression** pending clinical assessment. Follow-up imaging (CT chest) if stability permits to confirm diagnosis and exclude complications.
 
 ---
-*Report prepared by a seasoned radiology reporting assistant.*",0,0.153846154,0.157894737,0.518232847,0.65,0.6,0.4762,0.6,0.376923077,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Report prepared by a seasoned radiology reporting assistant.*",0,0.153846154,0.157894737,0.518232847,0.65,0.6,0.4762,,0.6,0.376923077,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 341,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8739,7 +8739,7 @@ Assessing the abdomen reveals no acute abnormalities. Notably observed are **lef
 ### **Impression:**
 No acute abnormality detected. Bifid left ribs 3 and 4 are noted as an incidental finding, likely congenital in nature.
 
-**Follow-up:** None indicated unless further clinical correlation is needed.",0,0.132075472,0,0.507753844,0.85,0.7,1,1,0.566037736,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Follow-up:** None indicated unless further clinical correlation is needed.",0,0.132075472,0,0.507753844,0.85,0.7,1,,1,0.566037736,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 342,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8778,7 +8778,7 @@ Further findings include **obliteration of the ipsilateral costophrenic angle**,
 
 ---
 *End of Report*
-*(Radiologist review pending based on clinical context.)*",0,0.1875,0.185185185,0.586935757,0.9,0.7,0.25,0.75,0.46875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Radiologist review pending based on clinical context.)*",0,0.1875,0.185185185,0.586935757,0.9,0.7,0.25,,0.75,0.46875,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 343,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8829,7 +8829,7 @@ Bilateral diffuse reticular opacities concerning for **fibrosis**. Further clini
 *(End of report – Respect confidentiality and patient data)*
 
 ---
-**Disclaimer:** This is a template for educational/referral purposes. Always correlate with clinical findings and consult the referring clinician for tailored follow-up.",0,0.114695341,0.186666667,0.591804032,0.65,0.08,0,0.2,0.1573476705,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Disclaimer:** This is a template for educational/referral purposes. Always correlate with clinical findings and consult the referring clinician for tailored follow-up.",0,0.114695341,0.186666667,0.591804032,0.65,0.08,0,,0.2,0.1573476705,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 344,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8866,7 +8866,7 @@ The right lower lobe demonstrates a **cavitary lesion with an air-fluid level**,
 - Consider imaging follow-up if clinically indicated.
 ---
 
-*Note: Additional modalities (CT/MRI) may be required for detailed characterization.*",0,0.213017751,0.272727273,0.568476414,0.85,0.3,0.5,0.2,0.20650887550000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Additional modalities (CT/MRI) may be required for detailed characterization.*",0,0.213017751,0.272727273,0.568476414,0.85,0.3,0.5,,0.2,0.20650887550000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 345,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8903,7 +8903,7 @@ Impression : Free gas under the diaphragm - Pneumoperitoneum . Hollow viscus org
 
 ---
 **Reporting Radiologist:** [Name, Credentials]
-**Date:** 2026-08-01",0,0.146892655,0.046511628,0.553589233,0.82,0,0.3333,0,0.0734463275,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.146892655,0.046511628,0.553589233,0.82,0,0.3333,,0,0.0734463275,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 346,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8933,7 +8933,7 @@ The findings indicate a probable infectious/inflammatory process in the right up
 **Follow-Up:** Reassess as clinically indicated.
 
 ---
-*End of Report.*",0,0.280701754,0.27027027,0.649989784,0.85,0.7,1,0.666666667,0.4736842105,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report.*",0,0.280701754,0.27027027,0.649989784,0.85,0.7,1,,0.666666667,0.4736842105,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 347,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -8970,7 +8970,7 @@ Bilateral air tracking is identified within the mediastinum. This finding is hig
 
 ---
 *Reported by [Radiology Reporting Assistant]*
-**Note:** Confirm clinical correlation and follow-up as indicated.",0,0.137931034,0.230769231,0.574018639,0.9,0.7,1,0.333333333,0.2356321835,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Note:** Confirm clinical correlation and follow-up as indicated.",0,0.137931034,0.230769231,0.574018639,0.9,0.7,1,,0.333333333,0.2356321835,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 348,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9012,7 +9012,7 @@ Mild cardiomegaly identified on this chest radiograph; further clinical correlat
 
 **Reporting Physician:** [Signature/Name]
 **Radiology Department**
-[Clinic/Hospital Name]",0,0.134831461,0.075471698,0.550847093,0.82,0.88,-0.2,1,0.5674157305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Clinic/Hospital Name]",0,0.134831461,0.075471698,0.550847093,0.82,0.88,-0.2,,1,0.5674157305,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 349,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9054,7 +9054,7 @@ Endotracheal and nasogastric tube placements are appropriately positioned withou
 
 ---
 **Final Notes:**
-Reassess placement if clinical deterioration or persistent symptoms.",0,0.152866242,0.146341463,0.364987702,0.8,0.3,0.6667,1,0.576433121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Reassess placement if clinical deterioration or persistent symptoms.",0,0.152866242,0.146341463,0.364987702,0.8,0.3,0.6667,,1,0.576433121,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 350,CXR R3,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9087,7 +9087,7 @@ Impression : Right middle lobe collapse.","right lung shows an opacity in lower 
 
 ---
 *End of Report*
-**[Initials] / [Date]**",0,0.23255814,0.271186441,0.474246335,0.85,0.49,1,0.333333333,0.2829457365,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**[Initials] / [Date]**",0,0.23255814,0.271186441,0.474246335,0.85,0.49,1,,0.333333333,0.2829457365,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 371,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9153,7 +9153,7 @@ The pattern of **calcified pleural plaques + lower-lobe reticulonodular opacitie
 **Date:** [Insert Current Date]
 
 ---
-*Note: This report is intended for medical professionals. Interpretations should align with clinical correlation.*",0,0.164383562,0.219512195,0.674990269,0.8,0.07,0.7,0.285714286,0.22504892399999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: This report is intended for medical professionals. Interpretations should align with clinical correlation.*",0,0.164383562,0.219512195,0.674990269,0.8,0.07,0.7,,0.285714286,0.22504892399999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 372,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9191,7 +9191,7 @@ The findings are most consistent with a **large right-sided tension pneumothorax
 **Disposition:** [To be determined by physician]
 
 ---
-*Note: Confirm with clinician for additional assessment, including potential complications or interventions.*",0,0.347826087,0.178571429,0.506826804,0.96,0.6,0.8095,0.625,0.48641304350000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Confirm with clinician for additional assessment, including potential complications or interventions.*",0,0.347826087,0.178571429,0.506826804,0.96,0.6,0.8095,,0.625,0.48641304350000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 373,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9246,7 +9246,7 @@ Supine, PA and lateral views; standard contrast-enhanced computed tomography (if
 **CONCLUSION:**
 Chest imaging demonstrates features consistent with **cardiac enlargement, widened mediastinum, and hypervascular pulmonary markings**, suggestive of a **supracardiac TAPVR**. Further diagnostic studies recommended to confirm diagnosis and guide management.
 
----",0,0.196428571,0.142857143,0.536418371,0.9,0.75,0.8125,1,0.5982142855,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+---",0,0.196428571,0.142857143,0.536418371,0.9,0.75,0.8125,,1,0.5982142855,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 374,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9284,7 +9284,7 @@ The chest radiograph demonstrates bilateral cervical ribs, identified as rib-lik
 **Conclusion:** Normal for bilateral cervical ribs bilaterally. Further evaluation by a specialist recommended if clinically indicated.
 
 **[End of Report]**
-*(Minimal supplementary imaging or follow-up studies may be required depending on clinical context.)*",0,0.203821656,0.113207547,0.649099071,0.98,0.76,1,0.285714286,0.24476797099999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Minimal supplementary imaging or follow-up studies may be required depending on clinical context.)*",0,0.203821656,0.113207547,0.649099071,0.98,0.76,1,,0.285714286,0.24476797099999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 375,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9316,7 +9316,7 @@ The study demonstrates a large, **homogenous opacity** occupying the right middl
 
 There is evidence of a significant **right-sided loculated pleural effusion**, likely contributing to the observed opacity. Further radiologic and clinical evaluation recommended to determine etiology and optimal management.
 
-**Recommendation:** Complete diagnostic workup including possibly ultrasound-guided thoracentesis or computed tomography scan for further characterization. Monitor closely for response to therapeutic intervention if indicated.",0,0.321167883,0.318181818,0.505999737,0.85,1,0.75,0.25,0.2855839415,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Recommendation:** Complete diagnostic workup including possibly ultrasound-guided thoracentesis or computed tomography scan for further characterization. Monitor closely for response to therapeutic intervention if indicated.",0,0.321167883,0.318181818,0.505999737,0.85,1,0.75,,0.25,0.2855839415,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 376,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9354,7 +9354,7 @@ Normal findings, no acute pathology identified.
 ---
 **Report prepared by: [Your designation]**
 *Ministral-3-3B-Instruct-2512 Radiology Assistant*
-Mistral AI, Paris (2026)",0,0.14,0,0.347478408,1,1,1,0.25,0.195,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Mistral AI, Paris (2026)",0,0.14,0,0.347478408,1,1,1,,0.25,0.195,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 377,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9399,7 +9399,7 @@ The chest X-ray demonstrates **blunting of the right costophrenic angle**, which
 **Report Prepared By:** [Your Name/Designation]
 **Facility:** [Clinic/Hospital Name]
 
----",0,0.223776224,0.242424242,0.436325222,0.9,0.88,1,0.2,0.21188811200000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+---",0,0.223776224,0.242424242,0.436325222,0.9,0.88,1,,0.2,0.21188811200000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 378,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9436,7 +9436,7 @@ There is a thin visceral pleural line visible on the left hemithorax, demonstrat
 
 ---
 **Radiologist:** [Name]
-**Institution:** [Clinic/Hospital Name]",0,0.337837838,0.326530612,0.622517454,0.95,1,1,1,0.668918919,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Institution:** [Clinic/Hospital Name]",0,0.337837838,0.326530612,0.622517454,0.95,1,1,,1,0.668918919,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 379,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9477,7 +9477,7 @@ Visualized soft tissues and bones appear normal.
 The chest radiographs demonstrate cardiomegaly with an increased cardiothoracic ratio. There is no acute evidence of valvular dysfunction or prosthetic abnormality, but further clinical correlation and echocardiographic evaluation are recommended.
 
 ---
-**Note for referring provider:** Consider routine monitoring for progressive cardiac enlargement if this finding persists.",0,0.1625,0.03125,0.466177632,0.8,0.9,0.5,0.2,0.18125000000000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Note for referring provider:** Consider routine monitoring for progressive cardiac enlargement if this finding persists.",0,0.1625,0.03125,0.466177632,0.8,0.9,0.5,,0.2,0.18125000000000002,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 380,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9519,7 +9519,7 @@ The noted lucency beneath the right hemidiaphragm is concerning for pneumoperito
 
 ---
 **Conclusion:** Acute pneumoperitoneum with localized subdiaphragmatic air—requires urgent clinical correlation/imaging evaluation.
-*Perform as ordered.*",0,0.157068063,0.032258065,0.480191422,0.98,0.45,0.6667,1,0.5785340315,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Perform as ordered.*",0,0.157068063,0.032258065,0.480191422,0.98,0.45,0.6667,,1,0.5785340315,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 381,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9567,7 +9567,7 @@ Presence of bilateral basal/mid zone opacities on imaging suggestive of **pneumo
 [Radiologist Name]
 
 ---
-*Note: For detailed management (e.g., empiric antibiotics), confirm patient history and vital signs.*",0,0.203592814,0.2,0.411522605,0.85,0.88,0.8,0.166666667,0.1851297405,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: For detailed management (e.g., empiric antibiotics), confirm patient history and vital signs.*",0,0.203592814,0.2,0.411522605,0.85,0.88,0.8,,0.166666667,0.1851297405,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 382,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9604,7 +9604,7 @@ No other obvious acute bony, soft tissue, or lung abnormalities detected within 
 
 ---
 *Reporting Radiologist*
-*Date: 2026-08-01*",0,0.224299065,0.105263158,0.437023874,1,1,1,0.166666667,0.19548286599999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Date: 2026-08-01*",0,0.224299065,0.105263158,0.437023874,1,1,1,,0.166666667,0.19548286599999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 383,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9647,7 +9647,7 @@ Visualized soft tissues and bones appear normal.
 - **Consider further imaging evaluation**, including:
   - Thoracic CT scan to assess for underlying pathology (e.g., infection, malignancy).
   - Clinical correlation with patient history and symptoms (e.g., fever, cough, dyspnea).
-  - Pulmonary function tests or microbiological assessment if infection is suspected.",0,0.257142857,0,0.481511772,0.9,0.95,0.75,0.25,0.25357142850000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+  - Pulmonary function tests or microbiological assessment if infection is suspected.",0,0.257142857,0,0.481511772,0.9,0.95,0.75,,0.25,0.25357142850000003,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 384,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9691,7 +9691,7 @@ Further diagnostic evaluation is warranted to investigate these abnormalities, i
 *Recommend further work-up to confirm etiology.*
 
 ---
-**END OF REPORT**",0,0.213836478,0,0.229042129,0.9,0.88,0.75,0.5,0.35691823899999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**END OF REPORT**",0,0.213836478,0,0.229042129,0.9,0.88,0.75,,0.5,0.35691823899999997,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 385,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9748,7 +9748,7 @@ Consider consultation with a pulmonologist or thoracic specialist for further ev
 
 **Report Prepared By:** [Your Name/Designation]
 **[Institution Name]**
-**Date:** 2026-08-01",0,0.12,0.138888889,0.601467246,0.85,0.88,0.5,0.6,0.36,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Date:** 2026-08-01",0,0.12,0.138888889,0.601467246,0.85,0.88,0.5,,0.6,0.36,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 386,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9790,7 +9790,7 @@ No further specific abnormalities noted beyond the above findings. Follow-up as 
 
 ---
 *End of Report*
-*(Modality-specific details omitted per format request.)*",0,0.25433526,0.086956522,0.511482059,1,0.75,1,0.4,0.32716763000000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(Modality-specific details omitted per format request.)*",0,0.25433526,0.086956522,0.511482059,1,0.75,1,,0.4,0.32716763000000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 387,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9828,7 +9828,7 @@ The HRCT scan demonstrates **ill-defined nodular and patchy opacities** within t
 Further evaluation with **HRCT features consistent with TB** is recommended. Additional diagnostic workup, including microbiological studies and/or imaging-guided biopsies, should be considered for confirmation.
 
 ---
-*Reported by: [Your Name/Designation], Radiology Assistant*",0,0.281690141,0,0.501713096,0.82,0.78,1,0.285714286,0.2837022135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Reported by: [Your Name/Designation], Radiology Assistant*",0,0.281690141,0,0.501713096,0.82,0.78,1,,0.285714286,0.2837022135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 388,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9868,7 +9868,7 @@ Further diagnostic workup (including clinical assessment, sputum studies, or adv
 
 ---
 **Reporting Physician:** [Name]
-**Department:** Radiology / Chest Imaging",0,0.194805195,0.162162162,0.478513185,0.95,0.95,1,0.142857143,0.168831169,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Department:** Radiology / Chest Imaging",0,0.194805195,0.162162162,0.478513185,0.95,0.95,1,,0.142857143,0.168831169,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 389,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9906,7 +9906,7 @@ Visualized soft tissues and bones appear normal.
 Bilateral hilar lymphadenopathy is identified, exhibiting a reticulonodular pattern in both lung fields. The observed findings are concerning for sarcoidosis and require clinical correlation with laboratory studies. Further evaluation with high-resolution CT (HRCT) is suggested to provide additional anatomical details.
 
 ---
-**Conclusion:** Bilateral hilar adenopathy with diffuse bilateral reticular-nodular opacities, suggestive of a possible granulomatous condition such as sarcoidosis. Recommend further clinical correlation and consideration of HRCT for detailed assessment.",0,0.232258065,0.163265306,0.600129796,0.9,1,1,0.333333333,0.282795699,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Conclusion:** Bilateral hilar adenopathy with diffuse bilateral reticular-nodular opacities, suggestive of a possible granulomatous condition such as sarcoidosis. Recommend further clinical correlation and consideration of HRCT for detailed assessment.",0,0.232258065,0.163265306,0.600129796,0.9,1,1,,0.333333333,0.282795699,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 390,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9941,7 +9941,7 @@ Suggest HRCT thorax for further evaluation to assess for any additional findings
 **Interpretation:** Further clinical correlation recommended as needed.
 
 ---
-*End Report.*",0,0.421875,0.341463415,0.414586668,0.95,0.88,1,1,0.7109375,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End Report.*",0,0.421875,0.341463415,0.414586668,0.95,0.88,1,,1,0.7109375,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 391,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -9987,7 +9987,7 @@ Diffuse bilateral lung opacities in lower zones are noted. Findings align with *
 
 ---
 **[Radiologist Name]**
-[Date: 2026-08-XX]",0,0.183908046,0.212121212,0.583322436,0.9,0.95,1,0.5,0.341954023,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+[Date: 2026-08-XX]",0,0.183908046,0.212121212,0.583322436,0.9,0.95,1,,0.5,0.341954023,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 392,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10029,7 +10029,7 @@ Visualized soft tissues and bones appear normal.
 
 ---
 **Conclusion:**
-Further diagnostic workup is indicated given the findings. A multidisciplinary approach (e.g., pulmonology/oncology consultation) should be considered based on clinical correlation and additional imaging findings.",0,0.386266094,0.4,0.556523985,0.95,1,1,0.333333333,0.3597997135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+Further diagnostic workup is indicated given the findings. A multidisciplinary approach (e.g., pulmonology/oncology consultation) should be considered based on clinical correlation and additional imaging findings.",0,0.386266094,0.4,0.556523985,0.95,1,1,,0.333333333,0.3597997135,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 393,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10083,7 +10083,7 @@ The imaging findings are suggestive of **congestive heart failure**, including s
 
 **Recommendation:** Clinical correlation required. Follow-up with cardiology recommended if persistent symptoms.
 
-*(End of report)*",0,0.310559006,0.394736842,0.633408846,0.94,0.48,0.8718,0.375,0.34277950300000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(End of report)*",0,0.310559006,0.394736842,0.633408846,0.94,0.48,0.8718,,0.375,0.34277950300000004,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 394,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10126,7 +10126,7 @@ These findings are consistent with non-cardiogenic pulmonary edema, likely secon
 **Conclusion:** Findings suggest significant diffuse lung pathology. Clinical correlation required for definitive diagnosis.
 
 ---
-*Note: Further evaluation with CT chest, pulmonary function tests, or additional imaging may be warranted.*",0,0.229299363,0.285714286,0.567723411,0.9,1,1,1,0.6146496815,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Further evaluation with CT chest, pulmonary function tests, or additional imaging may be warranted.*",0,0.229299363,0.285714286,0.567723411,0.9,1,1,,1,0.6146496815,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 395,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10163,7 +10163,7 @@ Both lung fields demonstrate multiple well-defined, rounded opacities of varying
 **Final Imaging Interpretation:** Evidence consistent with metastatic disease involving both lung fields. Further evaluation and clinical correlation required for management planning.
 
 **Radiologist's Signature/Initials:** *[Placeholder – replace with actual signature]*
-**Study Reference Number:** [Insert if available]",0,0.191616766,0.222222222,0.290913647,0.95,0.95,1,0.166666667,0.1791417165,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Study Reference Number:** [Insert if available]",0,0.191616766,0.222222222,0.290913647,0.95,0.95,1,,0.166666667,0.1791417165,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 396,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10204,7 +10204,7 @@ The study shows features including a prominent aortic arch and abrupt descending
 - Further clinical correlation with hemodynamic data.
 - Additional diagnostic evaluation (e.g., Doppler echocardiography, catheter-based angiography) to confirm diagnosis and guide management.
 
-**Final Disposition:** Pending further workup. Return for monitoring as indicated.",0,0.186046512,0.196721311,0.569735268,0.85,0.63,0.7,0.571428571,0.3787375415,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+**Final Disposition:** Pending further workup. Return for monitoring as indicated.",0,0.186046512,0.196721311,0.569735268,0.85,0.63,0.7,,0.571428571,0.3787375415,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 397,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10251,7 +10251,7 @@ Consideration should also be given to:
 - Evaluation for infection source and appropriate antibiotic therapy.
 - Follow-up CT to monitor for resolution of the lesion.
 
-*End of Report*",0,0.162162162,0.097560976,0.494060523,0.95,1,1,0.142857143,0.15250965249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*End of Report*",0,0.162162162,0.097560976,0.494060523,0.95,1,1,,0.142857143,0.15250965249999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 398,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10297,7 +10297,7 @@ There is a **widened mediastinum (mean width ≥4 cm)** with an abnormal aortic 
 ---
 *End of Report*
 
-*(If further imaging or diagnostic workup is warranted, please consult the referring physician.)*",0,0.192307692,0.105263158,0.679385648,0.85,0.83,1,0.166666667,0.17948717949999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*(If further imaging or diagnostic workup is warranted, please consult the referring physician.)*",0,0.192307692,0.105263158,0.679385648,0.85,0.83,1,,0.166666667,0.17948717949999998,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 399,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10335,7 +10335,7 @@ Visualized soft tissues and bones appear normal.
 **Conclusion:** Normal study with noted right hemidiaphragmatic elevation consistent with diaphragmatic eventration. Further clinical correlation recommended.
 
 ---
-*Note: Consider repeat imaging or additional evaluation if symptomatic.*",0,0.240601504,0.181818182,0.589044746,0.9,0.95,1,0.4,0.320300752,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*Note: Consider repeat imaging or additional evaluation if symptomatic.*",0,0.240601504,0.181818182,0.589044746,0.9,0.95,1,,0.4,0.320300752,outputs/Baseline Outputs/ministral_baseline_outputs.csv
 400,CXR R4,"You are a seasoned radiology reporting assistant specializing in chest imaging.
 Generate a clean Chest X-Ray radiology report using the keywords. Return only the final report.
 
@@ -10394,4 +10394,4 @@ The imaging demonstrates a physiologic haustral marking beneath the right hemidi
 **Radiologist Signature:**
 [Name], MD
 *[Institution Name]*
-*[Date: 2026-08-01]*",0,0.053639847,0.142857143,0.397925268,0.6,0.45,1,0,0.0268199235,outputs/Baseline Outputs/ministral_baseline_outputs.csv
+*[Date: 2026-08-01]*",0,0.053639847,0.142857143,0.397925268,0.6,0.45,1,,0,0.0268199235,outputs/Baseline Outputs/ministral_baseline_outputs.csv

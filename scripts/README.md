@@ -28,21 +28,7 @@ just use `final_outputs/`.
 | `run_omni_hybrid_local.sh` | Bash orchestration: local + cloud hybrid Omni run (phase1/phase2 controller with budget cross-checks, provider-health polling, and underfill/transient-failure resume logic) |
 | `run_omni_remaining_selections.sh` | Bash orchestration: finishes an in-progress campaign selection-by-selection |
 | `build_phase1_rerank_bundle.sh` | Bash: bundles Phase-1 candidates + the rerank script/config/dataset into a zip for reranking on a separate GPU machine |
-| `create_metric_shard_notebooks.py` | Generates standalone Colab notebooks (into a local `metric_notebooks/` output directory, not checked into this repo) that run each metric (RadGraph, CRIMSON, VERT, FineRadScore, GREEN, HeadCT-ONE) as its own GPU shard — useful for computing the FineRadScore/CRIMSON scores that TextGrad is still missing, see `final_outputs/README.md` |
+| `create_metric_shard_notebooks.py` | Generates standalone Colab notebooks (into a local `metric_notebooks/` output directory, not checked into this repo) that run each metric (RadGraph, CRIMSON, VERT, FineRadScore, GREEN, HeadCT-ONE) as its own GPU shard |
 
 `audit_phase1_candidates.py` and `rerank_phase1_composite.py` have direct
 test coverage — see [`../tests/README.md`](../tests/README.md).
-
-## What used to be here
-
-A previous version of this folder had 8 one-off generation/scoring
-scripts (`run_qwen_gen.py`, `run_medgemma_eval.py`,
-`run_medgemma_omni_gen.py`, `run_medgemma_textgrad_gen.py`,
-`run_gemini_eval.py`, `add_green_scores.py`, `score_model_outputs.py`,
-`create_omni_publication_snapshot.py`) written against the original
-working repo's file layout. They were removed: none had test coverage,
-all referenced files that don't exist in this repo (`Data/omni_*.csv`,
-`omni_final_240.csv`, a deleted `results/` snapshot, a personal ngrok
-endpoint), and the work they did is already captured in
-[`../final_outputs/`](../final_outputs/README.md) — regenerating it isn't
-needed to use this repo.

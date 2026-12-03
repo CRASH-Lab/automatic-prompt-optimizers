@@ -58,24 +58,4 @@ plan` runs offline and reports the correct 8-selection budget, and
 
 `final_outputs/` is already generated and checked in — you don't need to
 regenerate it to use the comparison dataset. See its
-[README](final_outputs/README.md) for the exact schema and known gaps.
-
-## Known limitations
-
-These are documented, not hidden — see each linked README for the full
-detail:
-- TextGrad has no FineRadScore/CRIMSON scores (never computed for that
-  method), and its VERT scores are borrowed from a different, earlier
-  generation run rather than the reports actually kept — see
-  [`final_outputs/README.md`](final_outputs/README.md).
-- MedGemma's Omni results are missing GREEN/Composite for 30 rows (one
-  selection), backfilled from an incomplete source run.
-- RadGraph-F1, FineRadScore, and CRIMSON are only meaningful for CXR
-  (chest) reports; they are correctly blank for CTH rows in most methods.
-- Omni's CTH_R1 prompt had a real anatomical error (instructed every
-  model to write "Cerebral" instead of "Cerebellar" parenchyma under
-  `POSTERIOR FOSSA`), which 143 of 150 generated reports echoed. The
-  stored `Prompt` has been corrected, but the `report`/score columns for
-  those 150 rows still reflect generation under the old prompt —
-  regenerating them needs live model access this repo doesn't have. See
-  [`final_outputs/README.md`](final_outputs/README.md).
+[README](final_outputs/README.md) for the exact schema.

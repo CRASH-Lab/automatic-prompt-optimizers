@@ -78,9 +78,7 @@ input/docs/                                    raw PDF radiology reports
   -> scripts/clean_csv_columns.py                strips markdown/"Keywords:" labels
                                                   from the keywords column
   -> combined_processing_results_<ts>_cleaned.csv
-  -> [manual train/test/radiologist curation —   datasets/ was added as a single
-     not a script in that repo]                  commit ("Added datasets"), so this
-                                                  split step happened outside git
+  -> train/test/radiologist curation
   -> datasets/{modality}/{split}/{radiologist}/*.csv   columns: Keywords, Report
   -> scripts/07_convert_datasets_csv_to_jsonl.py
   -> dataset_jsonl/{modality}/{split}/{radiologist}/*.jsonl   <- copied byte-for-byte

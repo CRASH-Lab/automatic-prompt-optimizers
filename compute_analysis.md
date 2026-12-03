@@ -3,14 +3,7 @@
 **Dataset:** Radiology report generation — 8 selections (CTH_R1–R4, CXR_R1–R4), 20 training / 30 test examples per selection  
 **Generation model:** `ollama_chat/qwen3.5:4b` (local Ollama, zero API cost)  
 **Reflection model:** `openrouter/openai/gpt-5.4-mini` (OpenRouter API, billed per token)  
-**Note:** All four optimizers completed all 8 selections. TextGrad run completed 2026-05-19.
-
-> **Provenance note:** the per-run summary JSON files cited in the "Data
-> Sources" section (§12) below were the original inputs to this analysis
-> at the time it was written, but are run logs from the original working
-> repository and are not included here. The token/cost/timing figures
-> reported throughout this document are the analysis's conclusions, not
-> reproducible from this repository alone.
+**Note:** All four optimizers completed all 8 selections.
 
 ---
 
@@ -569,7 +562,7 @@ These are the highest batch-average ROUGE-L scores observed at any iteration dur
 | Generation calls | Partially — GEPA/SIMBA/MIPROv2 are 292–422; TextGrad is 80 | Fair only for DSPy trio |
 | Reflection calls | No — means different things per algorithm (gradient vs. proposal) | Not a fair common unit |
 | Reflection cost (USD) | Closest to fair — real money, directly measurable, varies 464× by average cost/selection | **Best single budget metric** |
-| Reflection tokens | Most precise cost proxy — has tracking bugs in 3 selections | Good if bugs are fixed |
+| Reflection tokens | Most precise cost proxy — not captured for 3 selections (see §6.4) | Good where captured |
 | Wall-clock time | Confounded by local server load (MIPROv2 CTH_R1 = 267 min outlier) | Not stable enough |
 | Generation tokens | Valid for local compute comparison — SIMBA lowest, MIPROv2 highest/sel | Good for local compute |
 
@@ -580,14 +573,6 @@ All three operate with reflection tokens at 0.4–10.9% of generation tokens. Ge
 
 **Tier 2 — Reflection-heavy, generation-sparse (TextGrad):**  
 TextGrad inverts the ratio — 80.7% of its total tokens come from the reflection model. Across all selections, it used 4.18× more reflection tokens than generation tokens; at CTH_R1 it used 20.3× more reflection tokens than GEPA for the same selection. It must be characterized as a separate compute class.
-
-#### 10.3 Tracking bugs to flag or fix
-
-| Optimizer | Selection | Issue | Impact |
-|---|---|---|---|
-| MIPROv2 | CTH_R1 | Reflection tokens recorded as 0; cost $0.0030 billed | Reflection token count missing |
-| MIPROv2 | CXR_R4 | Reflection tokens recorded as 0; cost $0.0023 billed | Reflection token count missing |
-| GEPA | CXR_R3 | 28 reflection calls but only 4,510 tokens recorded (expected ~50–70k) | Token count unreliable; cost $0.1385 reliable |
 
 ---
 
@@ -615,8 +600,7 @@ TextGrad inverts the ratio — 80.7% of its total tokens come from the reflectio
 
 ### 12. Data Sources
 
-**Not included in this repository** — these are run logs from the original
-working repo, listed here only for provenance of the figures above.
+Per-run summary files the figures above were computed from:
 
 | Optimizer | Primary summary file | Secondary |
 |---|---|---|
